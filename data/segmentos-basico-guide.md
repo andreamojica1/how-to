@@ -54,7 +54,7 @@ Segmentar es elegir los criterios que deben cumplir las personas. En **Segmentos
    ![Panel Etiquetas abierto con etiquetas marcadas y el botón Aplicar](img/como-crear-un-segmento-basico-02.webp)
 
 3. **Revisa cuántas personas cumplen.** El contador **Personas seleccionadas** cambia cada vez que agregas un criterio. Puedes sumar más paneles si lo necesitas.
-   <!-- captura pendiente: como-crear-un-segmento-basico-03 — contador Personas seleccionadas con el número de personas del criterio elegido -->
+   ![Contador Personas seleccionadas con el número de personas del criterio elegido](img/como-crear-un-segmento-basico-03.webp)
 
 4. **Guarda el segmento.** Pulsa "Guardar segmento". Este botón aparece cuando ya elegiste al menos un criterio.
    ![Botón Guardar segmento junto al contador de personas](img/como-crear-un-segmento-basico-04.webp)
@@ -115,17 +115,17 @@ Más detalles en la [Guía de Tags](./tags-guide.md).
 
 Todas estas acciones están en el menú "Acciones" de la pantalla del segmento y se aplican a **todas** las personas del grupo.
 
-<!-- captura pendiente: para-que-sirve-cada-accion-01 — menú Acciones abierto con Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar -->
+![Menú Acciones abierto con Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar](img/para-que-sirve-cada-accion-01.webp)
 
 ### Asignar etiqueta
 
 **Pone una etiqueta a todas las personas del segmento.** Sirve, por ejemplo, para marcar a todos los asistentes a un evento y luego encontrarlos rápido.
 
 1. **Abre el menú.** Pulsa "Acciones" y elige "Asignar etiqueta".
-   <!-- captura pendiente: como-asignar-una-etiqueta-al-segmento-01 — menú Acciones con la opción Asignar etiqueta -->
+   ![Menú Acciones con la opción Asignar etiqueta marcada](img/como-asignar-una-etiqueta-al-segmento-01.webp)
 
 2. **Elige la etiqueta.** Búscala en la lista, o créala con "Crear etiqueta" si todavía no existe, y confirma.
-   <!-- captura pendiente: como-asignar-una-etiqueta-al-segmento-02 — ventana Asignar etiqueta con el buscador y Crear etiqueta -->
+   ![Ventana para asignar etiqueta con Crear etiqueta y el buscador Buscar etiquetas](img/como-asignar-una-etiqueta-al-segmento-02.webp)
 
 3. **Revisa el avance.** El etiquetado se hace en segundo plano. Para ver cómo va, pulsa "Ver procesos".
    ![Botón Ver procesos en la pantalla de segmentos](img/como-asignar-una-etiqueta-al-segmento-03.webp)
@@ -147,10 +147,10 @@ Todas estas acciones están en el menú "Acciones" de la pantalla del segmento y
 **Descarga los datos de las personas del segmento.**
 
 1. **Abre el menú.** Pulsa "Acciones" y elige "Exportar".
-   <!-- captura pendiente: como-exportar-un-segmento-01 — menú Acciones con la opción Exportar -->
+   ![Menú Acciones con la opción Exportar marcada](img/como-exportar-un-segmento-01.webp)
 
-2. **Elige el tipo de archivo y confirma.**
-   <!-- captura pendiente: como-exportar-un-segmento-02 — ventana de exportación con el tipo de archivo -->
+2. **Elige el formato y confirma.** En la ventana **Descargas**, elige el **Tipo de archivo** (xlsx o csv) y pulsa "Confirmar".
+   ![Ventana Descargas con Tipo de archivo y los botones Cancelar y Confirmar](img/como-exportar-un-segmento-02.webp)
 
 3. **Descarga el archivo.** Se prepara en segundo plano y aparece en **Data > Descargas**.
    ![Pantalla Descargas con la lista de archivos exportados](img/como-exportar-un-segmento-03.webp)

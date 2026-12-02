@@ -56,7 +56,7 @@ Segmenting means choosing the criteria people must meet. In **Segmentos básicos
    ![Etiquetas panel open with tags checked and the Aplicar button](img/como-crear-un-segmento-basico-02.webp)
 
 3. **Check how many people match.** The **Personas seleccionadas** counter changes every time you add a criterion. You can add more panels if you need to.
-   <!-- captura pendiente: como-crear-un-segmento-basico-03 — contador Personas seleccionadas con el número de personas del criterio elegido -->
+   ![Personas seleccionadas counter showing the number of people for the chosen criterion](img/como-crear-un-segmento-basico-03.webp)
 
 4. **Save the segment.** Click "Guardar segmento". This button appears once you have chosen at least one criterion.
    ![Guardar segmento button next to the people counter](img/como-crear-un-segmento-basico-04.webp)
@@ -117,17 +117,17 @@ More details in the [Tags guide](./tags-guide.en.md).
 
 All these actions are in the "Acciones" (Actions) menu on the segment screen, and they apply to **all** the people in the group.
 
-<!-- captura pendiente: para-que-sirve-cada-accion-01 — menú Acciones abierto con Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar -->
+![Acciones menu open with Asignar etiqueta, Opt-In, Previsualizar, Exportar and Eliminar](img/para-que-sirve-cada-accion-01.webp)
 
 ### Asignar etiqueta (Assign tag)
 
 **Adds a tag to everyone in the segment.** It's useful, for example, to mark all the attendees of an event and find them quickly later.
 
 1. **Open the menu.** Click "Acciones" and choose "Asignar etiqueta".
-   <!-- captura pendiente: como-asignar-una-etiqueta-al-segmento-01 — menú Acciones con la opción Asignar etiqueta -->
+   ![Acciones menu with the Asignar etiqueta option highlighted](img/como-asignar-una-etiqueta-al-segmento-01.webp)
 
 2. **Choose the tag.** Find it in the list, or create it with "Crear etiqueta" if it doesn't exist yet, and confirm.
-   <!-- captura pendiente: como-asignar-una-etiqueta-al-segmento-02 — ventana Asignar etiqueta con el buscador y Crear etiqueta -->
+   ![Assign tag window with Crear etiqueta and the Buscar etiquetas search](img/como-asignar-una-etiqueta-al-segmento-02.webp)
 
 3. **Check the progress.** Tagging happens in the background. To see how it's going, click "Ver procesos".
    ![Ver procesos button on the segments screen](img/como-asignar-una-etiqueta-al-segmento-03.webp)
@@ -149,10 +149,10 @@ All these actions are in the "Acciones" (Actions) menu on the segment screen, an
 **Downloads the data of the people in the segment.**
 
 1. **Open the menu.** Click "Acciones" and choose "Exportar".
-   <!-- captura pendiente: como-exportar-un-segmento-01 — menú Acciones con la opción Exportar -->
+   ![Acciones menu with the Exportar option highlighted](img/como-exportar-un-segmento-01.webp)
 
-2. **Choose the file type and confirm.**
-   <!-- captura pendiente: como-exportar-un-segmento-02 — ventana de exportación con el tipo de archivo -->
+2. **Choose the format and confirm.** In the **Descargas** (Downloads) window, choose the **Tipo de archivo** (File type: xlsx or csv) and click "Confirmar" (Confirm).
+   ![Descargas window with Tipo de archivo and the Cancelar and Confirmar buttons](img/como-exportar-un-segmento-02.webp)
 
 3. **Download the file.** It's prepared in the background and appears in **Data > Descargas** (Downloads).
    ![Descargas screen with the list of exported files](img/como-exportar-un-segmento-03.webp)
