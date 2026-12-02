@@ -17,6 +17,9 @@ También disponible en [inglés](./personas-guide.en.md) y [portugués](./person
 - Recordatorios, notas y campos personalizados en el perfil
 - Cómo enviar links de pago personalizados
 - Cómo crear transacciones y suscripciones desde el perfil
+- Cómo crear un Pix o un boleto puntual
+- Cómo enviar un correo a la persona
+- Cómo aplicar una donación única a una suscripción
 
 ## Audiencia
 
@@ -24,4 +27,4 @@ También disponible en [inglés](./personas-guide.en.md) y [portugués](./person
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-02*

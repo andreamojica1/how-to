@@ -14,7 +14,7 @@ Resumen: Aprende qué es Personas: la base de contactos de tu organización en A
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirve-personas, como-crear-una-persona, como-descargar-un-grupo-de-personas, como-filtrar-un-grupo-de-personas, como-ver-los-eventos-de-una-persona, como-activar-o-desactivar-el-opt-in, como-eliminar-una-persona, como-ver-las-transacciones-y-suscripciones-de-una-persona, recordatorios-y-notas-en-el-perfil-de-una-persona, donde-ver-los-campos-personalizados-de-una-persona, como-enviar-links-personalizados-a-una-persona, como-crear-una-transaccion-o-suscripcion-desde-el-perfil
+Relacionados: para-que-sirve-personas, como-crear-una-persona, como-descargar-un-grupo-de-personas, como-filtrar-un-grupo-de-personas, como-ver-los-eventos-de-una-persona, como-activar-o-desactivar-el-opt-in, como-eliminar-una-persona, como-ver-las-transacciones-y-suscripciones-de-una-persona, recordatorios-y-notas-en-el-perfil-de-una-persona, donde-ver-los-campos-personalizados-de-una-persona, como-enviar-links-personalizados-a-una-persona, como-crear-una-transaccion-o-suscripcion-desde-el-perfil, como-crear-un-pix-o-boleto-puntual, como-enviar-un-correo-a-una-persona, como-aplicar-una-donacion-unica-a-una-suscripcion
 --- CUERPO (HTML) ---
 <p><strong>Personas es la base de contactos de tu organización en AFRUS.</strong> Aquí está cada persona que se registró, donó o que tu equipo creó a mano, con sus datos, etiquetas, consentimientos de comunicación (opt-in), transacciones, suscripciones, notas, recordatorios y el historial de lo que ha hecho.</p>
 <h2>Qué verás en la pantalla</h2>
@@ -320,7 +320,7 @@ Relacionados: que-es-personas, como-crear-una-transaccion-o-suscripcion-desde-el
 <p>Verás <em>"¡Link de pago creado con éxito!"</em> y el correo al que se envió.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Puedo enviarlo por WhatsApp desde el perfil?</strong> No. Desde el perfil se envía solo por correo, al correo de la persona.</p>
-<p><strong>¿Puedo enviar un correo libre?</strong> Sí, con el botón "Enviar Mensaje" del perfil (remitente, <strong>Asunto</strong> y <strong>Mensaje</strong>).</p>
+<p><strong>¿Puedo enviar un correo libre?</strong> Sí, con el botón "Mensaje por email" del perfil.</p>
 === FIN ===
 ```
 
@@ -351,8 +351,92 @@ Relacionados: que-es-personas, como-ver-las-transacciones-y-suscripciones-de-una
 <li><strong>Elige campaña y widget, y crea.</strong> Pulsa "Crear subscripcion".</li>
 </ol>
 <h2>Preguntas frecuentes</h2>
-<p><strong>¿Por qué no aparece la opción Electrónica?</strong> Solo está disponible si la persona ya tiene una transacción con tarjeta exitosa en una pasarela que permite cobros manuales. Si no, verás <em>"No hay pasarelas de pago configuradas"</em>; puedes usar <strong>Manual</strong> para un pago ya recibido.</p>
+<p><strong>¿Por qué no aparece la opción Electrónica?</strong> Está disponible si la persona tiene una tarjeta guardada en una pasarela que permite cobros manuales, o si tu organización puede emitir Pix o boleto. Si no hay ninguna de las dos, queda desactivada; puedes usar <strong>Manual</strong> para un pago ya recibido.</p>
 <p><strong>¿Se guardan Modo enhanced y Modo de reintentos?</strong> No: por ahora la suscripción se crea sin ellos.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo crear un Pix o un boleto puntual desde el perfil de una persona
+Slug: como-crear-un-pix-o-boleto-puntual
+Categoría: Personas
+Resumen: Aprende a crear una donación única con Pix o boleto para una persona, aunque no tenga una tarjeta guardada.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-personas, como-crear-una-transaccion-o-suscripcion-desde-el-perfil, como-aplicar-una-donacion-unica-a-una-suscripcion
+--- CUERPO (HTML) ---
+<p>Si una persona quiere donar con Pix o boleto, puedes crear el cobro desde su perfil, aunque no tenga una tarjeta guardada.</p>
+<h2>Antes de empezar</h2>
+<ul>
+<li>Para Pix, tu organización necesita una pasarela de Pix activa (Infopago o Pagar.me v5). Para boleto, Pagar.me v5 activa.</li>
+<li>Tu usuario necesita permiso para operar transacciones bancarias.</li>
+<li>La persona necesita un CPF o CNPJ registrado.</li>
+</ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la ventana.</strong> En el perfil, pulsa "Nueva transacción".</li>
+<li><strong>Elige "Electrónica" y pulsa "Continuar".</strong></li>
+<li><strong>Elige el método de pago.</strong> En <strong>Método de pago</strong>, elige <strong>Pix</strong> o <strong>Boleto Bancario</strong>.</li>
+<li><strong>Completa los datos.</strong> <strong>Monto</strong>, <strong>Campaña</strong> y <strong>Widget</strong> son obligatorios. Para Pix, elige la <strong>Pasarela de Pix</strong> si tienes dos y el plazo en <strong>Expira en</strong>, y pulsa "Generar Pix". Para boleto, revisa el <strong>Vencimiento</strong> (hoy + 3 días por defecto) y pulsa "Generar boleto y enviar".</li>
+</ol>
+<p>Con Pix verás la clave copia y pega para copiarla o enviarla al donante. Con boleto, la persona lo recibe por correo con el autoresponder <strong>Boleto: envío del boleto</strong>.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Lo uso para el mes atrasado de un donante mensual?</strong> No: crearía una donación aparte. Genera un boleto desde la suscripción o aplica la donación a la suscripción.</p>
+<p><strong>¿Por qué no se crea el cobro?</strong> El motivo aparece en rojo. El más común es que la persona no tiene CPF o CNPJ registrado.</p>
+<p><strong>¿Por qué no veo Pix ni boleto?</strong> Tu usuario necesita el permiso correspondiente y tu organización, una pasarela de Pix o boleto activa.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo enviar un correo a una persona
+Slug: como-enviar-un-correo-a-una-persona
+Categoría: Personas
+Resumen: Aprende a enviar un correo de texto libre a una persona desde su perfil y a ver si se envió.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-personas, como-ver-los-eventos-de-una-persona, como-enviar-links-personalizados-a-una-persona
+--- CUERPO (HTML) ---
+<p>Desde el perfil de una persona puedes enviarle un correo escrito por ti.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la ventana.</strong> En el perfil, pulsa "Mensaje por email".</li>
+<li><strong>Escribe el asunto y el mensaje.</strong> Completa <strong>Asunto del email</strong> y <strong>Mensaje</strong>. Se envía tal cual, en texto plano; los enlaces que pegues se podrán abrir.</li>
+<li><strong>Envía.</strong> Pulsa "Enviar". La ventana te dice si quedó en cola, si no se envió (con el motivo) o si falló.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Por qué no se envió?</strong> Solo se envía si la persona aceptó el canal y se le puede contactar: por ejemplo, no se envía si no tiene correo, si su correo rebotó o si pidió no recibir correos.</p>
+<p><strong>¿Dónde veo lo que se envió?</strong> En la pestaña <strong>Eventos</strong> del perfil.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo aplicar una donación única a una suscripción
+Slug: como-aplicar-una-donacion-unica-a-una-suscripcion
+Categoría: Personas
+Resumen: Aprende a usar una donación única que hizo un donante mensual para pagar el cobro pendiente de su suscripción.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-personas, como-crear-un-pix-o-boleto-puntual, como-ver-las-transacciones-y-suscripciones-de-una-persona
+--- CUERPO (HTML) ---
+<p>Si un donante mensual pagó el mes con una donación única aparte, puedes aplicarla a su suscripción para que el mes quede pagado y cuente una sola vez.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre el menú de la donación.</strong> En el perfil, pestaña <strong>Transacciones</strong>, haz clic en los tres puntos de la donación <strong>Única</strong> y elige <strong>Aplicar a una suscripción</strong>.</li>
+<li><strong>Elige el cobro y confirma.</strong> Elige el cobro sin pagar de la suscripción, escribe un motivo y confirma.</li>
+</ol>
+<p>La donación pasa a ser el cobro de ese mes. El cobro con tarjeta pendiente y sus reintentos se cancelan, y no se crea ninguna donación nueva.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Qué donaciones se pueden aplicar?</strong> Una donación única aprobada y no reembolsada, de la misma persona y en la misma moneda, del mes actual o de los dos anteriores.</p>
+<p><strong>¿Por qué no hay nada que elegir?</strong> Porque la persona no tiene cobros de suscripción sin pagar en el mes de esa donación.</p>
 === FIN ===
 ```
 
@@ -368,7 +452,7 @@ Resumen: Learn what Personas is: your organization's contact database on AFRUS, 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-people-for, how-to-create-a-person, how-to-download-a-group-of-people, how-to-filter-a-group-of-people, how-to-see-a-persons-events, how-to-turn-opt-in-on-or-off, how-to-delete-a-person, how-to-see-a-persons-transactions-and-subscriptions, reminders-and-notes-in-a-persons-profile, where-to-see-a-persons-custom-fields, how-to-send-personalized-links-to-a-person, how-to-create-a-transaction-or-subscription-from-the-profile
+Relacionados: what-is-people-for, how-to-create-a-person, how-to-download-a-group-of-people, how-to-filter-a-group-of-people, how-to-see-a-persons-events, how-to-turn-opt-in-on-or-off, how-to-delete-a-person, how-to-see-a-persons-transactions-and-subscriptions, reminders-and-notes-in-a-persons-profile, where-to-see-a-persons-custom-fields, how-to-send-personalized-links-to-a-person, how-to-create-a-transaction-or-subscription-from-the-profile, how-to-create-a-one-off-pix-or-boleto, how-to-send-an-email-to-a-person, how-to-apply-a-one-off-donation-to-a-subscription
 --- CUERPO (HTML) ---
 <p>Labels are shown as they appear in the Spanish version of the console.</p>
 
@@ -696,7 +780,7 @@ Relacionados: what-is-people, how-to-create-a-transaction-or-subscription-from-t
 <p>You will see <em>"¡Link de pago creado con éxito!"</em> (Payment link created successfully!) and the email it was sent to.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Can I send it by WhatsApp from the profile?</strong> No. From the profile it is sent only by email, to the person's address.</p>
-<p><strong>Can I send a free-form email?</strong> Yes, with the profile's "Enviar Mensaje" (Send message) button (sender, <strong>Asunto</strong> — subject — and <strong>Mensaje</strong>).</p>
+<p><strong>Can I send a free-form email?</strong> Yes, with the profile's "Mensaje por email" (Email message) button.</p>
 === FIN ===
 ```
 
@@ -729,8 +813,92 @@ Relacionados: what-is-people, how-to-see-a-persons-transactions-and-subscription
 <li><strong>Choose campaign and widget, then create.</strong> Click "Crear subscripcion" (Create subscription).</li>
 </ol>
 <h2>Frequently asked questions</h2>
-<p><strong>Why is the Electrónica option missing?</strong> It is only available if the person already has a successful card transaction in a gateway that allows manual charges. Otherwise you will see <em>"No hay pasarelas de pago configuradas"</em> (No payment gateways configured); you can use <strong>Manual</strong> for a payment already received.</p>
+<p><strong>Why is the Electrónica option missing?</strong> It is available if the person has a saved card in a gateway that allows manual charges, or if your organization can issue Pix or boleto. If neither applies, it is disabled; you can use <strong>Manual</strong> for a payment already received.</p>
 <p><strong>Are Modo enhanced and Modo de reintentos saved?</strong> No: for now the subscription is created without them.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to create a one-off Pix or boleto from a person's profile
+Slug: how-to-create-a-one-off-pix-or-boleto
+Categoría: Personas
+Resumen: Learn how to create a one-off donation with Pix or boleto for a person, even if they have no saved card.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-people, how-to-create-a-transaction-or-subscription-from-the-profile, how-to-apply-a-one-off-donation-to-a-subscription
+--- CUERPO (HTML) ---
+<p>If a person wants to donate with Pix or boleto (Brazilian bank slip), you can create the charge from their profile, even if they have no saved card.</p>
+<h2>Before you start</h2>
+<ul>
+<li>For Pix, your organization needs an active Pix gateway (Infopago or Pagar.me v5). For boleto, Pagar.me v5 must be active.</li>
+<li>Your user needs permission to operate bank transactions.</li>
+<li>The person needs a registered CPF or CNPJ.</li>
+</ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the window.</strong> In the profile, click "Nueva transacción" (New transaction).</li>
+<li><strong>Choose "Electrónica" (Electronic) and click "Continuar" (Continue).</strong></li>
+<li><strong>Choose the payment method.</strong> In <strong>Método de pago</strong> (Payment method), choose <strong>Pix</strong> or <strong>Boleto Bancario</strong>.</li>
+<li><strong>Fill in the details.</strong> <strong>Monto</strong> (Amount), <strong>Campaña</strong> (Campaign) and <strong>Widget</strong> are required. For Pix, choose the <strong>Pasarela de Pix</strong> (Pix gateway) if you have two and the period in <strong>Expira en</strong> (Expires in), and click "Generar Pix" (Generate Pix). For boleto, check the <strong>Vencimiento</strong> (Due date; today + 3 days by default) and click "Generar boleto y enviar" (Generate boleto and send).</li>
+</ol>
+<p>With Pix you'll see the copy-and-paste key to copy it or send it to the donor. With boleto, the person receives it by email through the <strong>Boleto: envío del boleto</strong> autoresponder.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Should I use it for a monthly donor's overdue month?</strong> No: it would create a separate donation. Generate a boleto from the subscription or apply the donation to the subscription.</p>
+<p><strong>Why isn't the charge created?</strong> The reason appears in red. The most common is that the person has no registered CPF or CNPJ.</p>
+<p><strong>Why don't I see Pix or boleto?</strong> Your user needs the corresponding permission and your organization needs an active Pix or boleto gateway.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to send an email to a person
+Slug: how-to-send-an-email-to-a-person
+Categoría: Personas
+Resumen: Learn how to send a free-text email to a person from their profile and check whether it was sent.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-people, how-to-see-a-persons-events, how-to-send-personalized-links-to-a-person
+--- CUERPO (HTML) ---
+<p>From a person's profile you can send them an email you write yourself.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the window.</strong> In the profile, click "Mensaje por email" (Email message).</li>
+<li><strong>Write the subject and the message.</strong> Fill in <strong>Asunto del email</strong> (Email subject) and <strong>Mensaje</strong> (Message). It's sent exactly as written, as plain text; links you paste will be clickable.</li>
+<li><strong>Send.</strong> Click "Enviar" (Send). The window tells you whether it was queued, not sent (with the reason) or failed.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Why wasn't it sent?</strong> It's only sent if the person accepted the channel and can be contacted: for example, it isn't sent if they have no email, their email bounced or they asked not to receive emails.</p>
+<p><strong>Where do I see what was sent?</strong> In the profile's <strong>Eventos</strong> (Events) tab.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to apply a one-off donation to a subscription
+Slug: how-to-apply-a-one-off-donation-to-a-subscription
+Categoría: Personas
+Resumen: Learn how to use a monthly donor's separate one-off donation to pay their subscription's pending charge.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-people, how-to-create-a-one-off-pix-or-boleto, how-to-see-a-persons-transactions-and-subscriptions
+--- CUERPO (HTML) ---
+<p>If a monthly donor paid the month with a separate one-off donation, you can apply it to their subscription so the month is paid and counts only once.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the donation's menu.</strong> In the profile, <strong>Transacciones</strong> (Transactions) tab, click the three dots on the <strong>Única</strong> (One-off) donation and choose <strong>Aplicar a una suscripción</strong> (Apply to a subscription).</li>
+<li><strong>Choose the charge and confirm.</strong> Choose the subscription's unpaid charge, write a reason and confirm.</li>
+</ol>
+<p>The donation becomes that month's charge. The pending card charge and its retries are cancelled, and no new donation is created.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Which donations can be applied?</strong> An approved, non-refunded one-off donation from the same person and in the same currency, from the current month or the two previous ones.</p>
+<p><strong>Why is there nothing to choose?</strong> Because the person has no unpaid subscription charges in that donation's month.</p>
 === FIN ===
 ```
 
@@ -746,7 +914,7 @@ Resumen: Aprenda o que é Personas: a base de contatos da sua organização na A
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-serve-personas, como-criar-uma-pessoa, como-baixar-um-grupo-de-pessoas, como-filtrar-um-grupo-de-pessoas, como-ver-os-eventos-de-uma-pessoa, como-ativar-ou-desativar-o-opt-in, como-excluir-uma-pessoa, como-ver-as-transacoes-e-assinaturas-de-uma-pessoa, lembretes-e-notas-no-perfil-de-uma-pessoa, onde-ver-os-campos-personalizados-de-uma-pessoa, como-enviar-links-personalizados-para-uma-pessoa, como-criar-uma-transacao-ou-assinatura-pelo-perfil
+Relacionados: para-que-serve-personas, como-criar-uma-pessoa, como-baixar-um-grupo-de-pessoas, como-filtrar-um-grupo-de-pessoas, como-ver-os-eventos-de-uma-pessoa, como-ativar-ou-desativar-o-opt-in, como-excluir-uma-pessoa, como-ver-as-transacoes-e-assinaturas-de-uma-pessoa, lembretes-e-notas-no-perfil-de-uma-pessoa, onde-ver-os-campos-personalizados-de-uma-pessoa, como-enviar-links-personalizados-para-uma-pessoa, como-criar-uma-transacao-ou-assinatura-pelo-perfil, como-criar-um-pix-ou-boleto-avulso, como-enviar-um-e-mail-para-uma-pessoa, como-aplicar-uma-doacao-unica-a-uma-assinatura
 --- CUERPO (HTML) ---
 <p>Os nomes de tela aparecem como na versão em espanhol do console.</p>
 
@@ -1074,7 +1242,7 @@ Relacionados: o-que-e-personas, como-criar-uma-transacao-ou-assinatura-pelo-perf
 <p>Você verá <em>"¡Link de pago creado con éxito!"</em> (Link de pagamento criado com sucesso!) e o e-mail para o qual foi enviado.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Posso enviar por WhatsApp pelo perfil?</strong> Não. Pelo perfil, o link é enviado só por e-mail, para o e-mail da pessoa.</p>
-<p><strong>Posso enviar um e-mail livre?</strong> Sim, com o botão "Enviar Mensaje" (Enviar mensagem) do perfil (remetente, <strong>Asunto</strong> — assunto — e <strong>Mensaje</strong>).</p>
+<p><strong>Posso enviar um e-mail livre?</strong> Sim, com o botão "Mensaje por email" (Mensagem por e-mail) do perfil.</p>
 === FIN ===
 ```
 
@@ -1107,7 +1275,91 @@ Relacionados: o-que-e-personas, como-ver-as-transacoes-e-assinaturas-de-uma-pess
 <li><strong>Escolha campanha e widget e crie.</strong> Clique em "Crear subscripcion" (Criar assinatura).</li>
 </ol>
 <h2>Perguntas frequentes</h2>
-<p><strong>Por que a opção Electrónica não aparece?</strong> Ela só fica disponível se a pessoa já tiver uma transação com cartão aprovada em um gateway que permite cobranças manuais. Caso contrário, você verá <em>"No hay pasarelas de pago configuradas"</em> (Não há gateways configurados); use <strong>Manual</strong> para um pagamento já recebido.</p>
+<p><strong>Por que a opção Electrónica não aparece?</strong> Ela fica disponível se a pessoa tem um cartão salvo em um gateway que permite cobranças manuais, ou se sua organização pode emitir Pix ou boleto. Se nenhuma das duas se aplica, ela fica desativada; use <strong>Manual</strong> para um pagamento já recebido.</p>
 <p><strong>Modo enhanced e Modo de reintentos são salvos?</strong> Não: por enquanto a assinatura é criada sem eles.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como criar um Pix ou boleto avulso pelo perfil de uma pessoa
+Slug: como-criar-um-pix-ou-boleto-avulso
+Categoría: Personas
+Resumen: Aprenda a criar uma doação única com Pix ou boleto para uma pessoa, mesmo sem cartão salvo.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-personas, como-criar-uma-transacao-ou-assinatura-pelo-perfil, como-aplicar-uma-doacao-unica-a-uma-assinatura
+--- CUERPO (HTML) ---
+<p>Se uma pessoa quer doar com Pix ou boleto, você pode criar a cobrança pelo perfil dela, mesmo sem cartão salvo.</p>
+<h2>Antes de começar</h2>
+<ul>
+<li>Para Pix, sua organização precisa de um gateway de Pix ativo (Infopago ou Pagar.me v5). Para boleto, o Pagar.me v5 ativo.</li>
+<li>Seu usuário precisa de permissão para operar transações bancárias.</li>
+<li>A pessoa precisa ter CPF ou CNPJ cadastrado.</li>
+</ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a janela.</strong> No perfil, clique em "Nueva transacción" (Nova transação).</li>
+<li><strong>Escolha "Electrónica" (Eletrônica) e clique em "Continuar".</strong></li>
+<li><strong>Escolha o método de pagamento.</strong> Em <strong>Método de pago</strong>, escolha <strong>Pix</strong> ou <strong>Boleto Bancario</strong>.</li>
+<li><strong>Preencha os dados.</strong> <strong>Monto</strong> (Valor), <strong>Campaña</strong> (Campanha) e <strong>Widget</strong> são obrigatórios. Para Pix, escolha a <strong>Pasarela de Pix</strong> (Gateway do Pix) se tiver dois e o prazo em <strong>Expira en</strong>, e clique em "Generar Pix" (Gerar Pix). Para boleto, confira o <strong>Vencimiento</strong> (hoje + 3 dias por padrão) e clique em "Generar boleto y enviar" (Gerar boleto e enviar).</li>
+</ol>
+<p>Com Pix, você verá a chave copia e cola para copiar ou enviar ao doador. Com boleto, a pessoa recebe por e-mail com a resposta automática <strong>Boleto: envío del boleto</strong>.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Uso para o mês atrasado de um doador mensal?</strong> Não: criaria uma doação separada. Gere um boleto pela assinatura ou aplique a doação à assinatura.</p>
+<p><strong>Por que a cobrança não é criada?</strong> O motivo aparece em vermelho. O mais comum é a pessoa não ter CPF ou CNPJ cadastrado.</p>
+<p><strong>Por que não vejo Pix nem boleto?</strong> Seu usuário precisa da permissão correspondente e sua organização, de um gateway de Pix ou boleto ativo.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como enviar um e-mail para uma pessoa
+Slug: como-enviar-um-e-mail-para-uma-pessoa
+Categoría: Personas
+Resumen: Aprenda a enviar um e-mail de texto livre para uma pessoa pelo perfil dela e a ver se foi enviado.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-personas, como-ver-os-eventos-de-uma-pessoa, como-enviar-links-personalizados-para-uma-pessoa
+--- CUERPO (HTML) ---
+<p>Pelo perfil de uma pessoa, você pode enviar a ela um e-mail escrito por você.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a janela.</strong> No perfil, clique em "Mensaje por email" (Mensagem por e-mail).</li>
+<li><strong>Escreva o assunto e a mensagem.</strong> Preencha <strong>Asunto del email</strong> (Assunto) e <strong>Mensaje</strong> (Mensagem). É enviado exatamente como escrito, em texto simples; os links colados ficam clicáveis.</li>
+<li><strong>Envie.</strong> Clique em "Enviar". A janela informa se ficou na fila, se não foi enviado (com o motivo) ou se falhou.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Por que não foi enviado?</strong> Só é enviado se a pessoa aceitou o canal e pode ser contatada: por exemplo, não é enviado se ela não tem e-mail, se o e-mail voltou ou se pediu para não receber e-mails.</p>
+<p><strong>Onde vejo o que foi enviado?</strong> Na aba <strong>Eventos</strong> do perfil.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como aplicar uma doação única a uma assinatura
+Slug: como-aplicar-uma-doacao-unica-a-uma-assinatura
+Categoría: Personas
+Resumen: Aprenda a usar uma doação única feita por um doador mensal para pagar a cobrança pendente da assinatura dele.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-personas, como-criar-um-pix-ou-boleto-avulso, como-ver-as-transacoes-e-assinaturas-de-uma-pessoa
+--- CUERPO (HTML) ---
+<p>Se um doador mensal pagou o mês com uma doação única separada, você pode aplicá-la à assinatura dele para que o mês fique pago e conte uma única vez.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra o menu da doação.</strong> No perfil, aba <strong>Transacciones</strong> (Transações), clique nos três pontos da doação <strong>Única</strong> e escolha <strong>Aplicar a una suscripción</strong> (Aplicar a uma assinatura).</li>
+<li><strong>Escolha a cobrança e confirme.</strong> Escolha a cobrança não paga da assinatura, escreva um motivo e confirme.</li>
+</ol>
+<p>A doação passa a ser a cobrança desse mês. A cobrança pendente no cartão e as novas tentativas dela são canceladas, e nenhuma doação nova é criada.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Quais doações podem ser aplicadas?</strong> Uma doação única aprovada e não reembolsada, da mesma pessoa e na mesma moeda, do mês atual ou dos dois anteriores.</p>
+<p><strong>Por que não há nada para escolher?</strong> Porque a pessoa não tem cobranças de assinatura não pagas no mês dessa doação.</p>
 === FIN ===
 ```

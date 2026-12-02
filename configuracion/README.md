@@ -1,6 +1,6 @@
 # Configuración
 
-Documentación de **Configuración**: los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo y cobros recurrentes.
+Documentación de **Configuración**: los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo, cobros recurrentes, captadores F2F, identificación de personas y llaves de API.
 
 > **[Volver al índice general](../README.md)**
 
@@ -35,7 +35,33 @@ También disponible en [inglés](./automatizacion-onboarding-guide.en.md) y [por
 También disponible en [inglés](./servicio-de-recurrencia-guide.en.md) y [portugués](./servicio-de-recurrencia-guide.pt.md).
 
 - Qué es el Servicio de recurrencia y para qué sirve
-- Cómo configurar modo, periodicidad, días de cobro y reintentos
+- Cómo configurar cuándo se cobra (Standard, Charities o Manual), los días de cobro y los reintentos
+- Cómo activar el modo manual
+
+### [Guía de Captadores (F2F)](./captadores-f2f-guide.md)
+
+También disponible en [inglés](./captadores-f2f-guide.en.md) y [portugués](./captadores-f2f-guide.pt.md).
+
+- Qué son los captadores y para qué sirven
+- Cómo registrar un captador
+- Cómo obtener el enlace y el QR de un captador
+- Cómo funciona el captador en el formulario
+- Cómo ver el reporte F2F por captador
+
+### [Guía de Identificación de personas](./identificacion-de-personas-guide.md)
+
+También disponible en [inglés](./identificacion-de-personas-guide.en.md) y [portugués](./identificacion-de-personas-guide.pt.md).
+
+- Qué es la identificación de personas
+- Cómo identificar personas por CPF
+
+### [Guía de Acceso API](./acceso-api-guide.md)
+
+También disponible en [inglés](./acceso-api-guide.en.md) y [portugués](./acceso-api-guide.pt.md).
+
+- Qué es el Acceso API y quién lo ve
+- Cómo crear una llave de API
+- Cómo reemplazar, desactivar o revocar una llave
 
 ## Audiencia
 
@@ -43,4 +69,4 @@ También disponible en [inglés](./servicio-de-recurrencia-guide.en.md) y [portu
 
 ---
 
-*Última actualización: 2026-10-26*
+*Última actualización: 2026-12-02*

@@ -133,7 +133,7 @@ A maioria dos snippets só pode ser adicionada uma vez por país; **Texto**, **I
 
 1. **Abra o snippet Medio de pago.** No editor do widget, escolha o país e clique no snippet **Medio de pago**.
    ![Snippet Medio de pago](img/como-configurar-los-metodos-de-pago-01.webp)
-2. **Escolha as periodicidades.** Em **Seleccionar periodicidades** marque **Única**, **Mensual** e/ou **Anual** (única, mensal, anual; pelo menos uma).
+2. **Escolha as periodicidades.** Em **Seleccionar periodicidades** marque **Única**, **Mensual**, **Trimestral**, **Semestral** e/ou **Anual** (única, mensal, trimestral, semestral, anual; pelo menos uma). Para as três últimas, veja "Como oferecer doações trimestrais, semestrais e anuais".
 3. **Escolha os gateways.** Em **Selecionar pasarelas de pago** escolha um ou vários.
 4. **Combine método e periodicidade.** Em **Empatar periodicidad y método de pago**, marque, para cada gateway e cada método (cartão, Pix, boleto etc.), em quais periodicidades ele é oferecido.
 5. **Ordene os métodos.** Em **Orden de los métodos de pago Única / Mensual / Anual**, arraste os métodos. Com o botão "set default" você marca o método pré-selecionado (aparece com uma estrela).
@@ -171,6 +171,31 @@ Ao terminar, o doador verá uma aba por frequência com seus valores sugeridos e
 - Se faltar a estrela em uma frequência, você verá *"Selecciona un monto predeterminado para: …"* (Selecione um valor padrão para: …).
 - O texto de **Editar texto de frecuencía** não é traduzido para outros idiomas.
 - Cada país tem seu próprio snippet Doação.
+
+## Como oferecer doações trimestrais, semestrais e anuais
+
+Além da doação única e da mensal, seu formulário pode oferecer doações **Trimestral** (a cada 3 meses), **Semestral** (a cada 6 meses) e **Anual** (a cada 12 meses). Este editor abre no console antigo.
+
+**Antes de começar:** a AFRUS habilita cada frequência por gateway. Enquanto não estiver habilitada, a opção não aparece no formulário, mesmo marcada no editor. Peça à AFRUS para confirmar quais gateways as têm antes de planejar uma campanha com elas.
+
+1. **Marque as frequências.** No editor do widget, abra o snippet **Medio de pago** (Meio de pagamento) e, em **Seleccionar periodicidades** (Selecionar periodicidades), marque as que quer oferecer: **Única**, **Mensual**, **Trimestral**, **Semestral** e/ou **Anual**.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+
+2. **Combine cada frequência com um gateway.** Em **Empatar periodicidad y método de pago** (Combinar periodicidade e método de pagamento), cada gateway tem uma grade com uma linha por método de pagamento e uma coluna por frequência. Marque onde cada frequência é oferecida. Uma frequência sem nenhuma caixa marcada não é oferecida no formulário. Role a grade para o lado para ver todas as frequências.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+
+3. **Defina os valores de cada frequência.** No snippet **Donación** (Doação), clique em "Configurar frecuencias" (Configurar frequências). A janela **Selecciones las cantidades por frecuencias** tem uma aba por frequência marcada: defina o **Mínimo** e os valores sugeridos, e marque o padrão com a estrela.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+
+4. **Salve.** Clique em **Guardar Snippet** e depois em "Guardar Widget". O doador verá uma aba por frequência acima dos valores.
+
+**Como são cobradas:**
+- A primeira cobrança é feita quando o doador se inscreve, como em uma doação mensal.
+- A próxima cobrança é no mesmo dia, 3, 6 ou 12 meses depois. Se esse dia não existir no mês, é usado o último dia do mês (por exemplo, uma trimestral de 31 de janeiro é cobrada em 30 de abril e depois em 31 de julho).
+- Se uma cobrança falha, as novas tentativas ficam dentro desse ciclo. Quando acabam, a próxima cobrança é a do ciclo seguinte, não a do mês seguinte.
+- No console, a assinatura e o detalhe da transação mostram a frequência. Tentar de novo, gerar um boleto para um ciclo, pausar e as demais ações do guia de Assinaturas funcionam igual.
+
+> **Atenção:** Trimestral, Semestral e Anual só são oferecidas em um gateway e método de pagamento cujas assinaturas a AFRUS cobra e que tenham essa frequência habilitada. Se nenhum gateway do formulário se encaixa, a aba não aparece, mesmo marcada.
 
 ## Scape recurrent: mostrar a doação única só como link
 
@@ -316,4 +341,4 @@ Em nenhum lugar do widget: ele é configurado por gateway, em **Ajustes de Organ
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-28*
+*Última atualização: 2026-12-02*

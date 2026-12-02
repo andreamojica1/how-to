@@ -13,6 +13,7 @@ También disponible en [inglés](./transacciones-guide.en.md) y [portugués](./t
 - Qué es Transacciones y para qué sirve
 - Cómo crear un agradecimiento con IA desde Transacciones
 - Cómo reembolsar una donación
+- Cómo reenviar la clave Pix de una donación pendiente
 - Cómo marcar como fraude una transacción
 - Cómo descargar un grupo de transacciones
 - Cómo filtrar un grupo de transacciones
@@ -25,4 +26,4 @@ También disponible en [inglés](./transacciones-guide.en.md) y [portugués](./t
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-02*

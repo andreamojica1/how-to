@@ -15,7 +15,7 @@ Resumen: Aprende qué es el módulo Suscripciones de AFRUS: la lista de las dona
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirve-suscripciones, como-cancelar-una-suscripcion, como-marcar-como-fraude-una-suscripcion, como-descargar-un-grupo-de-suscripciones, como-filtrar-un-grupo-de-suscripciones, cada-cuanto-se-cobran-las-recurrencias, como-cambiar-la-fecha-de-cobro-de-una-suscripcion
+Relacionados: para-que-sirve-suscripciones, como-cancelar-una-suscripcion, como-marcar-como-fraude-una-suscripcion, como-descargar-un-grupo-de-suscripciones, como-filtrar-un-grupo-de-suscripciones, cada-cuanto-se-cobran-las-recurrencias, como-cambiar-la-fecha-de-cobro-de-una-suscripcion, como-reintentar-un-cobro-fallido, como-generar-un-boleto-para-el-cobro-de-un-mes, como-pausar-una-donacion
 --- CUERPO (HTML) ---
 <p><strong>Suscripciones es la lista de las donaciones recurrentes de tu organización.</strong> La encuentras en el menú <strong>Suscripciones</strong>.</p>
 <p>Cada fila es una suscripción, no cada cobro mensual. Los cobros de cada mes aparecen en <strong>Transacciones</strong> y en el historial del detalle de la suscripción.</p>
@@ -192,9 +192,11 @@ Relacionados: que-es-suscripciones, como-descargar-un-grupo-de-suscripciones, co
 <li><strong>Suscripciones que cobra el motor de AFRUS:</strong> puedes elegir el día de cobro desde el botón "Modificar" del detalle de la suscripción.</li>
 </ul>
 <h2>Configuración de la recurrencia</h2>
-<p>En <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong> tu organización puede elegir <strong>Modo mejorado</strong> (Standard o Charities), <strong>Periodicidad</strong> (Mensual, Trimestral, Semestral o Anual) y <strong>Modo de reintento</strong> (Standard retries, Charities retries o Custom). La pantalla indica que los cambios se aplican a los próximos ciclos de cobro.</p>
+<p>En <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong> tu organización elige el <strong>Modo mejorado</strong> (Standard, Charities o Manual) y el <strong>Modo de reintento</strong>. La pantalla indica que los cambios se aplican a los próximos ciclos de cobro. Con el modo <strong>Manual</strong>, el motor no crea ni reintenta cobros: alguien de tu organización crea el cobro de cada mes.</p>
+<h2>Frecuencias</h2>
+<p>Cada suscripción se cobra con la frecuencia que el donante eligió en el formulario: mensual, trimestral, semestral o anual. Las trimestrales, semestrales y anuales se cobran el mismo día cada 3, 6 o 12 meses; si ese día no existe en el mes, se usa el último día del mes.</p>
 <h2>Preguntas frecuentes</h2>
-<p><strong>¿Cuántas veces se reintenta un cobro?</strong> En Recurrent Payments se hacen de 7 a 10 intentos de cobro al mes y se cobra de forma mensual, sin límite, hasta que tu organización cancele la suscripción. Con tarjetas de crédito, por defecto se hacen 3 reintentos durante 12 meses seguidos antes de cancelar la suscripción. Puedes ajustar los reintentos en <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong>.</p>
+<p><strong>¿Cuántas veces se reintenta un cobro?</strong> En Recurrent Payments se hacen de 7 a 10 intentos de cobro al mes y se cobra de forma mensual, sin límite, hasta que tu organización cancele la suscripción. Con tarjetas de crédito, por defecto se hacen 3 reintentos durante 12 meses seguidos antes de cancelar la suscripción. Puedes ajustar los reintentos en <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong>.</p>
 === FIN ===
 ```
 
@@ -231,6 +233,90 @@ En todas puedes cambiar también el monto.</li>
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo reintentar un cobro con tarjeta que falló
+Slug: como-reintentar-un-cobro-fallido
+Categoría: Suscripciones
+Resumen: Aprende a reintentar desde AFRUS el cobro mensual con tarjeta de una suscripción que fue rechazado.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-suscripciones, como-generar-un-boleto-para-el-cobro-de-un-mes, como-pausar-una-donacion, cada-cuanto-se-cobran-las-recurrencias
+--- CUERPO (HTML) ---
+<p>Si el cobro de este mes con tarjeta fue rechazado, puedes reintentarlo desde el detalle de la suscripción, sin esperar al siguiente reintento automático.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la suscripción.</strong> En <strong>Suscripciones</strong>, haz clic en el <strong>ID</strong> de la fila. Verás una etiqueta como "Cobro de diciembre fallido" y el botón <strong>Reintentar cobro de [mes]</strong>.</li>
+<li><strong>Pulsa "Reintentar cobro de [mes]".</strong> La ventana muestra el donante, el monto, la tarjeta, el último motivo de rechazo y los intentos fallidos del mes.</li>
+<li><strong>Escribe el motivo y confirma.</strong> Completa <strong>Motivo del reintento (obligatorio)</strong>, sin escribir datos de la tarjeta, y pulsa "Reintentar cobro".</li>
+</ol>
+<p>Verás si el cobro fue aprobado, rechazado (con el motivo de la pasarela), está en verificación o en curso. En los dos últimos casos, no lo reintentes: revisa el historial en unos minutos.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Por qué el botón está en gris?</strong> Porque ahora no se puede reintentar. Pasa el ratón por encima para ver el motivo: por ejemplo, el mes ya está pagado, no hay un cobro rechazado este mes o ya hay un reintento en curso.</p>
+<p><strong>¿Qué pasa con el cobro rechazado?</strong> Queda como está. Se crea un cobro nuevo y, si se aprueba, se cancelan los reintentos automáticos que quedaban ese mes.</p>
+<p><strong>¿Dónde está el botón?</strong> En el detalle de la suscripción, no en el de la persona.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo generar un boleto para el cobro de un mes
+Slug: como-generar-un-boleto-para-el-cobro-de-un-mes
+Categoría: Suscripciones
+Resumen: Aprende a enviar un boleto a un donante mensual para que pague un mes pendiente o fallido, sin crear una donación nueva.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-suscripciones, como-reintentar-un-cobro-fallido, como-pausar-una-donacion
+--- CUERPO (HTML) ---
+<p>Si un donante mensual quiere pagar con boleto un mes pendiente o fallido, puedes generarlo desde la suscripción. El boleto pasa a ser el cobro de ese mes, así que cuenta una sola vez.</p>
+<h2>Antes de empezar</h2>
+<ul>
+<li>La suscripción tiene que estar <strong>Activa</strong> y el donante necesita un CPF registrado.</li>
+<li>Tu organización necesita la pasarela Pagar.me v5 activa y tu usuario, permiso para operar transacciones bancarias.</li>
+<li>Solo se puede para el mes actual y los dos anteriores.</li>
+</ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la suscripción y busca el cobro.</strong> En <strong>Suscripciones</strong>, haz clic en el <strong>ID</strong> y baja hasta <strong>Historico</strong>. Busca el cobro del mes en estado <strong>Pendiente</strong> o <strong>Rechazado</strong>.</li>
+<li><strong>Abre el menú de la fila.</strong> Haz clic en los tres puntos y elige <strong>Generar boleto</strong>.</li>
+<li><strong>Revisa los datos y envía.</strong> Revisa <strong>Monto del boleto</strong>, <strong>Vencimiento</strong> (por defecto, hoy + 3 días) y, si quieres, escribe un <strong>Motivo (opcional)</strong>. Pulsa "Generar y enviar".</li>
+</ol>
+<p>El donante recibe el boleto por correo con el autoresponder <strong>Boleto: envío del boleto</strong>. Los reintentos pendientes con la tarjeta se cancelan y el próximo cobro mensual sigue programado.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Puedo enviar varios boletos a la vez?</strong> No. Cada boleto se genera desde su propia suscripción.</p>
+<p><strong>¿Se puede enviar por WhatsApp?</strong> No. El boleto solo se envía por correo.</p>
+<p><strong>¿Qué pasa si no lo paga?</strong> Si no se paga hasta 3 días después del vencimiento, el boleto se cancela y el mes cuenta como fallido.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo pausar una donación
+Slug: como-pausar-una-donacion
+Categoría: Suscripciones
+Resumen: Aprende a pausar una donación recurrente entre 1 y 12 meses sin cancelarla.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-suscripciones, como-cancelar-una-suscripcion, como-reintentar-un-cobro-fallido
+--- CUERPO (HTML) ---
+<p>Si un donante pide dejar de donar unos meses, puedes pausar su donación en lugar de cancelarla. La donación vuelve sola en la fecha indicada.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la suscripción.</strong> En <strong>Suscripciones</strong>, haz clic en el <strong>ID</strong> de la fila.</li>
+<li><strong>Pulsa "Pausar donación".</strong> Está en la sección <strong>Pausa de la donación</strong>.</li>
+<li><strong>Elige los meses y confirma.</strong> Elige los <strong>Meses de pausa</strong> (de 1 a 12), revisa la fecha de reanudación, escribe un motivo si quieres y pulsa "Pausar".</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Se cobran después los meses en pausa?</strong> No. Los meses en pausa no se cobran, ni ahora ni después.</p>
+<p><strong>¿Puedo terminar la pausa antes?</strong> Sí, desde la misma sección <strong>Pausa de la donación</strong>.</p>
+=== FIN ===
+```
 
 ## English
 
@@ -244,7 +330,7 @@ Resumen: Learn what the AFRUS Suscripciones (Subscriptions) module is: the list 
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-subscriptions-for, how-to-cancel-a-subscription, how-to-mark-a-subscription-as-fraud, how-to-download-a-group-of-subscriptions, how-to-filter-a-group-of-subscriptions, how-often-recurring-donations-are-charged, how-to-change-a-subscriptions-charge-date
+Relacionados: what-is-subscriptions-for, how-to-cancel-a-subscription, how-to-mark-a-subscription-as-fraud, how-to-download-a-group-of-subscriptions, how-to-filter-a-group-of-subscriptions, how-often-recurring-donations-are-charged, how-to-change-a-subscriptions-charge-date, how-to-retry-a-failed-charge, how-to-generate-a-boleto-for-a-months-charge, how-to-pause-a-donation
 --- CUERPO (HTML) ---
 <p><strong>Suscripciones (Subscriptions) is the list of your organization's recurring donations.</strong> You'll find it in the <strong>Suscripciones</strong> menu. Labels are shown as they appear in the Spanish version of the console.</p>
 <p>Each row is one subscription, not each monthly charge. Each month's charges appear in <strong>Transacciones</strong> (Transactions) and in the history of the subscription's detail.</p>
@@ -421,9 +507,11 @@ Relacionados: what-is-subscriptions, how-to-download-a-group-of-subscriptions, h
 <li><strong>Subscriptions charged by the AFRUS engine:</strong> you can choose the charge day with the "Modificar" (Modify) button in the subscription detail.</li>
 </ul>
 <h2>Recurrence settings</h2>
-<p>In <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong> (Organization settings &gt; Recurrence service) your organization can choose <strong>Modo mejorado</strong> (Enhanced mode: Standard or Charities), <strong>Periodicidad</strong> (Frequency: monthly, quarterly, semi-annual or annual) and <strong>Modo de reintento</strong> (Retry mode: Standard retries, Charities retries or Custom). The screen says changes apply to the next billing cycles.</p>
+<p>In <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong> (Settings &gt; Payments &gt; Recurrence service) your organization chooses the <strong>Modo mejorado</strong> (Enhanced mode: Standard, Charities or Manual) and the <strong>Modo de reintento</strong> (Retry mode). The screen says changes apply to the next billing cycles. In <strong>Manual</strong> mode the engine doesn't create or retry charges: someone in your organization creates each month's charge.</p>
+<h2>Frequencies</h2>
+<p>Each subscription is charged with the frequency the donor chose on the form: monthly, quarterly, semi-annual or annual. Quarterly, semi-annual and annual donations are charged on the same day every 3, 6 or 12 months; if that day doesn't exist in the month, the last day of the month is used.</p>
 <h2>Frequently asked questions</h2>
-<p><strong>How many times is a charge retried?</strong> With Recurrent Payments, 7 to 10 charge attempts are made each month, and the donation is charged monthly, with no limit, until your organization cancels the subscription. With credit cards, by default 3 retries are made over 12 consecutive months before the subscription is cancelled. You can adjust the retries in <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong> (Organization settings &gt; Recurrence service).</p>
+<p><strong>How many times is a charge retried?</strong> With Recurrent Payments, 7 to 10 charge attempts are made each month, and the donation is charged monthly, with no limit, until your organization cancels the subscription. With credit cards, by default 3 retries are made over 12 consecutive months before the subscription is cancelled. You can adjust the retries in <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong> (Settings &gt; Payments &gt; Recurrence service).</p>
 === FIN ===
 ```
 
@@ -460,6 +548,90 @@ In all of them you can also change the amount.</li>
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to retry a failed card charge
+Slug: how-to-retry-a-failed-charge
+Categoría: Suscripciones
+Resumen: Learn how to retry from AFRUS a subscription's monthly card charge that was declined.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-subscriptions, how-to-generate-a-boleto-for-a-months-charge, how-to-pause-a-donation, how-often-recurring-donations-are-charged
+--- CUERPO (HTML) ---
+<p>If this month's card charge was declined, you can retry it from the subscription's detail, without waiting for the next automatic retry.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the subscription.</strong> In <strong>Suscripciones</strong>, click the row's <strong>ID</strong>. You'll see a label such as "Cobro de diciembre fallido" (December charge failed) and the <strong>Reintentar cobro de [mes]</strong> (Retry [month] charge) button.</li>
+<li><strong>Click "Reintentar cobro de [mes]".</strong> The window shows the donor, amount, card, last decline reason and the month's failed attempts.</li>
+<li><strong>Write the reason and confirm.</strong> Fill in <strong>Motivo del reintento (obligatorio)</strong> (Retry reason, required), without typing card details, and click "Reintentar cobro" (Retry charge).</li>
+</ol>
+<p>You'll see whether the charge was approved, declined (with the gateway's reason), is being verified or is in progress. In the last two cases, don't retry: check the history in a few minutes.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Why is the button grey?</strong> Because it can't be retried right now. Hover over it to see why: for example, the month is already paid, there's no declined charge this month, or a retry is already in progress.</p>
+<p><strong>What happens to the declined charge?</strong> It stays as it was. A new charge is created and, if it's approved, the remaining automatic retries for that month are cancelled.</p>
+<p><strong>Where is the button?</strong> On the subscription's detail, not on the person's.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to generate a boleto for a month's charge
+Slug: how-to-generate-a-boleto-for-a-months-charge
+Categoría: Suscripciones
+Resumen: Learn how to send a monthly donor a boleto to pay a pending or failed month, without creating a new donation.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-subscriptions, how-to-retry-a-failed-charge, how-to-pause-a-donation
+--- CUERPO (HTML) ---
+<p>If a monthly donor wants to pay a pending or failed month with a boleto (Brazilian bank slip), you can generate it from the subscription. The boleto becomes that month's charge, so it counts only once.</p>
+<h2>Before you start</h2>
+<ul>
+<li>The subscription must be <strong>Activa</strong> (Active) and the donor needs a registered CPF.</li>
+<li>Your organization needs the Pagar.me v5 gateway active, and your user needs permission to operate bank transactions.</li>
+<li>It's only possible for the current month and the two previous ones.</li>
+</ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the subscription and find the charge.</strong> In <strong>Suscripciones</strong>, click the <strong>ID</strong> and scroll down to <strong>Historico</strong> (History). Find the month's charge with status <strong>Pendiente</strong> (Pending) or <strong>Rechazado</strong> (Declined).</li>
+<li><strong>Open the row menu.</strong> Click the three dots and choose <strong>Generar boleto</strong> (Generate boleto).</li>
+<li><strong>Check the details and send.</strong> Check <strong>Monto del boleto</strong> (Boleto amount), <strong>Vencimiento</strong> (Due date; by default, today + 3 days) and, optionally, write a <strong>Motivo (opcional)</strong> (Reason). Click "Generar y enviar" (Generate and send).</li>
+</ol>
+<p>The donor receives the boleto by email through the <strong>Boleto: envío del boleto</strong> autoresponder. Pending card retries are cancelled and the next monthly charge stays scheduled.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Can I send several boletos at once?</strong> No. Each boleto is generated from its own subscription.</p>
+<p><strong>Can it be sent by WhatsApp?</strong> No. The boleto is only sent by email.</p>
+<p><strong>What if the donor doesn't pay?</strong> If it isn't paid within 3 days after the due date, the boleto is cancelled and the month counts as failed.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to pause a donation
+Slug: how-to-pause-a-donation
+Categoría: Suscripciones
+Resumen: Learn how to pause a recurring donation for 1 to 12 months without cancelling it.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-subscriptions, how-to-cancel-a-subscription, how-to-retry-a-failed-charge
+--- CUERPO (HTML) ---
+<p>If a donor asks to stop donating for a few months, you can pause their donation instead of cancelling it. The donation resumes on its own on the date shown.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the subscription.</strong> In <strong>Suscripciones</strong>, click the row's <strong>ID</strong>.</li>
+<li><strong>Click "Pausar donación"</strong> (Pause donation). It's in the <strong>Pausa de la donación</strong> (Donation pause) section.</li>
+<li><strong>Choose the months and confirm.</strong> Choose the <strong>Meses de pausa</strong> (Months to pause, 1 to 12), check the resume date, optionally write a reason and click "Pausar" (Pause).</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Are paused months charged later?</strong> No. Paused months aren't charged, neither now nor later.</p>
+<p><strong>Can I end the pause early?</strong> Yes, from the same <strong>Pausa de la donación</strong> section.</p>
+=== FIN ===
+```
 
 ## Português
 
@@ -473,7 +645,7 @@ Resumen: Aprenda o que é o módulo Suscripciones (Assinaturas) da AFRUS: a list
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-serve-assinaturas, como-cancelar-uma-assinatura, como-marcar-uma-assinatura-como-fraude, como-baixar-um-grupo-de-assinaturas, como-filtrar-um-grupo-de-assinaturas, de-quanto-em-quanto-tempo-as-recorrencias-sao-cobradas, como-mudar-a-data-de-cobranca-de-uma-assinatura
+Relacionados: para-que-serve-assinaturas, como-cancelar-uma-assinatura, como-marcar-uma-assinatura-como-fraude, como-baixar-um-grupo-de-assinaturas, como-filtrar-um-grupo-de-assinaturas, de-quanto-em-quanto-tempo-as-recorrencias-sao-cobradas, como-mudar-a-data-de-cobranca-de-uma-assinatura, como-tentar-de-novo-uma-cobranca-com-falha, como-gerar-um-boleto-para-a-cobranca-de-um-mes, como-pausar-uma-doacao
 --- CUERPO (HTML) ---
 <p><strong>Suscripciones (Assinaturas) é a lista das doações recorrentes da sua organização.</strong> Você a encontra no menu <strong>Suscripciones</strong>. Os nomes de tela aparecem como na versão em espanhol do console.</p>
 <p>Cada linha é uma assinatura, não cada cobrança mensal. As cobranças de cada mês aparecem em <strong>Transacciones</strong> (Transações) e no histórico do detalhe da assinatura.</p>
@@ -650,9 +822,11 @@ Relacionados: o-que-e-assinaturas, como-baixar-um-grupo-de-assinaturas, como-fil
 <li><strong>Assinaturas cobradas pelo motor da AFRUS:</strong> você pode escolher o dia de cobrança pelo botão "Modificar" no detalhe da assinatura.</li>
 </ul>
 <h2>Configuração da recorrência</h2>
-<p>Em <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong> (Ajustes da organização &gt; Serviço de recorrência) sua organização pode escolher <strong>Modo mejorado</strong> (Modo aprimorado: Standard ou Charities), <strong>Periodicidad</strong> (Periodicidade: mensal, trimestral, semestral ou anual) e <strong>Modo de reintento</strong> (Modo de nova tentativa: Standard retries, Charities retries ou Custom). A tela informa que as mudanças se aplicam aos próximos ciclos de cobrança.</p>
+<p>Em <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong> (Configuração &gt; Pagamentos &gt; Serviço de recorrência) sua organização escolhe o <strong>Modo mejorado</strong> (Modo aprimorado: Standard, Charities ou Manual) e o <strong>Modo de reintento</strong> (Modo de nova tentativa). A tela informa que as mudanças se aplicam aos próximos ciclos de cobrança. No modo <strong>Manual</strong>, o motor não cria nem tenta de novo cobranças: alguém da sua organização cria a cobrança de cada mês.</p>
+<h2>Frequências</h2>
+<p>Cada assinatura é cobrada com a frequência que o doador escolheu no formulário: mensal, trimestral, semestral ou anual. As trimestrais, semestrais e anuais são cobradas no mesmo dia a cada 3, 6 ou 12 meses; se esse dia não existir no mês, usa-se o último dia do mês.</p>
 <h2>Perguntas frequentes</h2>
-<p><strong>Quantas vezes uma cobrança é tentada de novo?</strong> No Recurrent Payments, são feitas de 7 a 10 tentativas de cobrança por mês, e a cobrança é mensal, sem limite, até que sua organização cancele a assinatura. Com cartões de crédito, por padrão são feitas 3 novas tentativas durante 12 meses seguidos antes de cancelar a assinatura. Você pode ajustar as novas tentativas em <strong>Ajustes de Organización &gt; Servicio de recurrencia</strong> (Ajustes da organização &gt; Serviço de recorrência).</p>
+<p><strong>Quantas vezes uma cobrança é tentada de novo?</strong> No Recurrent Payments, são feitas de 7 a 10 tentativas de cobrança por mês, e a cobrança é mensal, sem limite, até que sua organização cancele a assinatura. Com cartões de crédito, por padrão são feitas 3 novas tentativas durante 12 meses seguidos antes de cancelar a assinatura. Você pode ajustar as novas tentativas em <strong>Configuración &gt; Pagos &gt; Servicio de recurrencia</strong> (Configuração &gt; Pagamentos &gt; Serviço de recorrência).</p>
 === FIN ===
 ```
 
@@ -686,5 +860,90 @@ Em todas você também pode mudar o valor.</li>
 <p><strong>Dá para desfazer?</strong> Sim: clique de novo em "Modificar" e coloque a data anterior.</p>
 <p><strong>Por que não consigo mudar?</strong> Alguns gateways não permitem pela AFRUS (<em>"Este gateway actualmente no soporta la actualización de suscripciones."</em>), e assinaturas que esperam a aceitação do pagador não podem ser modificadas. Com Recurrent Payments não há campo de data: o dia da cobrança depende do dia em que o doador pagou e vai sendo antecipado, até possivelmente chegar ao primeiro dia do mês.</p>
 <p><strong>Por que a mensagem aparece em inglês?</strong> Na janela "Modificar fecha" a confirmação aparece como <em>"Update subscription"</em>. É normal.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como tentar de novo uma cobrança com cartão que falhou
+Slug: como-tentar-de-novo-uma-cobranca-com-falha
+Categoría: Suscripciones
+Resumen: Aprenda a tentar de novo, pela AFRUS, a cobrança mensal com cartão de uma assinatura que foi recusada.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-assinaturas, como-gerar-um-boleto-para-a-cobranca-de-um-mes, como-pausar-uma-doacao, de-quanto-em-quanto-tempo-as-recorrencias-sao-cobradas
+--- CUERPO (HTML) ---
+<p>Se a cobrança deste mês com cartão foi recusada, você pode tentar de novo pelo detalhe da assinatura, sem esperar a próxima tentativa automática.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a assinatura.</strong> Em <strong>Suscripciones</strong>, clique no <strong>ID</strong> da linha. Você verá uma etiqueta como "Cobro de diciembre fallido" (Cobrança de dezembro com falha) e o botão <strong>Reintentar cobro de [mes]</strong>.</li>
+<li><strong>Clique em "Reintentar cobro de [mes]".</strong> A janela mostra o doador, o valor, o cartão, o último motivo de recusa e as tentativas com falha do mês.</li>
+<li><strong>Escreva o motivo e confirme.</strong> Preencha <strong>Motivo del reintento (obligatorio)</strong> (Motivo, obrigatório), sem escrever dados do cartão, e clique em "Reintentar cobro".</li>
+</ol>
+<p>Você verá se a cobrança foi aprovada, recusada (com o motivo do gateway), está em verificação ou em andamento. Nos dois últimos casos, não tente de novo: confira o histórico em alguns minutos.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Por que o botão está cinza?</strong> Porque agora não dá para tentar de novo. Passe o mouse por cima para ver o motivo: por exemplo, o mês já está pago, não há cobrança recusada neste mês ou já há uma nova tentativa em andamento.</p>
+<p><strong>O que acontece com a cobrança recusada?</strong> Fica como estava. É criada uma cobrança nova e, se for aprovada, as novas tentativas automáticas que restavam no mês são canceladas.</p>
+<p><strong>Onde fica o botão?</strong> No detalhe da assinatura, não no da pessoa.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como gerar um boleto para a cobrança de um mês
+Slug: como-gerar-um-boleto-para-a-cobranca-de-um-mes
+Categoría: Suscripciones
+Resumen: Aprenda a enviar um boleto a um doador mensal para pagar um mês pendente ou com falha, sem criar uma doação nova.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-assinaturas, como-tentar-de-novo-uma-cobranca-com-falha, como-pausar-uma-doacao
+--- CUERPO (HTML) ---
+<p>Se um doador mensal quer pagar com boleto um mês pendente ou com falha, você pode gerá-lo pela assinatura. O boleto passa a ser a cobrança desse mês, então conta uma única vez.</p>
+<h2>Antes de começar</h2>
+<ul>
+<li>A assinatura precisa estar <strong>Activa</strong> (Ativa) e o doador precisa ter CPF cadastrado.</li>
+<li>Sua organização precisa do gateway Pagar.me v5 ativo e o seu usuário, de permissão para operar transações bancárias.</li>
+<li>Só é possível para o mês atual e os dois anteriores.</li>
+</ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a assinatura e encontre a cobrança.</strong> Em <strong>Suscripciones</strong>, clique no <strong>ID</strong> e desça até <strong>Historico</strong>. Encontre a cobrança do mês com status <strong>Pendiente</strong> (Pendente) ou <strong>Rechazado</strong> (Recusado).</li>
+<li><strong>Abra o menu da linha.</strong> Clique nos três pontos e escolha <strong>Generar boleto</strong> (Gerar boleto).</li>
+<li><strong>Confira os dados e envie.</strong> Confira <strong>Monto del boleto</strong> (Valor), <strong>Vencimiento</strong> (por padrão, hoje + 3 dias) e, se quiser, escreva um <strong>Motivo (opcional)</strong>. Clique em "Generar y enviar" (Gerar e enviar).</li>
+</ol>
+<p>O doador recebe o boleto por e-mail com a resposta automática <strong>Boleto: envío del boleto</strong>. As novas tentativas pendentes no cartão são canceladas e a próxima cobrança mensal continua agendada.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Posso enviar vários boletos de uma vez?</strong> Não. Cada boleto é gerado a partir da sua própria assinatura.</p>
+<p><strong>Dá para enviar por WhatsApp?</strong> Não. O boleto só é enviado por e-mail.</p>
+<p><strong>E se o doador não pagar?</strong> Se não for pago até 3 dias depois do vencimento, o boleto é cancelado e o mês conta como falho.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como pausar uma doação
+Slug: como-pausar-uma-doacao
+Categoría: Suscripciones
+Resumen: Aprenda a pausar uma doação recorrente de 1 a 12 meses sem cancelá-la.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-assinaturas, como-cancelar-uma-assinatura, como-tentar-de-novo-uma-cobranca-com-falha
+--- CUERPO (HTML) ---
+<p>Se um doador pede para parar de doar por alguns meses, você pode pausar a doação em vez de cancelá-la. A doação volta sozinha na data indicada.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a assinatura.</strong> Em <strong>Suscripciones</strong>, clique no <strong>ID</strong> da linha.</li>
+<li><strong>Clique em "Pausar donación"</strong> (Pausar doação). Fica na seção <strong>Pausa de la donación</strong>.</li>
+<li><strong>Escolha os meses e confirme.</strong> Escolha os <strong>Meses de pausa</strong> (de 1 a 12), confira a data de retomada, escreva um motivo se quiser e clique em "Pausar".</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Os meses pausados são cobrados depois?</strong> Não. Os meses pausados não são cobrados, nem agora nem depois.</p>
+<p><strong>Posso encerrar a pausa antes?</strong> Sim, na mesma seção <strong>Pausa de la donación</strong>.</p>
 === FIN ===
 ```

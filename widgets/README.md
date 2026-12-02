@@ -17,6 +17,7 @@ También disponible en [inglés](./widgets-guide.en.md) y [portugués](./widgets
 - Snippets obligatorios y opcionales
 - Cómo configurar los métodos de pago
 - Cómo configurar el snippet Donación (montos, imágenes, única y mensual)
+- Cómo ofrecer donaciones trimestrales, semestrales y anuales
 - Scape recurrent: la donación única como enlace
 - Cards de conversión: de única a recurrente
 - Cover your cost
@@ -30,4 +31,4 @@ También disponible en [inglés](./widgets-guide.en.md) y [portugués](./widgets
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-02*

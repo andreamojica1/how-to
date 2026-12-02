@@ -1,6 +1,6 @@
 # Guía de Suscripciones
 
-Después de leer esta guía sabrás qué es el módulo Suscripciones, para qué sirve y cómo filtrar, descargar, modificar, cancelar o marcar como fraude las donaciones recurrentes de tu organización.
+Después de leer esta guía sabrás qué es el módulo Suscripciones, para qué sirve y cómo filtrar, descargar, modificar, reintentar, pausar, cancelar o marcar como fraude las donaciones recurrentes de tu organización, y cómo generar un boleto para el cobro de un mes.
 
 *Módulo: Suscripciones · Menú: **Suscripciones** · Audiencia: equipos de recaudación, atención a donantes y administración*
 
@@ -10,7 +10,7 @@ Después de leer esta guía sabrás qué es el módulo Suscripciones, para qué 
 
 **Suscripciones es la lista de las donaciones recurrentes de tu organización.** Cada fila es una suscripción, no cada cobro mensual: los cobros de cada mes aparecen en **Transacciones** y en el historial del detalle de la suscripción.
 
-Desde aquí puedes buscar y filtrar suscripciones, exportarlas, marcarlas como fraude y entrar a su detalle para modificarlas o cancelarlas.
+Desde aquí puedes buscar y filtrar suscripciones, exportarlas, marcarlas como fraude y entrar a su detalle para modificarlas, reintentar un cobro fallido, generar un boleto, pausarlas o cancelarlas.
 
 ## Para qué sirve
 
@@ -18,6 +18,8 @@ Desde aquí puedes buscar y filtrar suscripciones, exportarlas, marcarlas como f
 - **Encontrar la suscripción de un donante.** Busca por nombre, documento, correo, teléfono o ID.
 - **Descargar un grupo de suscripciones.** Exporta en Excel las suscripciones que filtraste para analizarlas o compartirlas.
 - **Cambiar el monto o la fecha de cobro.** Atiende las peticiones de tus donantes sin que tengan que donar de nuevo.
+- **Recuperar un cobro fallido.** Reintenta el cobro con tarjeta o envía un boleto para ese mes, sin crear una donación nueva.
+- **Pausar una donación.** Cuando el donante pide parar unos meses, en lugar de cancelarla.
 - **Cancelar una suscripción.** Cuando el donante lo pide.
 - **Marcar suscripciones fraudulentas.** Para sacarlas de tus listas y reportes.
 
@@ -113,6 +115,78 @@ Al terminar verás *"Suscripción actualizada correctamente."* o *"Suscripción 
 
 > **¿Se puede deshacer?** Sí. Puedes volver a pulsar "Modificar" y poner la fecha o el monto anteriores.
 
+## Cómo reintentar un cobro con tarjeta que falló
+
+**Antes de empezar:** el reintento manual es para suscripciones con tarjeta que cobra el motor de recurrencia de AFRUS. El botón está en el detalle de la suscripción, no en el de la persona.
+
+1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila. Si el cobro de este mes con tarjeta fue rechazado, verás una etiqueta como *"Cobro de diciembre fallido"* junto al estado y el botón naranja **Reintentar cobro de [mes]**.
+   ![Detalle de una suscripción activa con la etiqueta Cobro de diciembre fallido y el botón Reintentar cobro de diciembre](img/como-reintentar-un-cobro-fallido-01.webp)
+
+2. **Pulsa "Reintentar cobro de [mes]".** Se abre la ventana **Reintentar el cobro de [mes]** con el donante, el monto, la tarjeta, el último motivo de rechazo y los intentos fallidos del mes. Así compruebas que estás reintentando el cobro correcto.
+
+3. **Escribe el motivo y confirma.** En **Motivo del reintento (obligatorio)** explica por qué reintentas (por ejemplo, *"el donante confirmó que ya tiene fondos"*). Queda registrado con tu usuario. Nunca escribas datos de la tarjeta. Luego pulsa "Reintentar cobro".
+   ![Ventana Reintentar el cobro de diciembre con el campo Motivo del reintento y el botón Reintentar cobro](img/como-reintentar-un-cobro-fallido-02.webp)
+
+Al terminar verás uno de estos resultados: **cobro aprobado** (el mes queda pagado), **cobro rechazado** (con el motivo de la pasarela; puedes intentarlo de nuevo más tarde), **en verificación** o **en curso**. En los dos últimos casos no lo reintentes: revisa el **Historico** de la suscripción en unos minutos.
+
+> **¿Se puede deshacer?** No. Si el cobro se aprueba, el dinero se cobra al donante. Si necesitas devolverlo, reembólsalo desde **Transacciones** (ver la guía de Transacciones).
+
+> **Ten en cuenta:**
+> - Se crea un cobro nuevo y el rechazado queda como está. Si el nuevo se aprueba, se cancelan los reintentos automáticos que quedaban ese mes.
+> - Si el botón aparece en gris, no se puede reintentar ahora. Pasa el ratón por encima para ver el motivo: por ejemplo, que el cobro del mes ya está pagado, que este mes no tiene un cobro rechazado, que la suscripción no está activa, que la pasarela cobra por su cuenta o que ya hay un reintento en curso o programado para hoy.
+> - Si tu organización usa el modo **Manual** (ver "Cada cuánto se cobran las recurrencias"), el motor no reintenta cobros.
+
+## Cómo generar un boleto para el cobro de un mes
+
+Úsalo cuando un donante mensual quiere pagar un mes pendiente o fallido con boleto. El boleto pasa a ser el cobro de ese mes, así que cuenta una sola vez.
+
+**Antes de empezar:**
+- La suscripción tiene que estar **Activa**.
+- Tu organización necesita la pasarela Pagar.me v5 activa y tu usuario, permiso para operar transacciones bancarias. Si no ves la opción, pide acceso al administrador de tu organización.
+- El donante necesita un CPF registrado.
+- Solo se puede para el mes actual y los dos anteriores, y si ese mes no está pagado ni tiene ya un boleto pendiente.
+
+1. **Abre la suscripción y busca el cobro.** En **Suscripciones**, haz clic en el **ID** de la fila y baja hasta la tabla **Historico**. Busca el cobro del mes, en estado **Pendiente** o **Rechazado**.
+
+2. **Abre el menú de la fila.** Haz clic en los tres puntos al inicio de la fila y elige **Generar boleto**. Si en su lugar aparece la opción de ver el boleto, ese mes ya tiene uno: no crees otro.
+   ![Tabla Historico con el menú de la fila abierto y la opción Generar boleto](img/como-generar-un-boleto-para-un-mes-01.webp)
+
+3. **Revisa los datos y envía.** En la ventana **Generar boleto para el cobro**:
+   - **Monto del boleto:** viene con el monto de la suscripción. Si lo cambias, solo cambia este cobro.
+   - **Vencimiento:** por defecto, hoy + 3 días.
+   - **Motivo (opcional):** por ejemplo, *"el donante pidió pagar con boleto"*.
+   - **Envío al donante:** muestra a qué correo se enviará y con qué autoresponder.
+
+   Pulsa "Generar y enviar".
+   ![Ventana Generar boleto para el cobro con monto, vencimiento, motivo, envío al donante y el botón Generar y enviar](img/como-generar-un-boleto-para-un-mes-02.webp)
+
+Al terminar, el donante recibe el boleto por correo con el autoresponder **Boleto: envío del boleto**. El boleto pasa a ser el cobro de ese mes: los reintentos pendientes con la tarjeta se cancelan y el próximo cobro mensual sigue programado. No se crea una donación nueva.
+
+> **¿Se puede deshacer?** No desde AFRUS. Si el boleto no se paga hasta 3 días después del vencimiento, se cancela solo y el mes cuenta como fallido.
+
+> **Ten en cuenta:**
+> - Los boletos se generan uno por uno; no hay envío masivo.
+> - El boleto solo se envía por correo, no por WhatsApp.
+> - Puedes editar el texto del correo en **Interacciones > Autoresponders**, como cualquier otro autoresponder.
+
+## Cómo pausar una donación
+
+Úsalo cuando el donante pide dejar de donar unos meses sin cancelar. La donación vuelve sola en la fecha indicada.
+
+1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila. En una suscripción activa verás la sección **Pausa de la donación**.
+
+2. **Pulsa "Pausar donación".**
+   ![Sección Pausa de la donación con el botón Pausar donación](img/como-pausar-una-donacion-01.webp)
+
+3. **Elige los meses y confirma.** En la ventana **Pausar donación**, elige los **Meses de pausa** (de 1 a 12). La ventana te muestra la fecha en que se reanudará: *"Se reanudará automáticamente el …"*. Si quieres, escribe un **Motivo (opcional)** y pulsa "Pausar".
+   ![Ventana Pausar donación con Meses de pausa, la fecha de reanudación, el motivo opcional y el botón Pausar](img/como-pausar-una-donacion-02.webp)
+
+Al terminar, la suscripción queda en pausa hasta la fecha indicada. Puedes terminar la pausa antes desde la misma sección.
+
+> **¿Se puede deshacer?** Sí. Puedes terminar la pausa antes de tiempo desde la sección **Pausa de la donación**.
+
+> **Ten en cuenta:** los meses en pausa no se cobran, ni ahora ni después. Al reanudar, el siguiente cobro sigue la periodicidad de la donación (mensual, trimestral, semestral o anual).
+
 ## Cómo cancelar una suscripción
 
 **Antes de empezar:** solo se pueden cancelar suscripciones en estado **Activa** o **Fallido** (con algunas pasarelas, también **Pendiente** y **Revisión pendiente**). El botón aparece en cualquier estado, pero en los demás la cancelación da error.
@@ -167,11 +241,13 @@ Depende de la pasarela de pago de cada suscripción:
 | Recurrent Payments | La pasarela | El día de cobro depende del día en que el donante pagó y se va adelantando, hasta posiblemente llegar al primer día del mes |
 | Suscripciones que cobra el motor de AFRUS | AFRUS | Puedes elegir el día de cobro con "Modificar" (ver "Cómo cambiar la fecha de cobro") |
 
-Además, en **Ajustes de Organización > Servicio de recurrencia** (pantalla **Configuración del Motor de Recurrencia**) tu organización puede elegir **Modo mejorado** (Standard o Charities), **Periodicidad** (Mensual, Trimestral, Semestral o Anual) y **Modo de reintento** (Standard retries, Charities retries o Custom). La pantalla indica: *"Los cambios se aplicarán a los próximos ciclos de cobro."*
+Además, en **Configuración > Pagos > Servicio de recurrencia** (pantalla **Configuración del Motor de Recurrencia**) tu organización elige el **Modo mejorado** (Standard, Charities o Manual) y el **Modo de reintento**. La pantalla indica: *"Los cambios se aplicarán a los próximos ciclos de cobro."* Con el modo **Manual**, el motor no crea ni reintenta cobros: alguien de tu organización crea el cobro de cada mes. Más detalles en la guía de Servicio de recurrencia.
+
+**Frecuencias.** La periodicidad ya no se configura en el Servicio de recurrencia: cada suscripción se cobra con la frecuencia que el donante eligió en el formulario (mensual, trimestral, semestral o anual). Las trimestrales, semestrales y anuales se cobran el mismo día cada 3, 6 o 12 meses; si ese día no existe en el mes, se usa el último día del mes. Si un cobro falla, los reintentos quedan dentro de ese ciclo.
 
 > **Reintentos y cancelación:**
 > - **Recurrent Payments:** se hacen de 7 a 10 intentos de cobro al mes y se cobra de forma mensual, sin límite, hasta que tu organización cancele la suscripción.
-> - **Tarjetas de crédito:** por defecto se hacen 3 reintentos durante 12 meses seguidos antes de cancelar la suscripción. Puedes ajustar los reintentos en **Ajustes de Organización > Servicio de recurrencia**.
+> - **Tarjetas de crédito:** por defecto se hacen 3 reintentos durante 12 meses seguidos antes de cancelar la suscripción. Puedes ajustar los reintentos en **Configuración > Pagos > Servicio de recurrencia**.
 
 ## Estados de una suscripción
 
@@ -203,10 +279,19 @@ En **Transacciones**, o en el historial del detalle de la suscripción.
 No. La cancelación desde AFRUS es siempre inmediata.
 
 **¿Puedo reactivar una suscripción cancelada?**
-No. El donante tendrá que crear una nueva donación recurrente.
+No. El donante tendrá que crear una nueva donación recurrente. Si el donante solo quiere parar unos meses, mejor pausa la donación (ver "Cómo pausar una donación").
+
+**¿Por qué no veo el botón para reintentar un cobro?**
+Está en el detalle de la suscripción, no en el de la persona. Si aparece en gris, pasa el ratón por encima para ver el motivo.
+
+**¿Puedo enviar los boletos de varios donantes a la vez?**
+No. Cada boleto se genera desde su propia suscripción.
+
+**¿Cómo sé si un mes ya tiene boleto?**
+En el menú de la fila del **Historico**, en lugar de **Generar boleto** verás la opción para ver el boleto. No crees otro.
 
 ---
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-27*
+*Última actualización: 2026-12-02*

@@ -131,7 +131,7 @@ La mayoría de los snippets solo se pueden agregar una vez por país; **Texto**,
 
 1. **Abre el snippet Medio de pago.** En el editor del widget, elige el país y haz clic en el snippet **Medio de pago**.
    ![Snippet Medio de pago](img/como-configurar-los-metodos-de-pago-01.webp)
-2. **Elige las periodicidades.** En **Seleccionar periodicidades** marca **Única**, **Mensual** y/o **Anual** (al menos una).
+2. **Elige las periodicidades.** En **Seleccionar periodicidades** marca **Única**, **Mensual**, **Trimestral**, **Semestral** y/o **Anual** (al menos una). Para las tres últimas, ver "Cómo ofrecer donaciones trimestrales, semestrales y anuales".
 3. **Elige las pasarelas.** En **Selecionar pasarelas de pago** elige una o varias.
 4. **Empata método y periodicidad.** En **Empatar periodicidad y método de pago**, marca para cada pasarela y cada método (tarjeta, Pix, boleto, etc.) en qué periodicidades se ofrece.
 5. **Ordena los métodos.** En **Orden de los métodos de pago Única / Mensual / Anual**, arrastra los métodos. Con el botón "set default" marcas el método preseleccionado (aparece con una estrella).
@@ -169,6 +169,31 @@ Al terminar, el donante verá una pestaña por frecuencia con tus montos sugerid
 - Si falta la estrella en una frecuencia, verás *"Selecciona un monto predeterminado para: …"*.
 - El texto de **Editar texto de frecuencía** no se traduce a otros idiomas.
 - Cada país tiene su propio snippet Donación.
+
+## Cómo ofrecer donaciones trimestrales, semestrales y anuales
+
+Además de la donación única y la mensual, tu formulario puede ofrecer donaciones **Trimestral** (cada 3 meses), **Semestral** (cada 6 meses) y **Anual** (cada 12 meses). Este editor se abre en la consola anterior.
+
+**Antes de empezar:** AFRUS habilita cada frecuencia por pasarela. Mientras no esté habilitada, la opción no aparece en el formulario aunque la marques en el editor. Pide a AFRUS que confirme qué pasarelas las tienen antes de planear una campaña con ellas.
+
+1. **Marca las frecuencias.** En el editor del widget, abre el snippet **Medio de pago** y, en **Seleccionar periodicidades**, marca las que quieres ofrecer: **Única**, **Mensual**, **Trimestral**, **Semestral** y/o **Anual**.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+
+2. **Empata cada frecuencia con una pasarela.** En **Empatar periodicidad y método de pago**, cada pasarela tiene una grilla con una fila por método de pago y una columna por frecuencia. Marca dónde se ofrece cada frecuencia. Una frecuencia sin ninguna casilla marcada no se ofrece en el formulario. Desplaza la grilla hacia el lado para ver todas las frecuencias.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+
+3. **Define los montos de cada frecuencia.** En el snippet **Donación**, haz clic en "Configurar frecuencias". En la ventana **Selecciones las cantidades por frecuencias** hay una pestaña por frecuencia marcada: define el **Mínimo** y los montos sugeridos, y marca con la estrella el predeterminado.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+
+4. **Guarda.** Haz clic en **Guardar Snippet** y después en "Guardar Widget". El donante verá una pestaña por frecuencia encima de los montos.
+
+**Cómo se cobran:**
+- El primer cobro se hace cuando el donante se suscribe, como en una donación mensual.
+- El siguiente cobro es el mismo día 3, 6 o 12 meses después. Si ese día no existe en el mes, se usa el último día del mes (por ejemplo, una trimestral del 31 de enero se cobra el 30 de abril y luego el 31 de julio).
+- Si un cobro falla, los reintentos quedan dentro de ese ciclo. Cuando se acaban, el siguiente cobro es el del ciclo siguiente, no el del mes siguiente.
+- En la consola, la suscripción y el detalle de la transacción muestran la frecuencia. Reintentar, generar un boleto para un ciclo, pausar y las demás acciones de la guía de Suscripciones funcionan igual.
+
+> **Ten en cuenta:** Trimestral, Semestral y Anual solo se ofrecen en una pasarela y un método de pago cuyas suscripciones cobra AFRUS y que tengan esa frecuencia habilitada. Si ninguna pasarela del formulario cumple, la pestaña no aparece aunque esté marcada.
 
 ## Scape recurrent: mostrar la donación única solo como enlace
 
@@ -314,4 +339,4 @@ En ningún lado del widget: se configura por pasarela, en **Ajustes de Organizac
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-28*
+*Última actualización: 2026-12-02*

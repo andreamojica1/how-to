@@ -58,20 +58,45 @@ When you finish you will see *Mensaje enviado* / *"El agradecimiento se ha envia
 - its gateway to allow refunds from AFRUS (otherwise the **Reembolsar** (Refund) option does not appear);
 - your user to have permission for banking operations on transactions. Without it the refund fails: ask an administrator in your organization to do it.
 
-1. **Open the row menu.** In **Transacciones**, find the donation, open the three-dot menu at the start of the row and choose **Reembolsar**.
+1. **Open the row menu.** In **Transacciones**, find the donation, open the three-dot menu at the start of the row and choose **Reembolsar**. The same option is in the menu of the **Transacciones** tab of the person's profile and in a subscription's **Historico** (History).
    ![Three-dot menu of a successful transaction with the Reembolsar option](img/como-reembolsar-una-donacion-01.webp)
 2. **Confirm.** In the **Reembolsar Cargo** (Refund charge) dialog (*"Estas seguro que deseas reembolsar este cargo?"* — Are you sure you want to refund this charge?), click "Confirmar" (Confirm). To cancel, click "Cerrar" (Close).
 
 When you finish you will see *"Reembolsado con éxito."* (Refunded successfully) and the transaction changes to **Reembolsado** (Refunded). If the donation had a valid donation certificate, it is voided. If the gateway rejects the refund, you will see *"Error al reembolsar el cargo."* (Error refunding the charge) and the transaction does not change.
 
-> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen.
+> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen. **Pix** and **boleto** payments can't be refunded either: those are refunded outside AFRUS.
 
 > **Can it be undone?** No. The money is returned through the gateway and there is no option to reverse the refund.
 
 > **Keep in mind:**
 > - **How long the money takes to reach the donor:** it depends on the bank. Some return it in 3 days and others can take up to 30 business days.
 > - **Refund window:** from AFRUS you can refund up to 24 hours after the charge. After that, write to your payment gateway provider. If you use the AFRUS payment gateway, write to soportepagos@afrus.ai and the AFRUS team will make the refund.
+> - **If it fails:** wait a few minutes and check the transaction's status before trying again. Trying again on the same charge never refunds it twice.
 > - **Subscriptions:** refunding a **Cargo** (charge) doesn't cancel the subscription. If you want to stop future charges, cancel the subscription directly in **Suscripciones**.
+
+## How to resend the Pix key of a pending donation
+
+Use it when a donor with a pending Pix lost the QR code or key and still wants to pay.
+
+1. **Find the donation.** In **Transacciones**, filter by **Metodo de pago** (Payment method) Pix and **Estados** (Statuses) pending, and set the date range to **ALL** to also see older donations.
+
+2. **Open the transaction.** Click the **ID**. In the detail you'll see the Pix key panel.
+   <!-- captura pendiente: como-reenviar-una-clave-pix-01 — detalle de una transacción Pix pendiente con el panel de la clave Pix -->
+
+3. **Check the key's status.** The panel can show:
+   - **The copy-and-paste key with its expiry date:** you can copy or send it.
+   - **Expired:** it can no longer be paid; copy and send are disabled.
+   - **No key stored:** there's nothing to resend. Create a new Pix from the person's profile (see the People guide) or send them the link to your donation page.
+
+4. **Send the key to the donor.** Click the button to send it to the donor. The message window opens with the key already written: you can send it by email or, if your organization has WhatsApp connected and an approved template, by WhatsApp.
+   <!-- captura pendiente: como-reenviar-una-clave-pix-02 — ventana para enviar la clave Pix al donante, con la opción de correo o WhatsApp -->
+
+When you finish, the send is recorded in the person's **Eventos** (Events) tab. When the donor pays, the gateway confirms it and the donation is marked as paid on its own.
+
+> **Keep in mind:**
+> - The key is never generated again: the stored one is resent.
+> - By WhatsApp you can only send a Pix that is still pending and hasn't expired. If it was paid, cancelled or expired, the window tells you and you can send it by email.
+> - If the donor is a monthly donor, it's better to generate a boleto for the month from the subscription (see the Subscriptions guide), so the month doesn't count twice.
 
 ## How to mark a transaction as fraud
 
@@ -168,6 +193,9 @@ No. From AFRUS the full transaction amount is always refunded.
 **Why don't I see the Reembolsar option?**
 It only appears on **Exitoso** transactions whose gateway allows refunds from AFRUS.
 
+**Can I refund a Pix or a boleto?**
+Not from AFRUS. From the console, only approved card charges can be refunded.
+
 **Does marking as fraud return the money?**
 No. It only changes the status in AFRUS. If you also need to return the payment, refund it before marking it as fraud.
 
@@ -178,4 +206,4 @@ In **Suscripciones**. In Transactions you see each charge (**Cargo**) they gener
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-02*

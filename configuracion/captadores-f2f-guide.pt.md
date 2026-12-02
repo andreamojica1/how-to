@@ -1,0 +1,98 @@
+# Guia de Captadores (F2F)
+
+Com este guia você vai saber o que são os captadores, como cadastrá-los, como obter o link e o QR de cada um, como o captador funciona no formulário e como ver o relatório de doações por captador.
+
+*Módulo: Configuración (Configurações) · Menu: em **Configuración**, **Captadores (F2F)** · Público: equipes de captação presencial (F2F) e administradores*
+
+> **Sobre os nomes de tela neste guia:** botões, campos e menus estão escritos exatamente como aparecem na versão em espanhol do console, com a explicação em português quando ajuda.
+
+---
+
+## O que são os captadores
+
+**Os captadores são as pessoas da sua equipe que captam doações presencialmente (face a face ou F2F)** com um widget **Face to Face**, por exemplo com um tablet na rua ou em um evento.
+
+Cada captador tem um **link pessoal para cada widget Face to Face** da sua organização. Assim, cada doação fica atribuída a quem a captou, mesmo que vários captadores usem o mesmo tablet.
+
+## Para que serve
+
+- **Acompanhar cada captador separadamente:** quantas doações capta, quantas são aprovadas e quantas recorrentes novas soma.
+- **Compartilhar vários captadores no mesmo dispositivo**, sem criar um formulário por pessoa.
+- **Abrir o formulário pronto para o turno**, com o captador já escolhido, pelo link ou QR dele.
+
+## Antes de começar
+
+- **Você precisa de acesso a Configuración** (Configurações) da sua organização.
+- **Você precisa de pelo menos um widget Face to Face** para que cada captador tenha o seu link.
+
+---
+
+# Passo a passo
+
+## Como cadastrar um captador
+
+1. **Abra a lista de captadores.** Em **Configuración**, no menu lateral, clique em **Captadores (F2F)**. Você verá a lista com o nome, o código, o e-mail, o status e as doações do mês de cada captador. Você pode buscar por nome ou código e filtrar por **Estado** (Status).
+   ![Lista Captadores (F2F) com a busca, o filtro Estado e o botão Nuevo captador](img/como-registrar-un-captador-01.webp)
+
+2. **Crie o captador.** Clique em "Nuevo captador" (Novo captador) e preencha:
+   - **Nombre completo** (Nome completo, obrigatório).
+   - **Código** (obrigatório): é sugerido a partir do nome e você pode mudá-lo. Deve ser único na sua organização, porque é o que aparece no link do captador.
+   - **Correo** (E-mail, opcional).
+   ![Janela Nuevo captador com Nombre completo, Código, Correo (opcional) e os botões Cancelar e Guardar](img/como-registrar-un-captador-02.webp)
+
+3. **Salve.** Clique em "Guardar" (Salvar). O captador aparece na lista como **Activo** (Ativo).
+
+## Como obter o link e o QR de um captador
+
+1. **Abra os links do captador.** Em **Captadores (F2F)**, na linha do captador, clique em **Enlaces** (Links).
+   ![Lista Captadores (F2F) com o link Enlaces de um captador destacado](img/como-obtener-los-enlaces-de-un-captador-01.webp)
+
+2. **Copie o link ou baixe o QR.** A janela **Enlaces de** *nome do captador* mostra um link e um QR para cada widget Face to Face da sua organização. Clique em "Copiar enlace" (Copiar link) ou "Descargar QR" (Baixar QR).
+   ![Janela com os links de um captador, o QR do widget e os botões Copiar enlace e Descargar QR](img/como-obtener-los-enlaces-de-un-captador-02.webp)
+
+3. **Abra no tablet no início do turno.** O formulário abre com esse captador já escolhido.
+
+## Como o captador funciona no formulário
+
+No formulário Face to Face, **escolher um captador é opcional**: uma doação sempre pode ser feita sem captador.
+
+- **Sem captador:** o formulário abre pronto para doar. As doações sem captador são salvas normalmente e aparecem no relatório como **Sin captador** (Sem captador).
+- **Escolher um captador:** pelo formulário, abre-se a lista de captadores ativos, com busca por nome ou código. Toque em um nome e confirme. Também dá para continuar sem captador.
+- **Com um captador escolhido:** o nome do captador aparece no topo do formulário. Todas as doações feitas nesse dispositivo ficam atribuídas a esse captador até que ele seja trocado. Dali mesmo dá para trocar de captador ou seguir sem um.
+- **Com o link do captador:** o formulário abre com o nome dele já escolhido.
+
+## Como ver o relatório F2F por captador
+
+1. **Abra o relatório.** Abra o relatório **F2F por captador** (na tela você verá o título **Reportes › F2F por captador**).
+   > **Pendente de confirmação:** por qual opção do menu se abre este relatório.
+
+2. **Escolha o período e o widget.** Preencha **Desde** (De) e **Hasta** (Até) e, em **Widget**, escolha um widget F2F ou **Todos los widgets F2F** (Todos os widgets F2F).
+   ![Relatório F2F por captador com Desde, Hasta, Widget, o botão Exportar e a tabela por captador](img/como-ver-el-reporte-f2f-por-captador-01.webp)
+
+3. **Confira a tabela.** Cada linha é um captador, com **Donaciones** (Doações), **Aprobadas** (Aprovadas), **Rechazadas** (Recusadas), **Valor aprobado** (Valor aprovado), **Nuevas recurrentes** (Novas recorrentes) e **Tasa de aprobación** (Taxa de aprovação). Os captadores inativos aparecem marcados, e as doações sem captador ficam na linha **Sin captador**.
+
+4. **Baixe a tabela.** Clique em "Exportar".
+
+> **Atenção:** o relatório conta as doações feitas com o link de cada captador: as únicas e a primeira cobrança das recorrentes. As cobranças recorrentes seguintes não entram. **Rechazadas** inclui pagamentos com falha e recusados.
+
+---
+
+## Perguntas frequentes
+
+**Um doador pode doar se ninguém escolheu um captador?**
+Sim. O captador é opcional e a doação é salva normalmente, como **Sin captador**.
+
+**Posso mudar o código de um captador?**
+Ao criá-lo, o código é sugerido a partir do nome e você pode mudá-lo. Lembre que ele deve ser único na sua organização e é o que aparece no link.
+
+**Por que o relatório não mostra as cobranças mensais das recorrentes?**
+Porque conta só o que a pessoa captou: as doações únicas e a primeira cobrança de cada recorrente.
+
+**Cada widget Face to Face tem um link diferente?**
+Sim. Cada captador tem um link e um QR para cada widget Face to Face da sua organização.
+
+---
+
+> **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
+
+*Última atualização: 2026-12-02*

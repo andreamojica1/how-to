@@ -58,20 +58,45 @@ Ao terminar, você verá *Mensaje enviado* / *"El agradecimiento se ha enviado c
 - que o gateway dela permita reembolsos pela AFRUS (senão, a opção **Reembolsar** não aparece);
 - que seu usuário tenha permissão para operações bancárias com transações. Sem ela, o reembolso falha: peça a um administrador da sua organização.
 
-1. **Abra o menu da linha.** Em **Transacciones**, encontre a doação, abra o menu de três pontos no início da linha e escolha **Reembolsar**.
+1. **Abra o menu da linha.** Em **Transacciones**, encontre a doação, abra o menu de três pontos no início da linha e escolha **Reembolsar**. A mesma opção fica no menu da aba **Transacciones** do perfil da pessoa e no **Historico** de uma assinatura.
    ![Menu de três pontos de uma transação bem-sucedida com a opção Reembolsar](img/como-reembolsar-una-donacion-01.webp)
 2. **Confirme.** Na janela **Reembolsar Cargo** (Reembolsar cobrança) — *"Estas seguro que deseas reembolsar este cargo?"* (Tem certeza de que deseja reembolsar esta cobrança?) —, clique em "Confirmar". Para cancelar, clique em "Cerrar" (Fechar).
 
 Ao terminar, você verá *"Reembolsado con éxito."* (Reembolsado com sucesso) e a transação passará para **Reembolsado**. Se a doação tinha um certificado de doação válido, ele é anulado. Se o gateway recusar o reembolso, você verá *"Error al reembolsar el cargo."* (Erro ao reembolsar a cobrança) e a transação não muda.
 
-> **Importante:** o valor total é sempre reembolsado. Nesta tela não é possível fazer reembolsos parciais.
+> **Importante:** o valor total é sempre reembolsado. Nesta tela não é possível fazer reembolsos parciais. Também não é possível reembolsar pagamentos com **Pix** nem com **boleto**: esses são reembolsados fora da AFRUS.
 
 > **Dá para desfazer?** Não. O dinheiro é devolvido pelo gateway e não há opção para reverter o reembolso.
 
 > **Atenção:**
 > - **Quanto tempo o dinheiro leva para chegar ao doador:** depende do banco. Alguns fazem a devolução em 3 dias e outros podem levar até 30 dias úteis.
 > - **Prazo para reembolsar:** pela AFRUS você pode fazer reembolsos até 24 horas depois da cobrança. Se esse prazo já passou, escreva para o seu provedor do gateway de pagamento. Se você usa o gateway de pagamento da AFRUS, escreva para soportepagos@afrus.ai e a equipe da AFRUS fará a devolução.
+> - **Se falhar:** espere alguns minutos e confira o status da transação antes de tentar de novo. Tentar de novo na mesma cobrança nunca reembolsa duas vezes.
 > - **Assinaturas:** reembolsar um **Cargo** (cobrança) não cancela a assinatura. Se quiser parar as cobranças futuras, cancele a assinatura diretamente em **Suscripciones**.
+
+## Como reenviar a chave Pix de uma doação pendente
+
+Use quando um doador com um Pix pendente perdeu o QR code ou a chave e ainda quer pagar.
+
+1. **Encontre a doação.** Em **Transacciones**, filtre por **Metodo de pago** (Método de pagamento) Pix e **Estados** pendente, e coloque o período em **ALL** para ver também as doações mais antigas.
+
+2. **Abra a transação.** Clique no **ID**. No detalhe, você verá o painel da chave Pix.
+   <!-- captura pendiente: como-reenviar-una-clave-pix-01 — detalle de una transacción Pix pendiente con el panel de la clave Pix -->
+
+3. **Confira o estado da chave.** O painel pode mostrar:
+   - **A chave copia e cola com a validade:** você pode copiá-la ou enviá-la.
+   - **Vencida:** não pode mais ser paga; copiar e enviar ficam desativados.
+   - **Sem chave guardada:** não há nada para reenviar. Crie um Pix novo pelo perfil da pessoa (veja o guia de Pessoas) ou envie o link da sua página de doação.
+
+4. **Envie a chave ao doador.** Clique no botão para enviá-la ao doador. Abre a janela de mensagem com a chave já escrita: você pode enviar por e-mail ou, se sua organização tem o WhatsApp conectado e um modelo aprovado, por WhatsApp.
+   <!-- captura pendiente: como-reenviar-una-clave-pix-02 — ventana para enviar la clave Pix al donante, con la opción de correo o WhatsApp -->
+
+Ao terminar, o envio fica registrado na aba **Eventos** da pessoa. Quando o doador paga, o gateway confirma e a doação fica paga sozinha.
+
+> **Atenção:**
+> - A chave nunca é gerada de novo: é reenviada a que está guardada.
+> - Por WhatsApp só dá para enviar um Pix que continua pendente e não venceu. Se foi pago, cancelado ou venceu, a janela avisa e você pode enviar por e-mail.
+> - Se o doador é mensal, é melhor gerar um boleto do mês pela assinatura (veja o guia de Assinaturas), para que o mês não conte duas vezes.
 
 ## Como marcar uma transação como fraude
 
@@ -168,6 +193,9 @@ Não. Pela AFRUS, o valor total da transação é sempre reembolsado.
 **Por que não vejo a opção Reembolsar?**
 Ela só aparece em transações **Exitoso** cujo gateway permite reembolsos pela AFRUS.
 
+**Posso reembolsar um Pix ou um boleto?**
+Não pela AFRUS. Pelo console, só cobranças com cartão aprovadas podem ser reembolsadas.
+
 **Marcar como fraude devolve o dinheiro?**
 Não. Só muda o status na AFRUS. Se também precisar devolver o pagamento, reembolse antes de marcar como fraude.
 
@@ -178,4 +206,4 @@ Em **Suscripciones**. Em Transações você vê cada cobrança (**Cargo**) que e
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-02*

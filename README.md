@@ -143,13 +143,16 @@ Las pantallas para revisar qué está procesando AFRUS y qué se envió.
 
 ### [Configuración](./configuracion/)
 
-Los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo y cobros recurrentes.
+Los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo, cobros recurrentes, captadores F2F, identificación de personas y llaves de API.
 
 - [Guía de Pasarelas de pago](./configuracion/pasarelas-de-pago-guide.md)
 - [Guía de Moneda de la organización](./configuracion/moneda-de-organizacion-guide.md)
 - [Guía de Campos personalizados](./configuracion/campos-personalizados-guide.md)
 - [Guía de Automatización Onboarding](./configuracion/automatizacion-onboarding-guide.md)
 - [Guía de Servicio de recurrencia](./configuracion/servicio-de-recurrencia-guide.md)
+- [Guía de Captadores (F2F)](./configuracion/captadores-f2f-guide.md)
+- [Guía de Identificación de personas](./configuracion/identificacion-de-personas-guide.md)
+- [Guía de Acceso API](./configuracion/acceso-api-guide.md)
 
 ### [Pasarela AFRUS](./pasarela-afrus/)
 

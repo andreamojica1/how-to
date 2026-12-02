@@ -1,6 +1,6 @@
 # Guia de Assinaturas
 
-Depois de ler este guia, você vai saber o que é o módulo Suscripciones (Assinaturas), para que serve e como filtrar, baixar, modificar, cancelar ou marcar como fraude as doações recorrentes da sua organização.
+Depois de ler este guia, você vai saber o que é o módulo Suscripciones (Assinaturas), para que serve e como filtrar, baixar, modificar, tentar de novo, pausar, cancelar ou marcar como fraude as doações recorrentes da sua organização, e como gerar um boleto para a cobrança de um mês.
 
 *Módulo: Suscripciones · Menu: **Suscripciones** · Público: equipes de captação, atendimento a doadores e administração*
 
@@ -12,7 +12,7 @@ Depois de ler este guia, você vai saber o que é o módulo Suscripciones (Assin
 
 **Suscripciones é a lista das doações recorrentes da sua organização.** Cada linha é uma assinatura, não cada cobrança mensal: as cobranças de cada mês aparecem em **Transacciones** (Transações) e no histórico do detalhe da assinatura.
 
-A partir daqui você pode buscar e filtrar assinaturas, exportá-las, marcá-las como fraude e abrir o detalhe para modificá-las ou cancelá-las.
+A partir daqui você pode buscar e filtrar assinaturas, exportá-las, marcá-las como fraude e abrir o detalhe para modificá-las, tentar de novo uma cobrança com falha, gerar um boleto, pausá-las ou cancelá-las.
 
 ## Para que serve
 
@@ -20,6 +20,8 @@ A partir daqui você pode buscar e filtrar assinaturas, exportá-las, marcá-las
 - **Encontrar a assinatura de um doador.** Busque por nome, documento, e-mail, telefone ou ID.
 - **Baixar um grupo de assinaturas.** Exporte em Excel as assinaturas filtradas para analisá-las ou compartilhá-las.
 - **Mudar o valor ou a data de cobrança.** Atenda aos pedidos dos seus doadores sem que precisem doar de novo.
+- **Recuperar uma cobrança com falha.** Tente de novo a cobrança no cartão ou envie um boleto para esse mês, sem criar uma doação nova.
+- **Pausar uma doação.** Quando o doador pede para parar por alguns meses, em vez de cancelar.
 - **Cancelar uma assinatura.** Quando o doador pedir.
 - **Marcar assinaturas fraudulentas.** Para tirá-las das suas listas e relatórios.
 
@@ -115,6 +117,78 @@ Ao terminar, você verá *"Suscripción actualizada correctamente."* ou *"Suscri
 
 > **Dá para desfazer?** Sim. Clique de novo em "Modificar" e coloque a data ou o valor anteriores.
 
+## Como tentar de novo uma cobrança com cartão que falhou
+
+**Antes de começar:** a nova tentativa manual é para assinaturas com cartão cobradas pelo motor de recorrência da AFRUS. O botão fica no detalhe da assinatura, não no da pessoa.
+
+1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha. Se a cobrança deste mês com cartão foi recusada, você verá uma etiqueta como *"Cobro de diciembre fallido"* (Cobrança de dezembro com falha) ao lado do status e o botão laranja **Reintentar cobro de [mes]** (Tentar de novo a cobrança de [mês]).
+   ![Detalhe de uma assinatura ativa com a etiqueta Cobro de diciembre fallido e o botão Reintentar cobro de diciembre](img/como-reintentar-un-cobro-fallido-01.webp)
+
+2. **Clique em "Reintentar cobro de [mes]".** Abre a janela **Reintentar el cobro de [mes]** com o doador, o valor, o cartão, o último motivo de recusa e as tentativas com falha do mês. Assim você confere que está tentando de novo a cobrança certa.
+
+3. **Escreva o motivo e confirme.** Em **Motivo del reintento (obligatorio)** (Motivo da nova tentativa, obrigatório), explique por que está tentando de novo (por exemplo, *"o doador confirmou que já tem saldo"*). Fica registrado com o seu usuário. Nunca escreva dados do cartão. Depois clique em "Reintentar cobro" (Tentar de novo).
+   ![Janela Reintentar el cobro de diciembre com o campo Motivo del reintento e o botão Reintentar cobro](img/como-reintentar-un-cobro-fallido-02.webp)
+
+Ao terminar, você verá um destes resultados: **cobrança aprovada** (o mês fica pago), **cobrança recusada** (com o motivo do gateway; você pode tentar de novo mais tarde), **em verificação** ou **em andamento**. Nos dois últimos casos, não tente de novo: confira o **Historico** (Histórico) da assinatura em alguns minutos.
+
+> **Dá para desfazer?** Não. Se a cobrança for aprovada, o doador é cobrado. Se precisar devolver o valor, faça o reembolso em **Transacciones** (veja o guia de Transações).
+
+> **Atenção:**
+> - É criada uma cobrança nova e a recusada fica como estava. Se a nova for aprovada, as novas tentativas automáticas que restavam no mês são canceladas.
+> - Se o botão estiver cinza, não dá para tentar de novo agora. Passe o mouse por cima para ver o motivo: por exemplo, a cobrança do mês já está paga, este mês não tem cobrança recusada, a assinatura não está ativa, o gateway cobra por conta própria ou já há uma nova tentativa em andamento ou agendada para hoje.
+> - Se a sua organização usa o modo **Manual** (veja "De quanto em quanto tempo as recorrências são cobradas"), o motor não faz novas tentativas.
+
+## Como gerar um boleto para a cobrança de um mês
+
+Use quando um doador mensal quer pagar com boleto um mês pendente ou com falha. O boleto passa a ser a cobrança desse mês, então conta uma única vez.
+
+**Antes de começar:**
+- A assinatura precisa estar **Activa** (Ativa).
+- Sua organização precisa do gateway Pagar.me v5 ativo e o seu usuário, de permissão para operar transações bancárias. Se não vir a opção, peça acesso ao administrador da sua organização.
+- O doador precisa ter CPF cadastrado.
+- Só é possível para o mês atual e os dois anteriores, e se esse mês não estiver pago nem já tiver um boleto pendente.
+
+1. **Abra a assinatura e encontre a cobrança.** Em **Suscripciones**, clique no **ID** da linha e desça até a tabela **Historico** (Histórico). Encontre a cobrança do mês, com status **Pendiente** (Pendente) ou **Rechazado** (Recusado).
+
+2. **Abra o menu da linha.** Clique nos três pontos no início da linha e escolha **Generar boleto** (Gerar boleto). Se aparecer a opção para ver o boleto, esse mês já tem um: não crie outro.
+   ![Tabela Historico com o menu da linha aberto e a opção Generar boleto](img/como-generar-un-boleto-para-un-mes-01.webp)
+
+3. **Confira os dados e envie.** Na janela **Generar boleto para el cobro** (Gerar boleto para a cobrança):
+   - **Monto del boleto** (Valor do boleto): vem com o valor da assinatura. Se você mudar, só esta cobrança muda.
+   - **Vencimiento** (Vencimento): por padrão, hoje + 3 dias.
+   - **Motivo (opcional)**: por exemplo, *"o doador pediu para pagar com boleto"*.
+   - **Envío al donante** (Envio ao doador): mostra para qual e-mail vai e com qual resposta automática.
+
+   Clique em "Generar y enviar" (Gerar e enviar).
+   ![Janela Generar boleto para el cobro com valor, vencimento, motivo, envio ao doador e o botão Generar y enviar](img/como-generar-un-boleto-para-un-mes-02.webp)
+
+Ao terminar, o doador recebe o boleto por e-mail com a resposta automática **Boleto: envío del boleto** (Boleto: envio do boleto). O boleto passa a ser a cobrança desse mês: as novas tentativas pendentes no cartão são canceladas e a próxima cobrança mensal continua agendada. Nenhuma doação nova é criada.
+
+> **Dá para desfazer?** Não pela AFRUS. Se o boleto não for pago até 3 dias depois do vencimento, ele é cancelado sozinho e o mês conta como falho.
+
+> **Atenção:**
+> - Os boletos são gerados um por um; não há envio em massa.
+> - O boleto só é enviado por e-mail, não por WhatsApp.
+> - Você pode editar o texto do e-mail em **Interacciones > Autoresponders**, como qualquer outra resposta automática.
+
+## Como pausar uma doação
+
+Use quando o doador pede para parar de doar por alguns meses sem cancelar. A doação volta sozinha na data indicada.
+
+1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha. Numa assinatura ativa, você verá a seção **Pausa de la donación** (Pausa da doação).
+
+2. **Clique em "Pausar donación"** (Pausar doação).
+   ![Seção Pausa de la donación com o botão Pausar donación](img/como-pausar-una-donacion-01.webp)
+
+3. **Escolha os meses e confirme.** Na janela **Pausar donación**, escolha os **Meses de pausa** (de 1 a 12). A janela mostra a data em que a doação volta: *"Se reanudará automáticamente el …"* (Será retomada automaticamente em …). Se quiser, escreva um **Motivo (opcional)** e clique em "Pausar".
+   ![Janela Pausar donación com Meses de pausa, a data de retomada, o motivo opcional e o botão Pausar](img/como-pausar-una-donacion-02.webp)
+
+Ao terminar, a assinatura fica pausada até a data indicada. Você pode encerrar a pausa antes, na mesma seção.
+
+> **Dá para desfazer?** Sim. Você pode encerrar a pausa antes do prazo na seção **Pausa de la donación**.
+
+> **Atenção:** os meses pausados não são cobrados, nem agora nem depois. Na retomada, a próxima cobrança segue a periodicidade da doação (mensal, trimestral, semestral ou anual).
+
 ## Como cancelar uma assinatura
 
 **Antes de começar:** só podem ser canceladas assinaturas com status **Activa** ou **Fallido** (Com falha) — com alguns gateways, também **Pendiente** (Pendente) e **Revisión pendiente** (Revisão pendente). O botão aparece em qualquer status, mas nos demais o cancelamento dá erro.
@@ -169,11 +243,13 @@ Depende do gateway de pagamento de cada assinatura:
 | Recurrent Payments | O gateway | O dia da cobrança depende do dia em que o doador pagou e vai sendo antecipado, até possivelmente chegar ao primeiro dia do mês |
 | Assinaturas cobradas pelo motor da AFRUS | A AFRUS | Você pode escolher o dia de cobrança com "Modificar" (veja "Como mudar a data de cobrança") |
 
-Além disso, em **Ajustes de Organización > Servicio de recurrencia** (Ajustes da organização > Serviço de recorrência; tela **Configuración del Motor de Recurrencia**) sua organização pode escolher **Modo mejorado** (Modo aprimorado: Standard ou Charities), **Periodicidad** (Periodicidade: Mensual, Trimestral, Semestral ou Anual) e **Modo de reintento** (Modo de nova tentativa: Standard retries, Charities retries ou Custom). A tela informa: *"Los cambios se aplicarán a los próximos ciclos de cobro."* (As mudanças serão aplicadas aos próximos ciclos de cobrança.)
+Além disso, em **Configuración > Pagos > Servicio de recurrencia** (Configuração > Pagamentos > Serviço de recorrência; tela **Configuración del Motor de Recurrencia**) sua organização escolhe o **Modo mejorado** (Modo aprimorado: Standard, Charities ou Manual) e o **Modo de reintento** (Modo de nova tentativa). A tela informa: *"Los cambios se aplicarán a los próximos ciclos de cobro."* (As mudanças serão aplicadas aos próximos ciclos de cobrança.) No modo **Manual**, o motor não cria nem tenta de novo cobranças: alguém da sua organização cria a cobrança de cada mês. Mais detalhes no guia de Serviço de recorrência.
+
+**Frequências.** A periodicidade não é mais configurada no Serviço de recorrência: cada assinatura é cobrada com a frequência que o doador escolheu no formulário (mensal, trimestral, semestral ou anual). As trimestrais, semestrais e anuais são cobradas no mesmo dia a cada 3, 6 ou 12 meses; se esse dia não existir no mês, usa-se o último dia do mês. Se uma cobrança falhar, as novas tentativas ficam dentro desse ciclo.
 
 > **Novas tentativas e cancelamento:**
 > - **Recurrent Payments:** são feitas de 7 a 10 tentativas de cobrança por mês, e a cobrança é mensal, sem limite, até que sua organização cancele a assinatura.
-> - **Cartões de crédito:** por padrão, são feitas 3 novas tentativas durante 12 meses seguidos antes de cancelar a assinatura. Você pode ajustar as novas tentativas em **Ajustes de Organización > Servicio de recurrencia** (Ajustes da organização > Serviço de recorrência).
+> - **Cartões de crédito:** por padrão, são feitas 3 novas tentativas durante 12 meses seguidos antes de cancelar a assinatura. Você pode ajustar as novas tentativas em **Configuración > Pagos > Servicio de recurrencia** (Configuração > Pagamentos > Serviço de recorrência).
 
 ## Status de uma assinatura
 
@@ -205,10 +281,19 @@ Em **Transacciones**, ou no histórico do detalhe da assinatura.
 Não. O cancelamento pela AFRUS é sempre imediato.
 
 **Posso reativar uma assinatura cancelada?**
-Não. O doador precisará criar uma nova doação recorrente.
+Não. O doador precisará criar uma nova doação recorrente. Se o doador só quer parar por alguns meses, pause a doação (veja "Como pausar uma doação").
+
+**Por que não vejo o botão para tentar de novo uma cobrança?**
+Ele fica no detalhe da assinatura, não no da pessoa. Se estiver cinza, passe o mouse por cima para ver o motivo.
+
+**Posso enviar os boletos de vários doadores de uma vez?**
+Não. Cada boleto é gerado a partir da sua própria assinatura.
+
+**Como sei se um mês já tem boleto?**
+No menu da linha do **Historico**, em vez de **Generar boleto** aparece a opção para ver o boleto. Não crie outro.
 
 ---
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-02*

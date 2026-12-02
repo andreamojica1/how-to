@@ -13,6 +13,9 @@ También disponible en [inglés](./suscripciones-guide.en.md) y [portugués](./s
 - Qué es Suscripciones y para qué sirve
 - Cómo filtrar y cómo descargar un grupo de suscripciones
 - Cómo cambiar la fecha de cobro de una suscripción
+- Cómo reintentar un cobro con tarjeta que falló
+- Cómo generar un boleto para el cobro de un mes
+- Cómo pausar una donación
 - Cómo cancelar una suscripción
 - Cómo marcar como fraude una suscripción
 - Cada cuánto se cobran las recurrencias, estados, limitaciones y preguntas frecuentes
@@ -23,4 +26,4 @@ También disponible en [inglés](./suscripciones-guide.en.md) y [portugués](./s
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-02*

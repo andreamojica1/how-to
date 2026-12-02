@@ -420,6 +420,32 @@ Relacionados: que-es-un-widget, opciones-avanzadas-del-widget, como-configurar-u
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo ofrecer donaciones trimestrales, semestrales y anuales
+Slug: como-ofrecer-donaciones-trimestrales-semestrales-y-anuales
+Categoría: Widgets
+Resumen: Aprende a ofrecer en tu widget donaciones que se cobran cada 3, 6 o 12 meses.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: como-configurar-los-metodos-de-pago-del-widget, como-configurar-el-snippet-donacion
+--- CUERPO (HTML) ---
+<p>Además de la única y la mensual, tu formulario puede ofrecer donaciones <strong>Trimestral</strong>, <strong>Semestral</strong> y <strong>Anual</strong>. AFRUS habilita cada frecuencia por pasarela: confirma con AFRUS cuáles las tienen antes de planear una campaña.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Marca las frecuencias</strong> en el snippet <strong>Medio de pago</strong>, en <strong>Seleccionar periodicidades</strong>.</li>
+<li><strong>Empata cada frecuencia con una pasarela</strong> en <strong>Empatar periodicidad y método de pago</strong>.</li>
+<li><strong>Define los montos de cada frecuencia</strong> en el snippet <strong>Donación</strong>, con "Configurar frecuencias".</li>
+<li><strong>Guarda</strong> el snippet y el widget.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Cuándo se hace el siguiente cobro?</strong> El mismo día, 3, 6 o 12 meses después. Si ese día no existe en el mes, el último día del mes.</p>
+<p><strong>¿Por qué no aparece la pestaña en el formulario?</strong> Ninguna pasarela del formulario tiene esa frecuencia habilitada, o no la empataste con ningún método de pago.</p>
+=== FIN ===
+```
+
 ## English
 
 ```text
@@ -839,6 +865,32 @@ Relacionados: what-is-a-widget, advanced-widget-options, how-to-set-up-a-thank-y
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to offer quarterly, semi-annual and annual donations
+Slug: how-to-offer-quarterly-semi-annual-and-annual-donations
+Categoría: Widgets
+Resumen: Learn how to offer donations in your widget that are charged every 3, 6 or 12 months.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: how-to-set-up-widget-payment-methods, how-to-set-up-the-donation-snippet
+--- CUERPO (HTML) ---
+<p>Besides one-time and monthly, your form can offer <strong>Trimestral</strong> (quarterly), <strong>Semestral</strong> (semi-annual) and <strong>Anual</strong> (annual) donations. AFRUS enables each frequency per gateway: check with AFRUS which ones have them before you plan a campaign.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Tick the frequencies</strong> in the <strong>Medio de pago</strong> (Payment method) snippet, in <strong>Seleccionar periodicidades</strong> (Select frequencies).</li>
+<li><strong>Match each frequency to a gateway</strong> in <strong>Empatar periodicidad y método de pago</strong>.</li>
+<li><strong>Set the amounts for each frequency</strong> in the <strong>Donación</strong> (Donation) snippet, with "Configurar frecuencias".</li>
+<li><strong>Save</strong> the snippet and the widget.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>When is the next charge made?</strong> On the same day, 3, 6 or 12 months later. If that day doesn't exist in the month, on the last day of the month.</p>
+<p><strong>Why doesn't the tab appear on the form?</strong> None of the form's gateways has that frequency enabled, or you didn't match it with any payment method.</p>
+=== FIN ===
+```
+
 ## Português
 
 ```text
@@ -1255,5 +1307,31 @@ Relacionados: o-que-e-um-widget, opcoes-avancadas-do-widget, como-configurar-uma
 <h2>Perguntas frequentes</h2>
 <p><strong>Preciso de um código por país?</strong> Não. O código é o mesmo para todos os países; o país é escolhido automaticamente.</p>
 <p><strong>Por que ele não recebe doações?</strong> Confira se a chave <strong>Estado</strong> do widget está ativa.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como oferecer doações trimestrais, semestrais e anuais
+Slug: como-oferecer-doacoes-trimestrais-semestrais-e-anuais
+Categoría: Widgets
+Resumen: Aprenda a oferecer no seu widget doações cobradas a cada 3, 6 ou 12 meses.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: como-configurar-os-metodos-de-pagamento-do-widget, como-configurar-o-snippet-doacao
+--- CUERPO (HTML) ---
+<p>Além da única e da mensal, seu formulário pode oferecer doações <strong>Trimestral</strong>, <strong>Semestral</strong> e <strong>Anual</strong>. A AFRUS habilita cada frequência por gateway: confirme com a AFRUS quais as têm antes de planejar uma campanha.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Marque as frequências</strong> no snippet <strong>Medio de pago</strong>, em <strong>Seleccionar periodicidades</strong>.</li>
+<li><strong>Combine cada frequência com um gateway</strong> em <strong>Empatar periodicidad y método de pago</strong>.</li>
+<li><strong>Defina os valores de cada frequência</strong> no snippet <strong>Donación</strong>, com "Configurar frecuencias".</li>
+<li><strong>Salve</strong> o snippet e o widget.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Quando é feita a próxima cobrança?</strong> No mesmo dia, 3, 6 ou 12 meses depois. Se esse dia não existir no mês, no último dia do mês.</p>
+<p><strong>Por que a aba não aparece no formulário?</strong> Nenhum gateway do formulário tem essa frequência habilitada, ou você não a combinou com nenhum método de pagamento.</p>
 === FIN ===
 ```

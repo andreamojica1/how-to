@@ -19,6 +19,8 @@ Al entrar verás los **Indicadores globales** (**Total de personas**, **Activos*
 - **Registrar y cobrar donaciones.** Registra donaciones manuales, cobra con una tarjeta guardada o crea suscripciones desde su perfil.
 - **Respetar sus preferencias.** Gestiona el consentimiento de comunicación (opt-in) por canal.
 - **Contactarla directamente.** Envíale un link de pago personalizado o un correo.
+- **Cobrar con Pix o boleto.** Crea un Pix o un boleto puntual aunque la persona no tenga tarjeta guardada.
+- **Saldar un mes de su suscripción.** Aplica una donación única que hizo aparte al cobro pendiente de su suscripción.
 - **Trabajar con grupos.** Exporta, etiqueta o elimina grupos de personas.
 
 ## Antes de empezar
@@ -195,7 +197,7 @@ Al terminar verás *"¡Link de pago creado con éxito!"* y *"Link de pago enviad
 
 - Desde el perfil, el link se envía solo por correo electrónico, al correo de la persona.
 - Enviar el link registra a la persona en el widget predeterminado.
-- **Otra opción:** el botón "Enviar Mensaje" del perfil envía un correo libre a la persona, con remitente, **Asunto** y **Mensaje**.
+- **Otra opción:** para enviar un correo libre a la persona, usa el botón "Mensaje por email" (ver "Cómo enviar un correo a la persona").
 
 ## Cómo crear una nueva transacción y una nueva suscripción desde el perfil de una persona
 
@@ -216,7 +218,7 @@ Al terminar verás *"¡Link de pago creado con éxito!"* y *"Link de pago enviad
 
 Verás *"La transacción se ha creado correctamente"*.
 
-> **Importante:** la opción **Electrónica** solo está disponible si la persona ya tiene una transacción con tarjeta exitosa en una pasarela que permite cobros manuales. Si no, verás *"No hay pasarelas de pago configuradas"*; en ese caso puedes registrar un pago ya recibido con **Manual**.
+> **Importante:** la opción **Electrónica** está disponible si la persona tiene una tarjeta guardada en una pasarela que permite cobros manuales, o si tu organización puede emitir Pix o boleto (ver "Cómo crear un Pix o un boleto puntual desde el perfil de una persona"). Si no hay ninguna de las dos, **Electrónica** queda desactivada con el aviso de que no hay pasarelas de pago configuradas; en ese caso puedes registrar un pago ya recibido con **Manual**.
 
 ### Nueva suscripción
 
@@ -233,6 +235,74 @@ Verás *"La transacción se ha creado correctamente"*.
 Verás *"La subscripción se ha creado correctamente"* y la suscripción aparecerá en la pestaña **Subscripciones**.
 
 > **Importante:** en esta ventana, las opciones **Modo enhanced** y **Modo de reintentos** no se guardan: la suscripción se crea sin ellas. Por ahora no hay una alternativa dentro de esta ventana.
+
+## Cómo crear un Pix o un boleto puntual desde el perfil de una persona
+
+Úsalo cuando una persona quiere hacer una donación única con Pix o con boleto y te lo pide directamente, aunque no tenga una tarjeta guardada.
+
+**Antes de empezar:**
+- Para Pix, tu organización necesita una pasarela de Pix activa (Infopago o Pagar.me v5). Para boleto, Pagar.me v5 activa.
+- Tu usuario necesita permiso para operar transacciones bancarias. Si no ves Pix ni boleto, pide acceso al administrador de tu organización.
+- La persona necesita un CPF o CNPJ registrado en su perfil.
+
+1. **Abre la ventana.** En el perfil de la persona, pulsa "Nueva transacción".
+   ![Perfil de la persona con el botón Nueva transacción](img/como-crear-un-pix-o-boleto-puntual-01.webp)
+
+2. **Elige "Electrónica" y pulsa "Continuar".** La tarjeta indica *"Pix o boleto disponibles, aunque no haya tarjeta guardada."*
+   ![Ventana Nueva transacción con la opción Electrónica seleccionada y el botón Continuar](img/como-crear-un-pix-o-boleto-puntual-02.webp)
+
+3. **Abre el método de pago.** En la ventana **Transacción electrónica**, abre **Método de pago**.
+   ![Ventana Transacción electrónica con Método de pago, Monto, Moneda, Campaña y Widget](img/como-crear-un-pix-o-boleto-puntual-03.webp)
+
+4. **Elige Pix o Boleto bancario.** Verás las tarjetas guardadas de la persona (si tiene), **Pix** y **Boleto Bancario**, cada una con el nombre de su pasarela.
+   ![Lista Método de pago con una tarjeta guardada, Pix y Boleto Bancario](img/como-crear-un-pix-o-boleto-puntual-04.webp)
+
+5. **Completa los datos.** **Monto**, **Campaña** y **Widget** son obligatorios; la moneda es BRL.
+   - **Si elegiste Pix:** si tu organización tiene dos pasarelas de Pix, elige una en **Pasarela de Pix**; con una sola, se usa directamente. En **Expira en** puedes dejar **Predeterminado de la organización** o elegir otro plazo. Pulsa "Generar Pix".
+   ![Formulario de Pix con Pasarela de Pix, Expira en y el botón Generar Pix](img/como-crear-un-pix-o-boleto-puntual-05.webp)
+   - **Si elegiste boleto:** revisa el **Vencimiento** (por defecto, hoy + 3 días) y pulsa "Generar boleto y enviar".
+   ![Formulario de Boleto bancario con Vencimiento y el botón Generar boleto y enviar](img/como-crear-un-pix-o-boleto-puntual-06.webp)
+
+Al terminar:
+- **Pix:** verás la clave Pix copia y pega con su fecha de validez, y podrás copiarla o enviarla al donante. La donación aparece como un Pix pendiente en las **Transacciones** de la persona y se marca como pagada sola cuando la pasarela confirma el pago.
+- **Boleto:** la persona recibe el boleto por correo con el autoresponder **Boleto: envío del boleto**. Verás la línea digitable, el PDF y la opción de reenviar el correo.
+
+> **¿Se puede deshacer?** No desde AFRUS. Si no se paga, el Pix vence en su plazo y el boleto se cancela 3 días después del vencimiento.
+
+> **Ten en cuenta:**
+> - Se crea una donación única nueva. No lo uses para el mes atrasado de un donante mensual: para eso genera un boleto desde la suscripción (ver la guía de Suscripciones) o aplica la donación a la suscripción (ver "Cómo aplicar una donación única a una suscripción").
+> - Si no se puede crear el cobro, el motivo aparece en rojo y no se crea nada. El más común: la persona no tiene CPF o CNPJ registrado. Regístralo en su perfil y vuelve a intentarlo.
+> - Si la pasarela no responde, puedes volver a pulsar el botón: la misma ventana nunca crea un segundo cobro. Si la pasarela no confirma el boleto, no emitas otro: se revisa solo.
+
+## Cómo enviar un correo a la persona
+
+1. **Abre la ventana.** En el perfil de la persona, pulsa "Mensaje por email".
+   ![Perfil de la persona con el botón Mensaje por email](img/como-enviar-un-correo-al-donante-01.webp)
+
+2. **Escribe el asunto y el mensaje.** En la ventana **Enviar un mensaje al donante**, completa **Asunto del email** y **Mensaje**. El texto se envía tal cual, en texto plano; si pegas un enlace, se podrá hacer clic en él.
+   ![Ventana Enviar un mensaje al donante con Asunto del email, Mensaje y el botón Enviar](img/como-enviar-un-correo-al-donante-02.webp)
+
+3. **Envía.** Pulsa "Enviar". La ventana te indica si el correo quedó en cola, si no se envió (con el motivo) o si falló.
+
+Al terminar, cada envío queda registrado en la pestaña **Eventos** de la persona.
+
+> **Ten en cuenta:** el mensaje solo se envía si la persona aceptó el canal y se le puede contactar. Motivos comunes para que no se envíe: no tiene correo, su correo rebotó o pidió no recibir correos. Si la ventana dice que el envío no se pudo confirmar, revisa **Eventos** antes de enviarlo de nuevo.
+
+## Cómo aplicar una donación única a una suscripción
+
+Úsalo cuando un donante mensual pagó el mes con una donación única aparte (por ejemplo, un Pix en tu página de donación). Así el mes queda pagado y la donación cuenta una sola vez.
+
+**Antes de empezar:** solo sirve una donación única aprobada y no reembolsada, de la misma persona y en la misma moneda que la suscripción, y solo para el mes actual y los dos anteriores.
+
+1. **Abre el menú de la donación.** En el perfil de la persona, pestaña **Transacciones**, haz clic en los tres puntos de la donación **Única** y elige **Aplicar a una suscripción**.
+   ![Pestaña Transacciones con el menú de una donación única abierto y la opción Aplicar a una suscripción](img/como-aplicar-una-donacion-a-una-suscripcion-01.webp)
+
+2. **Elige el cobro y confirma.** En la ventana **Aplicar donación a una suscripción**, elige el cobro de la suscripción que quieres saldar (solo aparecen cobros sin pagar del mismo mes que la donación), escribe un motivo y confirma.
+   ![Ventana Aplicar donación a una suscripción](img/como-aplicar-una-donacion-a-una-suscripcion-02.webp)
+
+Al terminar, la donación única pasa a ser el cobro de ese mes. El cobro con tarjeta pendiente de ese mes y sus reintentos se cancelan, y no se crea ninguna donación nueva. Si los montos son distintos, la donación conserva su propio monto.
+
+> **Ten en cuenta:** si la persona no tiene cobros de suscripción sin pagar en el mes de esa donación, la ventana lo indica (*"Este donante no tiene cobros de suscripción impagos en el mes de esta donación"*) y no hay nada que aplicar.
 
 ---
 
@@ -269,6 +339,12 @@ Porque ese filtro deja fuera los rebotes duros, las bajas y los correos deshabil
 **¿Puedo enviar el link de pago por WhatsApp desde el perfil?**
 No. Desde el perfil, el link se envía solo por correo electrónico, al correo de la persona.
 
+**¿Por qué no veo Pix ni boleto en "Nueva transacción"?**
+Tu usuario necesita permiso para operar transacciones bancarias y tu organización, una pasarela de Pix o de boleto activa. Pide ayuda al administrador de tu organización.
+
+**¿Dónde veo lo que se le envió a una persona?**
+En la pestaña **Eventos** de su perfil.
+
 **¿Puedo recuperar una persona que eliminé?**
 No. Eliminar es permanente e incluye sus eventos, transacciones y suscripciones.
 
@@ -276,4 +352,4 @@ No. Eliminar es permanente e incluye sus eventos, transacciones y suscripciones.
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-27*
+*Última actualización: 2026-12-02*

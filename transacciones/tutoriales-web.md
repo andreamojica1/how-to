@@ -14,7 +14,7 @@ Resumen: Aprende qué es el módulo Transacciones: la lista de todos los pagos d
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirven-las-transacciones, como-crear-un-agradecimiento-con-ia-desde-transacciones, como-reembolsar-una-donacion, como-marcar-como-fraude-una-transaccion, como-descargar-un-grupo-de-transacciones, como-filtrar-un-grupo-de-transacciones, como-saber-la-razon-del-fallo-de-una-transaccion, diferencia-entre-unica-y-cargo
+Relacionados: para-que-sirven-las-transacciones, como-crear-un-agradecimiento-con-ia-desde-transacciones, como-reembolsar-una-donacion, como-marcar-como-fraude-una-transaccion, como-descargar-un-grupo-de-transacciones, como-filtrar-un-grupo-de-transacciones, como-saber-la-razon-del-fallo-de-una-transaccion, diferencia-entre-unica-y-cargo, como-reenviar-la-clave-pix-de-una-donacion-pendiente
 --- CUERPO (HTML) ---
 <p><strong>Transacciones es la lista de todos los pagos de tu organización.</strong> Aquí ves las donaciones únicas y cada cobro de las donaciones recurrentes, con su estado, monto, pasarela, método de pago, campaña y widget de origen.</p>
 <p>Las suscripciones en sí no están aquí: se ven en <strong>Suscripciones</strong>. En Transacciones aparece cada pago que una suscripción genera.</p>
@@ -114,6 +114,7 @@ Relacionados: que-son-las-transacciones, como-crear-un-agradecimiento-con-ia-des
 <p>Verás <em>"Reembolsado con éxito."</em> y la transacción pasará a <strong>Reembolsado</strong>. Si tenía un certificado de donación vigente, se anula. Si la pasarela lo rechaza, verás <em>"Error al reembolsar el cargo."</em> y nada cambia.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Puedo reembolsar solo una parte?</strong> No. Siempre se reembolsa el monto completo.</p>
+<p><strong>¿Puedo reembolsar un Pix o un boleto?</strong> No desde AFRUS. Solo se reembolsan cobros con tarjeta aprobados.</p>
 <p><strong>¿Cuánto tarda el dinero en llegar al donante?</strong> Depende del banco. Algunos hacen la devolución en 3 días y otros pueden tardar hasta 30 días hábiles.</p>
 <p><strong>¿Hasta cuándo puedo reembolsar?</strong> Desde AFRUS, hasta 24 horas después del cobro. Si ya pasó ese tiempo, escribe a tu proveedor de la pasarela de pagos. Si usas la pasarela de pagos de AFRUS, escribe a soportepagos@afrus.ai y el equipo de AFRUS hará la devolución.</p>
 <p><strong>¿Reembolsar cancela la suscripción?</strong> No. Si quieres detener los cobros futuros, cancela la suscripción directamente en <strong>Suscripciones</strong>.</p>
@@ -249,6 +250,33 @@ Relacionados: que-son-las-transacciones, para-que-sirven-las-transacciones, como
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo reenviar la clave Pix de una donación pendiente
+Slug: como-reenviar-la-clave-pix-de-una-donacion-pendiente
+Categoría: Transacciones
+Resumen: Aprende a copiar o reenviar al donante la clave Pix de una donación que sigue pendiente.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-son-las-transacciones, como-filtrar-un-grupo-de-transacciones, como-reembolsar-una-donacion
+--- CUERPO (HTML) ---
+<p>Si un donante perdió el código QR o la clave de un Pix pendiente, puedes reenviársela desde el detalle de la transacción.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Busca la donación.</strong> En <strong>Transacciones</strong>, filtra por <strong>Metodo de pago</strong> Pix y <strong>Estados</strong> pendiente, con el rango de fechas en <strong>ALL</strong>.</li>
+<li><strong>Abre la transacción.</strong> Haz clic en el <strong>ID</strong> y busca el panel de la clave Pix.</li>
+<li><strong>Revisa el estado de la clave.</strong> Si muestra la clave con su fecha de validez, puedes copiarla o enviarla. Si está vencida o no hay clave guardada, no se puede reenviar.</li>
+<li><strong>Envía la clave al donante.</strong> Se abre la ventana de mensaje con la clave ya escrita. Envíala por correo o, si tu organización tiene WhatsApp conectado y una plantilla aprobada, por WhatsApp.</li>
+</ol>
+<p>El envío queda registrado en la pestaña <strong>Eventos</strong> de la persona.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Qué hago si no hay clave guardada o venció?</strong> Crea un Pix nuevo desde el perfil de la persona o envíale el enlace de tu página de donación.</p>
+<p><strong>¿Y si el donante es mensual?</strong> Mejor genera un boleto para el mes desde la suscripción, para que el mes no cuente dos veces.</p>
+=== FIN ===
+```
+
 ## English
 
 ```text
@@ -261,7 +289,7 @@ Resumen: Learn what the Transactions module is: the list of every payment your o
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-transactions-for, how-to-create-an-ai-thank-you-from-transactions, how-to-refund-a-donation, how-to-mark-a-transaction-as-fraud, how-to-download-a-group-of-transactions, how-to-filter-a-group-of-transactions, how-to-find-out-why-a-transaction-failed, difference-between-one-time-and-charge
+Relacionados: what-are-transactions-for, how-to-create-an-ai-thank-you-from-transactions, how-to-refund-a-donation, how-to-mark-a-transaction-as-fraud, how-to-download-a-group-of-transactions, how-to-filter-a-group-of-transactions, how-to-find-out-why-a-transaction-failed, difference-between-one-time-and-charge, how-to-resend-the-pix-key-of-a-pending-donation
 --- CUERPO (HTML) ---
 <p><em>Labels are shown as they appear in the Spanish version of the console.</em></p>
 <p><strong>Transactions is the list of every payment your organization receives.</strong> Here you see one-time donations and each charge of recurring donations, with their status, amount, gateway, payment method, campaign and source widget.</p>
@@ -365,6 +393,7 @@ Relacionados: what-are-transactions, how-to-create-an-ai-thank-you-from-transact
 <p>You will see <em>"Reembolsado con éxito."</em> (Refunded successfully) and the transaction changes to <strong>Reembolsado</strong> (Refunded). If it had a valid donation certificate, it is voided. If the gateway rejects it, you will see <em>"Error al reembolsar el cargo."</em> and nothing changes.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Can I refund only part of it?</strong> No. The full amount is always refunded.</p>
+<p><strong>Can I refund a Pix or a boleto?</strong> Not from AFRUS. Only approved card charges can be refunded.</p>
 <p><strong>How long does the money take to reach the donor?</strong> It depends on the bank. Some return it in 3 days and others can take up to 30 business days.</p>
 <p><strong>How long do I have to refund?</strong> From AFRUS, up to 24 hours after the charge. After that, write to your payment gateway provider. If you use the AFRUS payment gateway, write to soportepagos@afrus.ai and the AFRUS team will make the refund.</p>
 <p><strong>Does refunding cancel the subscription?</strong> No. If you want to stop future charges, cancel the subscription directly in <strong>Suscripciones</strong>.</p>
@@ -505,6 +534,33 @@ Relacionados: what-are-transactions, what-are-transactions-for, how-to-filter-a-
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to resend the Pix key of a pending donation
+Slug: how-to-resend-the-pix-key-of-a-pending-donation
+Categoría: Transacciones
+Resumen: Learn how to copy or resend to the donor the Pix key of a donation that is still pending.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-are-transactions, how-to-filter-a-group-of-transactions, how-to-refund-a-donation
+--- CUERPO (HTML) ---
+<p>If a donor lost the QR code or key of a pending Pix, you can resend it from the transaction's detail.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Find the donation.</strong> In <strong>Transacciones</strong>, filter by <strong>Metodo de pago</strong> (Payment method) Pix and <strong>Estados</strong> (Statuses) pending, with the date range set to <strong>ALL</strong>.</li>
+<li><strong>Open the transaction.</strong> Click the <strong>ID</strong> and look for the Pix key panel.</li>
+<li><strong>Check the key's status.</strong> If it shows the key with its expiry date, you can copy or send it. If it's expired or there's no key stored, it can't be resent.</li>
+<li><strong>Send the key to the donor.</strong> The message window opens with the key already written. Send it by email or, if your organization has WhatsApp connected and an approved template, by WhatsApp.</li>
+</ol>
+<p>The send is recorded in the person's <strong>Eventos</strong> (Events) tab.</p>
+<h2>Frequently asked questions</h2>
+<p><strong>What if there's no key stored or it expired?</strong> Create a new Pix from the person's profile or send them the link to your donation page.</p>
+<p><strong>What if the donor is a monthly donor?</strong> Better generate a boleto for the month from the subscription, so the month doesn't count twice.</p>
+=== FIN ===
+```
+
 ## Português
 
 ```text
@@ -517,7 +573,7 @@ Resumen: Aprenda o que é o módulo Transações: a lista de todos os pagamentos
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-servem-as-transacoes, como-criar-um-agradecimento-com-ia-em-transacoes, como-reembolsar-uma-doacao, como-marcar-uma-transacao-como-fraude, como-baixar-um-grupo-de-transacoes, como-filtrar-um-grupo-de-transacoes, como-saber-o-motivo-da-falha-de-uma-transacao, diferenca-entre-unica-e-cargo
+Relacionados: para-que-servem-as-transacoes, como-criar-um-agradecimento-com-ia-em-transacoes, como-reembolsar-uma-doacao, como-marcar-uma-transacao-como-fraude, como-baixar-um-grupo-de-transacoes, como-filtrar-um-grupo-de-transacoes, como-saber-o-motivo-da-falha-de-uma-transacao, diferenca-entre-unica-e-cargo, como-reenviar-a-chave-pix-de-uma-doacao-pendente
 --- CUERPO (HTML) ---
 <p><em>Os nomes de tela aparecem como na versão em espanhol do console.</em></p>
 <p><strong>Transações é a lista de todos os pagamentos da sua organização.</strong> Aqui você vê as doações únicas e cada cobrança das doações recorrentes, com status, valor, gateway, método de pagamento, campanha e widget de origem.</p>
@@ -621,6 +677,7 @@ Relacionados: o-que-sao-as-transacoes, como-criar-um-agradecimento-com-ia-em-tra
 <p>Você verá <em>"Reembolsado con éxito."</em> (Reembolsado com sucesso) e a transação passará para <strong>Reembolsado</strong>. Se havia um certificado de doação válido, ele é anulado. Se o gateway recusar, você verá <em>"Error al reembolsar el cargo."</em> e nada muda.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Posso reembolsar só uma parte?</strong> Não. O valor total é sempre reembolsado.</p>
+<p><strong>Posso reembolsar um Pix ou um boleto?</strong> Não pela AFRUS. Só cobranças com cartão aprovadas podem ser reembolsadas.</p>
 <p><strong>Quanto tempo o dinheiro leva para chegar ao doador?</strong> Depende do banco. Alguns fazem a devolução em 3 dias e outros podem levar até 30 dias úteis.</p>
 <p><strong>Até quando posso reembolsar?</strong> Pela AFRUS, até 24 horas depois da cobrança. Se esse prazo já passou, escreva para o seu provedor do gateway de pagamento. Se você usa o gateway de pagamento da AFRUS, escreva para soportepagos@afrus.ai e a equipe da AFRUS fará a devolução.</p>
 <p><strong>Reembolsar cancela a assinatura?</strong> Não. Se quiser parar as cobranças futuras, cancele a assinatura diretamente em <strong>Suscripciones</strong>.</p>
@@ -758,5 +815,32 @@ Relacionados: o-que-sao-as-transacoes, para-que-servem-as-transacoes, como-filtr
 <p>A assinatura em si (o registro <strong>Recurrente</strong>) não aparece nesta lista: ela fica em <strong>Suscripciones</strong>.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Como vejo só as cobranças recorrentes?</strong> No filtro <strong>Tipo</strong>, escolha só <strong>Cargos</strong>.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como reenviar a chave Pix de uma doação pendente
+Slug: como-reenviar-a-chave-pix-de-uma-doacao-pendente
+Categoría: Transacciones
+Resumen: Aprenda a copiar ou reenviar ao doador a chave Pix de uma doação que continua pendente.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-sao-as-transacoes, como-filtrar-um-grupo-de-transacoes, como-reembolsar-uma-doacao
+--- CUERPO (HTML) ---
+<p>Se um doador perdeu o QR code ou a chave de um Pix pendente, você pode reenviá-la pelo detalhe da transação.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Encontre a doação.</strong> Em <strong>Transacciones</strong>, filtre por <strong>Metodo de pago</strong> Pix e <strong>Estados</strong> pendente, com o período em <strong>ALL</strong>.</li>
+<li><strong>Abra a transação.</strong> Clique no <strong>ID</strong> e procure o painel da chave Pix.</li>
+<li><strong>Confira o estado da chave.</strong> Se mostrar a chave com a validade, você pode copiá-la ou enviá-la. Se estiver vencida ou não houver chave guardada, não dá para reenviar.</li>
+<li><strong>Envie a chave ao doador.</strong> Abre a janela de mensagem com a chave já escrita. Envie por e-mail ou, se sua organização tem o WhatsApp conectado e um modelo aprovado, por WhatsApp.</li>
+</ol>
+<p>O envio fica registrado na aba <strong>Eventos</strong> da pessoa.</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>E se não houver chave guardada ou ela venceu?</strong> Crie um Pix novo pelo perfil da pessoa ou envie o link da sua página de doação.</p>
+<p><strong>E se o doador for mensal?</strong> É melhor gerar um boleto do mês pela assinatura, para que o mês não conte duas vezes.</p>
 === FIN ===
 ```

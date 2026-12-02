@@ -21,6 +21,8 @@ Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total
 - **Registrar e cobrar doações.** Registre doações manuais, cobre em um cartão salvo ou crie assinaturas pelo perfil.
 - **Respeitar as preferências.** Gerencie o consentimento de comunicação (opt-in) por canal.
 - **Falar diretamente com ela.** Envie um link de pagamento personalizado ou um e-mail.
+- **Cobrar com Pix ou boleto.** Crie um Pix ou boleto avulso mesmo que a pessoa não tenha cartão salvo.
+- **Quitar um mês da assinatura.** Aplique uma doação única feita à parte à cobrança pendente da assinatura dela.
 - **Trabalhar com grupos.** Exporte, aplique tags ou exclua grupos de pessoas.
 
 ## Antes de começar
@@ -197,7 +199,7 @@ Ao terminar, você verá *"¡Link de pago creado con éxito!"* (Link de pagament
 
 - Pelo perfil, o link é enviado só por e-mail, para o e-mail da pessoa.
 - Enviar o link cadastra a pessoa no widget padrão.
-- **Outra opção:** o botão "Enviar Mensaje" (Enviar mensagem) do perfil envia um e-mail livre para a pessoa, com remetente, **Asunto** (assunto) e **Mensaje** (mensagem).
+- **Outra opção:** para enviar um e-mail livre para a pessoa, use o botão "Mensaje por email" (Mensagem por e-mail) (veja "Como enviar um e-mail para a pessoa").
 
 ## Como criar uma nova transação e uma nova assinatura pelo perfil de uma pessoa
 
@@ -218,7 +220,7 @@ Ao terminar, você verá *"¡Link de pago creado con éxito!"* (Link de pagament
 
 Você verá *"La transacción se ha creado correctamente"* (Transação criada com sucesso).
 
-> **Importante:** a opção **Electrónica** só fica disponível se a pessoa já tiver uma transação com cartão aprovada em um gateway que permite cobranças manuais. Caso contrário, você verá *"No hay pasarelas de pago configuradas"* (Não há gateways de pagamento configurados); nesse caso, você pode registrar um pagamento já recebido com **Manual**.
+> **Importante:** a opção **Electrónica** fica disponível se a pessoa tem um cartão salvo em um gateway que permite cobranças manuais, ou se sua organização pode emitir Pix ou boleto (veja "Como criar um Pix ou boleto avulso pelo perfil de uma pessoa"). Se nenhuma das duas se aplica, **Electrónica** fica desativada com o aviso de que não há gateways de pagamento configurados; nesse caso, você pode registrar um pagamento já recebido com **Manual**.
 
 ### Nova assinatura
 
@@ -235,6 +237,74 @@ Você verá *"La transacción se ha creado correctamente"* (Transação criada c
 Você verá *"La subscripción se ha creado correctamente"* (Assinatura criada com sucesso) e ela aparecerá na aba **Subscripciones**.
 
 > **Importante:** nesta janela, as opções **Modo enhanced** e **Modo de reintentos** (modo de novas tentativas) não são salvas: a assinatura é criada sem elas. Por enquanto não há alternativa nesta janela.
+
+## Como criar um Pix ou boleto avulso pelo perfil de uma pessoa
+
+Use quando uma pessoa quer fazer uma doação única com Pix ou boleto e pede diretamente a você, mesmo sem cartão salvo.
+
+**Antes de começar:**
+- Para Pix, sua organização precisa de um gateway de Pix ativo (Infopago ou Pagar.me v5). Para boleto, o Pagar.me v5 ativo.
+- Seu usuário precisa de permissão para operar transações bancárias. Se não vir Pix nem boleto, peça acesso ao administrador da sua organização.
+- A pessoa precisa ter CPF ou CNPJ cadastrado no perfil.
+
+1. **Abra a janela.** No perfil da pessoa, clique em "Nueva transacción" (Nova transação).
+   ![Perfil da pessoa com o botão Nueva transacción](img/como-crear-un-pix-o-boleto-puntual-01.webp)
+
+2. **Escolha "Electrónica" (Eletrônica) e clique em "Continuar".** O cartão diz *"Pix o boleto disponibles, aunque no haya tarjeta guardada."* (Pix ou boleto disponíveis, mesmo sem cartão salvo.)
+   ![Janela Nueva transacción com a opção Electrónica selecionada e o botão Continuar](img/como-crear-un-pix-o-boleto-puntual-02.webp)
+
+3. **Abra o método de pagamento.** Na janela **Transacción electrónica** (Transação eletrônica), abra **Método de pago** (Método de pagamento).
+   ![Janela Transacción electrónica com Método de pago, Monto, Moneda, Campaña e Widget](img/como-crear-un-pix-o-boleto-puntual-03.webp)
+
+4. **Escolha Pix ou Boleto bancario.** Você verá os cartões salvos da pessoa (se tiver), **Pix** e **Boleto Bancario**, cada um com o nome do seu gateway.
+   ![Lista Método de pago com um cartão salvo, Pix e Boleto Bancario](img/como-crear-un-pix-o-boleto-puntual-04.webp)
+
+5. **Preencha os dados.** **Monto** (Valor), **Campaña** (Campanha) e **Widget** são obrigatórios; a moeda é BRL.
+   - **Se escolheu Pix:** se sua organização tem dois gateways de Pix, escolha um em **Pasarela de Pix** (Gateway do Pix); com um só, ele é usado direto. Em **Expira en** (Expira em) você pode deixar **Predeterminado de la organización** (Padrão da organização) ou escolher outro prazo. Clique em "Generar Pix" (Gerar Pix).
+   ![Formulário de Pix com Pasarela de Pix, Expira en e o botão Generar Pix](img/como-crear-un-pix-o-boleto-puntual-05.webp)
+   - **Se escolheu boleto:** confira o **Vencimiento** (Vencimento; por padrão, hoje + 3 dias) e clique em "Generar boleto y enviar" (Gerar boleto e enviar).
+   ![Formulário de Boleto bancario com Vencimiento e o botão Generar boleto y enviar](img/como-crear-un-pix-o-boleto-puntual-06.webp)
+
+Ao terminar:
+- **Pix:** você verá a chave Pix copia e cola com a validade, e poderá copiá-la ou enviá-la ao doador. A doação aparece como um Pix pendente nas **Transacciones** da pessoa e é marcada como paga sozinha quando o gateway confirma o pagamento.
+- **Boleto:** a pessoa recebe o boleto por e-mail com a resposta automática **Boleto: envío del boleto**. Você verá a linha digitável, o PDF e a opção de reenviar o e-mail.
+
+> **Dá para desfazer?** Não pela AFRUS. Se não for pago, o Pix vence no prazo e o boleto é cancelado 3 dias depois do vencimento.
+
+> **Atenção:**
+> - É criada uma doação única nova. Não use para o mês atrasado de um doador mensal: para isso, gere um boleto pela assinatura (veja o guia de Assinaturas) ou aplique a doação à assinatura (veja "Como aplicar uma doação única a uma assinatura").
+> - Se a cobrança não puder ser criada, o motivo aparece em vermelho e nada é criado. O mais comum: a pessoa não tem CPF ou CNPJ cadastrado. Cadastre no perfil e tente de novo.
+> - Se o gateway não responder, você pode clicar no botão de novo: a mesma janela nunca cria uma segunda cobrança. Se o gateway não confirmar o boleto, não emita outro: ele é verificado automaticamente.
+
+## Como enviar um e-mail para a pessoa
+
+1. **Abra a janela.** No perfil da pessoa, clique em "Mensaje por email" (Mensagem por e-mail).
+   ![Perfil da pessoa com o botão Mensaje por email](img/como-enviar-un-correo-al-donante-01.webp)
+
+2. **Escreva o assunto e a mensagem.** Na janela **Enviar un mensaje al donante** (Enviar uma mensagem ao doador), preencha **Asunto del email** (Assunto do e-mail) e **Mensaje** (Mensagem). O texto é enviado exatamente como escrito, em texto simples; se você colar um link, ele fica clicável.
+   ![Janela Enviar un mensaje al donante com Asunto del email, Mensaje e o botão Enviar](img/como-enviar-un-correo-al-donante-02.webp)
+
+3. **Envie.** Clique em "Enviar". A janela informa se o e-mail ficou na fila, se não foi enviado (com o motivo) ou se falhou.
+
+Ao terminar, cada envio fica registrado na aba **Eventos** da pessoa.
+
+> **Atenção:** a mensagem só é enviada se a pessoa aceitou o canal e pode ser contatada. Motivos comuns para não ser enviada: sem e-mail, o e-mail voltou (bounce) ou a pessoa pediu para não receber e-mails. Se a janela disser que o envio não pôde ser confirmado, confira **Eventos** antes de enviar de novo.
+
+## Como aplicar uma doação única a uma assinatura
+
+Use quando um doador mensal pagou o mês com uma doação única separada (por exemplo, um Pix na sua página de doação). Assim o mês fica pago e a doação conta uma única vez.
+
+**Antes de começar:** só vale uma doação única aprovada e não reembolsada, da mesma pessoa e na mesma moeda da assinatura, e só para o mês atual e os dois anteriores.
+
+1. **Abra o menu da doação.** No perfil da pessoa, aba **Transacciones** (Transações), clique nos três pontos da doação **Única** e escolha **Aplicar a una suscripción** (Aplicar a uma assinatura).
+   ![Aba Transacciones com o menu de uma doação única aberto e a opção Aplicar a una suscripción](img/como-aplicar-una-donacion-a-una-suscripcion-01.webp)
+
+2. **Escolha a cobrança e confirme.** Na janela **Aplicar donación a una suscripción** (Aplicar doação a uma assinatura), escolha a cobrança da assinatura que quer quitar (só aparecem cobranças não pagas do mesmo mês da doação), escreva um motivo e confirme.
+   ![Janela Aplicar donación a una suscripción](img/como-aplicar-una-donacion-a-una-suscripcion-02.webp)
+
+Ao terminar, a doação única passa a ser a cobrança desse mês. A cobrança pendente no cartão desse mês e as novas tentativas dela são canceladas, e nenhuma doação nova é criada. Se os valores forem diferentes, a doação mantém o seu próprio valor.
+
+> **Atenção:** se a pessoa não tiver cobranças de assinatura não pagas no mês dessa doação, a janela avisa (*"Este donante no tiene cobros de suscripción impagos en el mes de esta donación"* — este doador não tem cobranças de assinatura não pagas no mês desta doação) e não há nada para aplicar.
 
 ---
 
@@ -271,6 +341,12 @@ Porque esse filtro deixa de fora hard bounces, descadastros e e-mails desativado
 **Posso enviar o link de pagamento por WhatsApp pelo perfil?**
 Não. Pelo perfil, o link é enviado só por e-mail, para o e-mail da pessoa.
 
+**Por que não vejo Pix nem boleto em "Nueva transacción"?**
+Seu usuário precisa de permissão para operar transações bancárias e sua organização, de um gateway de Pix ou de boleto ativo. Peça ajuda ao administrador da sua organização.
+
+**Onde vejo o que foi enviado para uma pessoa?**
+Na aba **Eventos** do perfil dela.
+
 **Posso recuperar uma pessoa que excluí?**
 Não. A exclusão é permanente e inclui eventos, transações e assinaturas.
 
@@ -278,4 +354,4 @@ Não. A exclusão é permanente e inclui eventos, transações e assinaturas.
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-02*

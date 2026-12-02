@@ -21,6 +21,8 @@ When you open it you will see the **Indicadores globales** (Global indicators: *
 - **Record and charge donations.** Record manual donations, charge a saved card or create subscriptions from their profile.
 - **Respect their preferences.** Manage communication consent (opt-in) per channel.
 - **Contact them directly.** Send them a personalized payment link or an email.
+- **Charge with Pix or boleto.** Create a one-off Pix or boleto even if the person has no saved card.
+- **Settle a month of their subscription.** Apply a separate one-off donation to their subscription's pending charge.
 - **Work with groups.** Export, tag or delete groups of people.
 
 ## Before you start
@@ -197,7 +199,7 @@ When you finish you will see *"¡Link de pago creado con éxito!"* (Payment link
 
 - From the profile, the link is sent only by email, to the person's email address.
 - Sending the link registers the person in the default widget.
-- **Another option:** the profile's "Enviar Mensaje" (Send message) button sends a free-form email to the person, with sender, **Asunto** (subject) and **Mensaje** (message).
+- **Another option:** to send a free-form email to the person, use the "Mensaje por email" (Email message) button (see "How to send an email to a person").
 
 ## How to create a new transaction and a new subscription from a person's profile
 
@@ -218,7 +220,7 @@ When you finish you will see *"¡Link de pago creado con éxito!"* (Payment link
 
 You will see *"La transacción se ha creado correctamente"* (Transaction created successfully).
 
-> **Important:** the **Electrónica** option is only available if the person already has a successful card transaction in a gateway that allows manual charges. Otherwise you will see *"No hay pasarelas de pago configuradas"* (No payment gateways configured); in that case you can record a payment already received with **Manual**.
+> **Important:** the **Electrónica** option is available if the person has a saved card in a gateway that allows manual charges, or if your organization can issue Pix or boleto (see "How to create a one-off Pix or boleto from a person's profile"). If neither applies, **Electrónica** is disabled with a notice that no payment gateways are configured; in that case you can record a payment already received with **Manual**.
 
 ### New subscription
 
@@ -235,6 +237,74 @@ You will see *"La transacción se ha creado correctamente"* (Transaction created
 You will see *"La subscripción se ha creado correctamente"* (Subscription created successfully) and it appears in the **Subscripciones** tab.
 
 > **Important:** in this window, the **Modo enhanced** (enhanced mode) and **Modo de reintentos** (retry mode) options are not saved: the subscription is created without them. For now there is no alternative in this window.
+
+## How to create a one-off Pix or boleto from a person's profile
+
+Use it when a person wants to make a one-off donation with Pix or boleto (Brazilian bank slip) and asks you directly, even if they have no saved card.
+
+**Before you start:**
+- For Pix, your organization needs an active Pix gateway (Infopago or Pagar.me v5). For boleto, Pagar.me v5 must be active.
+- Your user needs permission to operate bank transactions. If you don't see Pix or boleto, ask your organization's administrator for access.
+- The person needs a CPF or CNPJ registered in their profile.
+
+1. **Open the window.** In the person's profile, click "Nueva transacción" (New transaction).
+   ![Person's profile with the Nueva transacción button](img/como-crear-un-pix-o-boleto-puntual-01.webp)
+
+2. **Choose "Electrónica" (Electronic) and click "Continuar" (Continue).** The card says *"Pix o boleto disponibles, aunque no haya tarjeta guardada."* (Pix or boleto available, even with no saved card.)
+   ![Nueva transacción window with the Electrónica option selected and the Continuar button](img/como-crear-un-pix-o-boleto-puntual-02.webp)
+
+3. **Open the payment method.** In the **Transacción electrónica** (Electronic transaction) window, open **Método de pago** (Payment method).
+   ![Transacción electrónica window with Método de pago, Monto, Moneda, Campaña and Widget](img/como-crear-un-pix-o-boleto-puntual-03.webp)
+
+4. **Choose Pix or Boleto bancario.** You'll see the person's saved cards (if any), **Pix** and **Boleto Bancario**, each with its gateway name.
+   ![Método de pago list with a saved card, Pix and Boleto Bancario](img/como-crear-un-pix-o-boleto-puntual-04.webp)
+
+5. **Fill in the details.** **Monto** (Amount), **Campaña** (Campaign) and **Widget** are required; the currency is BRL.
+   - **If you chose Pix:** if your organization has two Pix gateways, choose one in **Pasarela de Pix** (Pix gateway); with only one, it's used directly. In **Expira en** (Expires in) you can leave **Predeterminado de la organización** (Organization default) or choose another period. Click "Generar Pix" (Generate Pix).
+   ![Pix form with Pasarela de Pix, Expira en and the Generar Pix button](img/como-crear-un-pix-o-boleto-puntual-05.webp)
+   - **If you chose boleto:** check the **Vencimiento** (Due date; by default, today + 3 days) and click "Generar boleto y enviar" (Generate boleto and send).
+   ![Boleto bancario form with Vencimiento and the Generar boleto y enviar button](img/como-crear-un-pix-o-boleto-puntual-06.webp)
+
+When you finish:
+- **Pix:** you'll see the copy-and-paste Pix key with its expiry date, and you can copy it or send it to the donor. The donation appears as a pending Pix in the person's **Transacciones** and is marked as paid on its own when the gateway confirms the payment.
+- **Boleto:** the person receives the boleto by email through the **Boleto: envío del boleto** autoresponder. You'll see the digitable line, the PDF and the option to resend the email.
+
+> **Can it be undone?** Not from AFRUS. If it isn't paid, the Pix expires at the end of its period and the boleto is cancelled 3 days after the due date.
+
+> **Keep in mind:**
+> - A new one-off donation is created. Don't use it for a monthly donor's overdue month: for that, generate a boleto from the subscription (see the Subscriptions guide) or apply the donation to the subscription (see "How to apply a one-off donation to a subscription").
+> - If the charge can't be created, the reason appears in red and nothing is created. The most common one: the person has no CPF or CNPJ registered. Register it in their profile and try again.
+> - If the gateway doesn't respond, you can click the button again: the same window never creates a second charge. If the gateway doesn't confirm the boleto, don't issue another one: it's checked automatically.
+
+## How to send an email to a person
+
+1. **Open the window.** In the person's profile, click "Mensaje por email" (Email message).
+   ![Person's profile with the Mensaje por email button](img/como-enviar-un-correo-al-donante-01.webp)
+
+2. **Write the subject and the message.** In the **Enviar un mensaje al donante** (Send a message to the donor) window, fill in **Asunto del email** (Email subject) and **Mensaje** (Message). The text is sent exactly as written, as plain text; if you paste a link, it will be clickable.
+   ![Enviar un mensaje al donante window with Asunto del email, Mensaje and the Enviar button](img/como-enviar-un-correo-al-donante-02.webp)
+
+3. **Send.** Click "Enviar" (Send). The window tells you whether the email was queued, not sent (with the reason) or failed.
+
+When you finish, each send is recorded in the person's **Eventos** (Events) tab.
+
+> **Keep in mind:** the message is only sent if the person accepted the channel and can be contacted. Common reasons it isn't sent: no email, their email bounced, or they asked not to receive emails. If the window says the send couldn't be confirmed, check **Eventos** before sending it again.
+
+## How to apply a one-off donation to a subscription
+
+Use it when a monthly donor paid the month with a separate one-off donation (for example, a Pix on your donation page). This way the month is paid and the donation counts only once.
+
+**Before you start:** it only works with an approved, non-refunded one-off donation from the same person and in the same currency as the subscription, and only for the current month and the two previous ones.
+
+1. **Open the donation's menu.** In the person's profile, **Transacciones** (Transactions) tab, click the three dots on the **Única** (One-off) donation and choose **Aplicar a una suscripción** (Apply to a subscription).
+   ![Transacciones tab with a one-off donation's menu open and the Aplicar a una suscripción option](img/como-aplicar-una-donacion-a-una-suscripcion-01.webp)
+
+2. **Choose the charge and confirm.** In the **Aplicar donación a una suscripción** (Apply donation to a subscription) window, choose the subscription charge you want to settle (only unpaid charges from the same month as the donation appear), write a reason and confirm.
+   ![Aplicar donación a una suscripción window](img/como-aplicar-una-donacion-a-una-suscripcion-02.webp)
+
+When you finish, the one-off donation becomes that month's charge. That month's pending card charge and its retries are cancelled, and no new donation is created. If the amounts differ, the donation keeps its own amount.
+
+> **Keep in mind:** if the person has no unpaid subscription charges in that donation's month, the window says so (*"Este donante no tiene cobros de suscripción impagos en el mes de esta donación"* — this donor has no unpaid subscription charges in this donation's month) and there's nothing to apply.
 
 ---
 
@@ -271,6 +341,12 @@ Because that filter leaves out hard bounces, unsubscribes and disabled emails.
 **Can I send the payment link by WhatsApp from the profile?**
 No. From the profile, the link is sent only by email, to the person's email address.
 
+**Why don't I see Pix or boleto in "Nueva transacción"?**
+Your user needs permission to operate bank transactions, and your organization needs an active Pix or boleto gateway. Ask your organization's administrator for help.
+
+**Where can I see what was sent to a person?**
+In the **Eventos** (Events) tab of their profile.
+
 **Can I recover a person I deleted?**
 No. Deleting is permanent and includes their events, transactions and subscriptions.
 
@@ -278,4 +354,4 @@ No. Deleting is permanent and includes their events, transactions and subscripti
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-02*

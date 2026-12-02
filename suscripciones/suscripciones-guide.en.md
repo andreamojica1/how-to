@@ -1,6 +1,6 @@
 # Subscriptions guide
 
-After reading this guide you will know what the Suscripciones (Subscriptions) module is, what it is for, and how to filter, download, modify, cancel or mark as fraud your organization's recurring donations.
+After reading this guide you will know what the Suscripciones (Subscriptions) module is, what it is for, and how to filter, download, modify, retry, pause, cancel or mark as fraud your organization's recurring donations, and how to generate a boleto for a month's charge.
 
 *Module: Suscripciones · Menu: **Suscripciones** · Audience: fundraising, donor care and admin teams*
 
@@ -12,7 +12,7 @@ After reading this guide you will know what the Suscripciones (Subscriptions) mo
 
 **Suscripciones is the list of your organization's recurring donations.** Each row is one subscription, not each monthly charge: the charges for each month appear in **Transacciones** (Transactions) and in the history of the subscription's detail.
 
-From here you can search and filter subscriptions, export them, mark them as fraud and open their detail to modify or cancel them.
+From here you can search and filter subscriptions, export them, mark them as fraud and open their detail to modify them, retry a failed charge, generate a boleto, pause them or cancel them.
 
 ## What it is for
 
@@ -20,6 +20,8 @@ From here you can search and filter subscriptions, export them, mark them as fra
 - **Finding a donor's subscription.** Search by name, ID document, email, phone or ID.
 - **Downloading a group of subscriptions.** Export the subscriptions you filtered to Excel to analyze or share them.
 - **Changing the amount or the charge date.** Handle your donors' requests without them having to donate again.
+- **Recovering a failed charge.** Retry the card charge or send a boleto for that month, without creating a new donation.
+- **Pausing a donation.** When the donor asks to stop for a few months, instead of cancelling.
 - **Cancelling a subscription.** When the donor asks for it.
 - **Marking fraudulent subscriptions.** To remove them from your lists and reports.
 
@@ -115,6 +117,78 @@ When you finish you will see *"Suscripción actualizada correctamente."* or *"Su
 
 > **Can it be undone?** Yes. Click "Modificar" again and set the previous date or amount.
 
+## How to retry a failed card charge
+
+**Before you start:** manual retry is for card subscriptions charged by the AFRUS recurrence engine. The button is on the subscription's detail, not on the person's.
+
+1. **Open the subscription.** In **Suscripciones**, click the row's **ID**. If this month's card charge was declined, you'll see a label such as *"Cobro de diciembre fallido"* (December charge failed) next to the status, and the orange **Reintentar cobro de [mes]** (Retry [month] charge) button.
+   ![Detail of an active subscription with the Cobro de diciembre fallido label and the Reintentar cobro de diciembre button](img/como-reintentar-un-cobro-fallido-01.webp)
+
+2. **Click "Reintentar cobro de [mes]".** The **Reintentar el cobro de [mes]** (Retry the [month] charge) window opens with the donor, amount, card, last decline reason and the month's failed attempts. This way you can check that you're retrying the right charge.
+
+3. **Write the reason and confirm.** In **Motivo del reintento (obligatorio)** (Retry reason, required), explain why you're retrying (for example, *"the donor confirmed they now have funds"*). It's recorded with your user. Never type card details. Then click "Reintentar cobro" (Retry charge).
+   ![Reintentar el cobro de diciembre window with the Motivo del reintento field and the Reintentar cobro button](img/como-reintentar-un-cobro-fallido-02.webp)
+
+When you finish you'll see one of these results: **charge approved** (the month is paid), **charge declined** (with the gateway's reason; you can try again later), **being verified** or **in progress**. In the last two cases don't retry: check the subscription's **Historico** (History) in a few minutes.
+
+> **Can it be undone?** No. If the charge is approved, the donor is charged. If you need to give the money back, refund it from **Transacciones** (see the Transactions guide).
+
+> **Keep in mind:**
+> - A new charge is created and the declined one stays as it was. If the new one is approved, the remaining automatic retries for that month are cancelled.
+> - If the button is grey, it can't be retried right now. Hover over it to see why: for example, the month's charge is already paid, this month has no declined charge, the subscription isn't active, the gateway charges on its own, or a retry is already in progress or scheduled for today.
+> - If your organization uses **Manual** mode (see "How often recurring donations are charged"), the engine doesn't retry charges.
+
+## How to generate a boleto for a month's charge
+
+Use it when a monthly donor wants to pay a pending or failed month with a boleto (Brazilian bank slip). The boleto becomes that month's charge, so it counts only once.
+
+**Before you start:**
+- The subscription must be **Activa** (Active).
+- Your organization needs the Pagar.me v5 gateway active, and your user needs permission to operate bank transactions. If you don't see the option, ask your organization's administrator for access.
+- The donor needs a registered CPF.
+- It's only possible for the current month and the two previous ones, and only if that month isn't paid and doesn't already have a pending boleto.
+
+1. **Open the subscription and find the charge.** In **Suscripciones**, click the row's **ID** and scroll down to the **Historico** (History) table. Find the month's charge, with status **Pendiente** (Pending) or **Rechazado** (Declined).
+
+2. **Open the row menu.** Click the three dots at the start of the row and choose **Generar boleto** (Generate boleto). If you see the option to view the boleto instead, that month already has one: don't create another.
+   ![Historico table with the row menu open and the Generar boleto option](img/como-generar-un-boleto-para-un-mes-01.webp)
+
+3. **Check the details and send.** In the **Generar boleto para el cobro** (Generate boleto for the charge) window:
+   - **Monto del boleto** (Boleto amount): starts with the subscription amount. If you change it, only this charge changes.
+   - **Vencimiento** (Due date): by default, today + 3 days.
+   - **Motivo (opcional)** (Reason, optional): for example, *"the donor asked to pay by boleto"*.
+   - **Envío al donante** (Sending to the donor): shows the email it will go to and the autoresponder used.
+
+   Click "Generar y enviar" (Generate and send).
+   ![Generar boleto para el cobro window with amount, due date, reason, sending to the donor and the Generar y enviar button](img/como-generar-un-boleto-para-un-mes-02.webp)
+
+When you finish, the donor receives the boleto by email through the **Boleto: envío del boleto** (Boleto: boleto delivery) autoresponder. The boleto becomes that month's charge: pending card retries are cancelled and the next monthly charge stays scheduled. No new donation is created.
+
+> **Can it be undone?** Not from AFRUS. If the boleto isn't paid within 3 days after the due date, it's cancelled automatically and the month counts as failed.
+
+> **Keep in mind:**
+> - Boletos are generated one at a time; there's no bulk sending.
+> - The boleto is only sent by email, not by WhatsApp.
+> - You can edit the email text in **Interacciones > Autoresponders**, like any other autoresponder.
+
+## How to pause a donation
+
+Use it when the donor asks to stop donating for a few months without cancelling. The donation resumes on its own on the date shown.
+
+1. **Open the subscription.** In **Suscripciones**, click the row's **ID**. On an active subscription you'll see the **Pausa de la donación** (Donation pause) section.
+
+2. **Click "Pausar donación"** (Pause donation).
+   ![Pausa de la donación section with the Pausar donación button](img/como-pausar-una-donacion-01.webp)
+
+3. **Choose the months and confirm.** In the **Pausar donación** window, choose the **Meses de pausa** (Months to pause, 1 to 12). The window shows the date it will resume: *"Se reanudará automáticamente el …"* (It will resume automatically on …). Optionally write a **Motivo (opcional)** (Reason) and click "Pausar" (Pause).
+   ![Pausar donación window with Meses de pausa, the resume date, the optional reason and the Pausar button](img/como-pausar-una-donacion-02.webp)
+
+When you finish, the subscription is paused until the date shown. You can end the pause early from the same section.
+
+> **Can it be undone?** Yes. You can end the pause early from the **Pausa de la donación** section.
+
+> **Keep in mind:** paused months aren't charged, neither now nor later. When it resumes, the next charge follows the donation's frequency (monthly, quarterly, semi-annual or annual).
+
 ## How to cancel a subscription
 
 **Before you start:** only subscriptions with the status **Activa** or **Fallido** (Failed) can be cancelled (with some gateways, also **Pendiente** (Pending) and **Revisión pendiente** (Pending review)). The button appears in any status, but in the others the cancellation gives an error.
@@ -169,11 +243,13 @@ It depends on each subscription's payment gateway:
 | Recurrent Payments | The gateway | The charge day depends on the day the donor paid and moves earlier over time, possibly until it reaches the first day of the month |
 | Subscriptions charged by the AFRUS engine | AFRUS | You can choose the charge day with "Modificar" (see "How to change a subscription's charge date") |
 
-In addition, in **Ajustes de Organización > Servicio de recurrencia** (Organization settings > Recurrence service; screen **Configuración del Motor de Recurrencia**) your organization can choose **Modo mejorado** (Enhanced mode: Standard or Charities), **Periodicidad** (Frequency: Mensual, Trimestral, Semestral or Anual — monthly, quarterly, semi-annual or annual) and **Modo de reintento** (Retry mode: Standard retries, Charities retries or Custom). The screen says: *"Los cambios se aplicarán a los próximos ciclos de cobro."* (Changes will apply to the next billing cycles.)
+In addition, in **Configuración > Pagos > Servicio de recurrencia** (Settings > Payments > Recurrence service; screen **Configuración del Motor de Recurrencia**) your organization chooses the **Modo mejorado** (Enhanced mode: Standard, Charities or Manual) and the **Modo de reintento** (Retry mode). The screen says: *"Los cambios se aplicarán a los próximos ciclos de cobro."* (Changes will apply to the next billing cycles.) In **Manual** mode the engine doesn't create or retry charges: someone in your organization creates each month's charge. More details in the Recurrence service guide.
+
+**Frequencies.** The frequency is no longer set in the Recurrence service: each subscription is charged with the frequency the donor chose on the form (monthly, quarterly, semi-annual or annual). Quarterly, semi-annual and annual donations are charged on the same day every 3, 6 or 12 months; if that day doesn't exist in the month, the last day of the month is used. If a charge fails, the retries stay within that cycle.
 
 > **Retries and cancellation:**
 > - **Recurrent Payments:** 7 to 10 charge attempts are made each month, and the donation is charged monthly, with no limit, until your organization cancels the subscription.
-> - **Credit cards:** by default, 3 retries are made over 12 consecutive months before the subscription is cancelled. You can adjust the retries in **Ajustes de Organización > Servicio de recurrencia** (Organization settings > Recurrence service).
+> - **Credit cards:** by default, 3 retries are made over 12 consecutive months before the subscription is cancelled. You can adjust the retries in **Configuración > Pagos > Servicio de recurrencia** (Settings > Payments > Recurrence service).
 
 ## Subscription statuses
 
@@ -205,10 +281,19 @@ In **Transacciones**, or in the history of the subscription's detail.
 No. Cancelling from AFRUS is always immediate.
 
 **Can I reactivate a cancelled subscription?**
-No. The donor will need to create a new recurring donation.
+No. The donor will need to create a new recurring donation. If the donor only wants to stop for a few months, pause the donation instead (see "How to pause a donation").
+
+**Why don't I see the button to retry a charge?**
+It's on the subscription's detail, not on the person's. If it's grey, hover over it to see why.
+
+**Can I send boletos to several donors at once?**
+No. Each boleto is generated from its own subscription.
+
+**How do I know if a month already has a boleto?**
+In the **Historico** row menu, instead of **Generar boleto** you'll see the option to view the boleto. Don't create another.
 
 ---
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-02*

@@ -133,7 +133,7 @@ Most snippets can be added only once per country; **Texto**, **Imagen**, **Separ
 
 1. **Open the Medio de pago snippet.** In the widget editor, choose the country and click the **Medio de pago** snippet.
    ![Medio de pago snippet](img/como-configurar-los-metodos-de-pago-01.webp)
-2. **Choose the frequencies.** In **Seleccionar periodicidades** (Select frequencies) check **Única**, **Mensual** and/or **Anual** (one-time, monthly, yearly; at least one).
+2. **Choose the frequencies.** In **Seleccionar periodicidades** (Select frequencies) check **Única**, **Mensual**, **Trimestral**, **Semestral** and/or **Anual** (one-time, monthly, quarterly, semi-annual, annual; at least one). For the last three, see "How to offer quarterly, semi-annual and annual donations".
 3. **Choose the gateways.** In **Selecionar pasarelas de pago** (Select payment gateways) choose one or more.
 4. **Match method and frequency.** In **Empatar periodicidad y método de pago** (Match frequency and payment method), check for each gateway and each method (card, Pix, boleto, etc.) which frequencies it is offered in.
 5. **Order the methods.** In **Orden de los métodos de pago Única / Mensual / Anual** (Payment method order), drag the methods. With the "set default" button you mark the preselected method (it shows a star).
@@ -171,6 +171,31 @@ When you finish, donors will see one tab per frequency with your suggested amoun
 - If a frequency is missing its star, you will see *"Selecciona un monto predeterminado para: …"* (Select a default amount for: …).
 - The **Editar texto de frecuencía** text is not translated into other languages.
 - Each country has its own Donation snippet.
+
+## How to offer quarterly, semi-annual and annual donations
+
+Besides one-time and monthly donations, your form can offer **Trimestral** (quarterly, every 3 months), **Semestral** (semi-annual, every 6 months) and **Anual** (annual, every 12 months) donations. This editor opens in the old console.
+
+**Before you start:** AFRUS enables each frequency per gateway. Until it's enabled, the option doesn't appear on the form even if you tick it in the editor. Ask AFRUS to confirm which gateways have them before you plan a campaign around them.
+
+1. **Tick the frequencies.** In the widget editor, open the **Medio de pago** (Payment method) snippet and, in **Seleccionar periodicidades** (Select frequencies), tick the ones you want to offer: **Única**, **Mensual**, **Trimestral**, **Semestral** and/or **Anual**.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+
+2. **Match each frequency to a gateway.** In **Empatar periodicidad y método de pago** (Match frequency and payment method), each gateway has a grid with one row per payment method and one column per frequency. Tick where each frequency is offered. A frequency with no ticked box isn't offered on the form. Scroll the grid sideways to see every frequency.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+
+3. **Set the amounts for each frequency.** In the **Donación** (Donation) snippet, click "Configurar frecuencias" (Configure frequencies). The **Selecciones las cantidades por frecuencias** window has one tab per ticked frequency: set the **Mínimo** (Minimum) and the suggested amounts, and mark the default one with the star.
+   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+
+4. **Save.** Click **Guardar Snippet** and then "Guardar Widget". The donor will see one tab per frequency above the amounts.
+
+**How they're charged:**
+- The first charge is made when the donor signs up, like a monthly donation.
+- The next charge is on the same day 3, 6 or 12 months later. If that day doesn't exist in the month, the last day of the month is used (for example, a quarterly donation from January 31 is charged on April 30 and then July 31).
+- If a charge fails, retries stay within that cycle. When they run out, the next charge is the next cycle's, not next month's.
+- In the console, the subscription and the transaction detail show the frequency. Retry, generating a boleto for a cycle, pause and the other actions in the Subscriptions guide work the same way.
+
+> **Keep in mind:** Trimestral, Semestral and Anual are only offered on a gateway and payment method whose subscriptions AFRUS charges and that have that frequency enabled. If none of the form's gateways qualifies, the tab doesn't appear even if it's ticked.
 
 ## Scape recurrent: show the one-time donation only as a link
 
@@ -316,4 +341,4 @@ Nowhere in the widget: it is set up per gateway, in **Ajustes de Organización >
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-28*
+*Last updated: 2026-12-02*
