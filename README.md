@@ -106,6 +106,7 @@ Registrar el dominio propio de tu organización para publicar tus landings con t
 
 Las herramientas para organizar, importar, descargar y analizar la información de tu organización.
 
+- [Guía de Segmentos básicos](./data/segmentos-basico-guide.md)
 - [Guía de Tags](./data/tags-guide.md)
 - [Guía de Importaciones](./data/importaciones-guide.md)
 - [Guía de Descargas](./data/descargas-guide.md)
@@ -158,4 +159,4 @@ Las transferencias que AFRUS le hace a tu organización con el dinero de tus don
 
 ---
 
-*Última actualización del índice: 2026-10-27*
+*Última actualización del índice: 2026-12-02*

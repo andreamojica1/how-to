@@ -6,6 +6,16 @@ Documentación de **Data**: las herramientas para organizar, importar, descargar
 
 ## Contenido de esta sección
 
+### [Guía de Segmentos básicos](./segmentos-basico-guide.md)
+
+También disponible en [inglés](./segmentos-basico-guide.en.md) y [portugués](./segmentos-basico-guide.pt.md).
+
+- Qué son los segmentos básicos y para qué sirven
+- Cómo se segmenta y qué tipos de segmentos hay (Básico, Avanzado, Mis segmentos)
+- Cómo crear un segmento y cómo cambiar un segmento guardado
+- Cómo crear una etiqueta y qué hacer después de segmentar
+- Para qué sirve cada acción: Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar
+
 ### [Guía de Tags](./tags-guide.md)
 
 También disponible en [inglés](./tags-guide.en.md) y [portugués](./tags-guide.pt.md).
@@ -47,4 +57,4 @@ También disponible en [inglés](./reporte-general-guide.en.md) y [portugués](.
 
 ---
 
-*Última actualización: 2026-10-26*
+*Última actualización: 2026-12-02*
