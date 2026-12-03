@@ -25,7 +25,8 @@ Cada chave tem um **identificador público** e um **segredo** que é mostrado um
 
 ## Antes de começar
 
-- **Você precisa do papel Owner ou Admin** na sua organização.
+- **Você precisa do papel Owner ou Admin** na sua organização. Para abrir Configuración, clique no ícone do seu usuário (canto superior direito) e escolha **Ajustes de organización** (Configurações da organização).
+   ![Menu do usuário aberto com a opção Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **No máximo 2 chaves por organização**, ativas ou inativas. Com 2 chaves em uso, o botão para criar uma nova fica desativado.
 - **Tenha à mão um lugar seguro** para guardar o segredo (por exemplo, o gerenciador de senhas da sua equipe).
 

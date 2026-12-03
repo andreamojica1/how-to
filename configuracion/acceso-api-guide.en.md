@@ -25,7 +25,8 @@ Each key has a **public identifier** and a **secret** that's shown only once, wh
 
 ## Before you start
 
-- **You need the Owner or Admin role** in your organization.
+- **You need the Owner or Admin role** in your organization. To open Configuración, click your user icon (top right) and choose **Ajustes de organización** (Organization settings).
+   ![User menu open with the Ajustes de organización option](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **At most 2 keys per organization**, active or inactive. With 2 keys in use, the button to create a new one is disabled.
 - **Have a safe place ready** to store the secret (for example, your team's password manager).
 

@@ -30,7 +30,8 @@ Se você mudou algo em relação à configuração original, verá a etiqueta **
 
 ## Antes de começar
 
-- **Você precisa de acesso a Configuración** (Configurações) da sua organização.
+- **Você precisa de acesso a Configuración** (Configurações) da sua organização. Para abri-la, clique no ícone do seu usuário (canto superior direito) e escolha **Ajustes de organización** (Configurações da organização).
+   ![Menu do usuário aberto com a opção Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **As mudanças não são imediatas:** a tela avisa *"Los cambios se aplicarán a los próximos ciclos de cobro."* (As mudanças serão aplicadas aos próximos ciclos de cobrança.)
 
 ---

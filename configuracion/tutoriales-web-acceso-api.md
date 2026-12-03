@@ -19,7 +19,7 @@ Relacionados: como-crear-una-llave-de-api, como-reemplazar-desactivar-o-revocar-
 <p><strong>Acceso API es la pantalla donde tu organización crea y administra sus propias llaves de API</strong>, para conectar sus sistemas con AFRUS.</p>
 <p>Cada llave tiene un identificador público, un secreto que se muestra una sola vez y solo los permisos que le das. Puedes tener hasta 2 llaves en uso.</p>
 <h2>Dónde lo encuentras</h2>
-<p>En <strong>Configuración</strong>, en el menú lateral, <strong>Acceso API</strong>. Solo lo ven los administradores (rol Owner o Admin).</p>
+<p>Haz clic en el ícono de tu usuario (arriba a la derecha) y elige <strong>Ajustes de organización</strong>. Luego, en <strong>Configuración</strong>, en el menú lateral, <strong>Acceso API</strong>. Solo lo ven los administradores (rol Owner o Admin).</p>
 === FIN ===
 ```
 
@@ -92,7 +92,7 @@ Relacionados: how-to-create-an-api-key, how-to-replace-deactivate-or-revoke-an-a
 <p><strong>Acceso API (API access) is the screen where your organization creates and manages its own API keys</strong>, to connect its systems to AFRUS.</p>
 <p>Each key has a public identifier, a secret that's shown only once and only the permissions you give it. You can have up to 2 keys in use.</p>
 <h2>Where to find it</h2>
-<p>In <strong>Configuración</strong>, in the side menu, <strong>Acceso API</strong>. Only administrators (Owner or Admin role) see it.</p>
+<p>Click your user icon (top right) and choose <strong>Ajustes de organización</strong> (Organization settings). Then, in <strong>Configuración</strong>, in the side menu, <strong>Acceso API</strong>. Only administrators (Owner or Admin role) see it.</p>
 === FIN ===
 ```
 
@@ -165,7 +165,7 @@ Relacionados: como-criar-uma-chave-de-api, como-substituir-desativar-ou-revogar-
 <p><strong>Acceso API (Acesso API) é a tela onde sua organização cria e administra as próprias chaves de API</strong>, para conectar seus sistemas à AFRUS.</p>
 <p>Cada chave tem um identificador público, um segredo que é mostrado uma única vez e só as permissões que você der a ela. Você pode ter até 2 chaves em uso.</p>
 <h2>Onde encontrar</h2>
-<p>Em <strong>Configuración</strong>, no menu lateral, <strong>Acceso API</strong>. Só os administradores (papel Owner ou Admin) veem.</p>
+<p>Clique no ícone do seu usuário (canto superior direito) e escolha <strong>Ajustes de organización</strong>. Depois, em <strong>Configuración</strong>, no menu lateral, <strong>Acceso API</strong>. Só os administradores (papel Owner ou Admin) veem.</p>
 === FIN ===
 ```
 

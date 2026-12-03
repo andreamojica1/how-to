@@ -22,7 +22,8 @@ Se sua organização atua no Brasil, você pode identificar as pessoas por **CPF
 
 ## Antes de começar
 
-- **Você precisa de acesso a Configuración** (Configurações) da sua organização.
+- **Você precisa de acesso a Configuración** (Configurações) da sua organização. Para abri-la, clique no ícone do seu usuário (canto superior direito) e escolha **Ajustes de organización** (Configurações da organização).
+   ![Menu do usuário aberto com a opção Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Ativar a identificação por CPF une as pessoas que já compartilham um CPF** (veja "Atenção"). Revise com sua equipe antes de ativar.
 
 ---

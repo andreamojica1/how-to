@@ -22,7 +22,8 @@ Each fundraiser has a **personal link for each Face to Face widget** of your org
 
 ## Before you start
 
-- **You need access to Configuración** (Settings) of your organization.
+- **You need access to Configuración** (Settings) of your organization. To open it, click your user icon (top right) and choose **Ajustes de organización** (Organization settings).
+   ![User menu open with the Ajustes de organización option](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **You need at least one Face to Face widget** so each fundraiser has a link.
 
 ---
@@ -61,10 +62,17 @@ On the Face to Face form, **choosing a fundraiser is optional**: a donation can 
 - **With a fundraiser chosen:** the fundraiser's name shows at the top of the form. Every donation made on that device is credited to that fundraiser until it's changed. From there you can switch fundraiser or continue without one.
 - **With the fundraiser's link:** the form opens with their name already chosen.
 
+## How to see which fundraiser made each donation
+
+1. **Open Transacciones.** In the menu, click **Transacciones** (Transactions).
+
+2. **Find the Captador column.** Scroll the table to the right until the **Captador** (Fundraiser) column, next to **Widget** and **Campaña** (Campaign). Donations without a fundraiser show a dash (-).
+   ![Transacciones table with the Captador column next to Widget and Campaña](img/como-ver-el-captador-de-cada-donacion-01.webp)
+
 ## How to see the F2F by fundraiser report
 
-1. **Open the report.** Open the **F2F por captador** (F2F by fundraiser) report (on screen you'll see the title **Reportes › F2F por captador**).
-   > **Pending confirmation:** which menu option opens this report.
+1. **Open the report.** Click your user icon (top right), choose **Ajustes de organización** (Organization settings) and open the **F2F por captador** (F2F by fundraiser) report. On screen you'll see the title **Reportes › F2F por captador**.
+   > **Pending confirmation:** which option in **Ajustes de organización** links to the report.
 
 2. **Choose the period and the widget.** Fill in **Desde** (From) and **Hasta** (To), and in **Widget** choose an F2F widget or **Todos los widgets F2F** (All F2F widgets).
    ![F2F por captador report with Desde, Hasta, Widget, the Exportar button and the table by fundraiser](img/como-ver-el-reporte-f2f-por-captador-01.webp)
@@ -87,6 +95,9 @@ When you create it, the code is suggested from the name and you can change it. R
 
 **Why doesn't the report show the monthly charges of recurring donations?**
 Because it only counts what the person collected: one-off donations and the first charge of each recurring donation.
+
+**Where can I see which fundraiser made a donation?**
+In **Transacciones**, in the **Captador** column (see "How to see which fundraiser made each donation").
 
 **Does each Face to Face widget have a different link?**
 Yes. Each fundraiser has a link and a QR for each Face to Face widget of your organization.

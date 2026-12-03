@@ -28,7 +28,8 @@ Si cambiaste algo respecto a la configuración original, arriba a la derecha ver
 
 ## Antes de empezar
 
-- **Necesitas acceso a Configuración** de tu organización.
+- **Necesitas acceso a Configuración** de tu organización. Para abrirla, haz clic en el ícono de tu usuario (arriba a la derecha) y elige **Ajustes de organización**.
+   ![Menú de usuario abierto con la opción Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Los cambios no son inmediatos:** la pantalla avisa *"Los cambios se aplicarán a los próximos ciclos de cobro."*
 
 ---

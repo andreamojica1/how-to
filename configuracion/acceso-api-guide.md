@@ -23,7 +23,8 @@ Cada llave tiene un **identificador público** y un **secreto** que se muestra u
 
 ## Antes de empezar
 
-- **Necesitas el rol Owner o Admin** en tu organización.
+- **Necesitas el rol Owner o Admin** en tu organización. Para abrir Configuración, haz clic en el ícono de tu usuario (arriba a la derecha) y elige **Ajustes de organización**.
+   ![Menú de usuario abierto con la opción Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Máximo 2 llaves por organización**, activas o inactivas. Con 2 llaves en uso, el botón para crear una nueva queda desactivado.
 - **Ten a mano un lugar seguro** para guardar el secreto (por ejemplo, el gestor de contraseñas de tu equipo).
 

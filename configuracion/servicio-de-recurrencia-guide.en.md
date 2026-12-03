@@ -30,7 +30,8 @@ If you changed something from the original settings, you'll see the **Personaliz
 
 ## Before you start
 
-- **You need access to Configuración** (Settings) of your organization.
+- **You need access to Configuración** (Settings) of your organization. To open it, click your user icon (top right) and choose **Ajustes de organización** (Organization settings).
+   ![User menu open with the Ajustes de organización option](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Changes are not immediate:** the screen says *"Los cambios se aplicarán a los próximos ciclos de cobro."* (Changes will apply to the next billing cycles.)
 
 ---

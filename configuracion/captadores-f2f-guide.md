@@ -20,7 +20,8 @@ Cada captador tiene un **enlace personal para cada widget Face to Face** de tu o
 
 ## Antes de empezar
 
-- **Necesitas acceso a Configuración** de tu organización.
+- **Necesitas acceso a Configuración** de tu organización. Para abrirla, haz clic en el ícono de tu usuario (arriba a la derecha) y elige **Ajustes de organización**.
+   ![Menú de usuario abierto con la opción Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Necesitas al menos un widget Face to Face** para que cada captador tenga su enlace.
 
 ---
@@ -59,10 +60,17 @@ En el formulario Face to Face, **elegir un captador es opcional**: una donación
 - **Con un captador elegido:** arriba del formulario se ve el nombre del captador. Todas las donaciones hechas en ese dispositivo se asignan a ese captador hasta que se cambie. Desde ahí mismo se puede cambiar de captador o seguir sin uno.
 - **Con el enlace del captador:** el formulario se abre con su nombre ya elegido.
 
+## Cómo ver qué captador hizo cada donación
+
+1. **Abre Transacciones.** En el menú, haz clic en **Transacciones**.
+
+2. **Busca la columna Captador.** Desplaza la tabla hacia la derecha hasta la columna **Captador**, junto a **Widget** y **Campaña**. Las donaciones sin captador muestran un guion (-).
+   ![Tabla de Transacciones con la columna Captador junto a Widget y Campaña](img/como-ver-el-captador-de-cada-donacion-01.webp)
+
 ## Cómo ver el reporte F2F por captador
 
-1. **Abre el reporte.** Abre el reporte **F2F por captador** (en la pantalla verás el título **Reportes › F2F por captador**).
-   > **Pendiente de confirmar:** desde qué opción del menú se abre este reporte.
+1. **Abre el reporte.** Haz clic en el ícono de tu usuario (arriba a la derecha), elige **Ajustes de organización** y abre el reporte **F2F por captador**. En la pantalla verás el título **Reportes › F2F por captador**.
+   > **Pendiente de confirmar:** en qué opción de **Ajustes de organización** está el enlace al reporte.
 
 2. **Elige el periodo y el widget.** Completa **Desde** y **Hasta**, y en **Widget** elige un widget F2F o **Todos los widgets F2F**.
    ![Reporte F2F por captador con Desde, Hasta, Widget, el botón Exportar y la tabla por captador](img/como-ver-el-reporte-f2f-por-captador-01.webp)
@@ -85,6 +93,9 @@ Al crearlo, el código se sugiere a partir del nombre y puedes cambiarlo. Recuer
 
 **¿Por qué el reporte no muestra los cobros mensuales de las recurrentes?**
 Porque cuenta solo lo que captó la persona: las donaciones únicas y el primer cobro de cada recurrente.
+
+**¿Dónde veo qué captador hizo una donación?**
+En **Transacciones**, en la columna **Captador** (ver "Cómo ver qué captador hizo cada donación").
 
 **¿Cada widget Face to Face tiene un enlace distinto?**
 Sí. Cada captador tiene un enlace y un QR por cada widget Face to Face de tu organización.

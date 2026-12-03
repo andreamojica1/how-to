@@ -19,7 +19,7 @@ Relacionados: como-identificar-personas-por-cpf
 <p><strong>Es la regla con la que AFRUS decide si dos registros son la misma persona.</strong> Por defecto, una persona se identifica por su email.</p>
 <p>Si tu organización trabaja en Brasil, puedes identificar a las personas por CPF. Así, un donante que usa varios emails sigue siendo una sola persona.</p>
 <h2>Dónde la encuentras</h2>
-<p>En <strong>Configuración</strong>, en el menú lateral, <strong>Identificación de personas</strong>.</p>
+<p>Haz clic en el ícono de tu usuario (arriba a la derecha) y elige <strong>Ajustes de organización</strong>. Luego, en <strong>Configuración</strong>, en el menú lateral, <strong>Identificación de personas</strong>.</p>
 === FIN ===
 ```
 
@@ -65,7 +65,7 @@ Relacionados: how-to-identify-people-by-cpf
 <p><strong>It's the rule AFRUS uses to decide whether two records are the same person.</strong> By default, a person is identified by their email.</p>
 <p>If your organization works in Brazil, you can identify people by CPF. That way, a donor who uses several emails stays one person.</p>
 <h2>Where to find it</h2>
-<p>In <strong>Configuración</strong>, in the side menu, <strong>Identificación de personas</strong> (People identification).</p>
+<p>Click your user icon (top right) and choose <strong>Ajustes de organización</strong> (Organization settings). Then, in <strong>Configuración</strong>, in the side menu, <strong>Identificación de personas</strong> (People identification).</p>
 === FIN ===
 ```
 
@@ -111,7 +111,7 @@ Relacionados: como-identificar-pessoas-por-cpf
 <p><strong>É a regra que a AFRUS usa para decidir se dois registros são a mesma pessoa.</strong> Por padrão, uma pessoa é identificada pelo e-mail.</p>
 <p>Se sua organização atua no Brasil, você pode identificar as pessoas por CPF. Assim, um doador que usa vários e-mails continua sendo uma única pessoa.</p>
 <h2>Onde encontrar</h2>
-<p>Em <strong>Configuración</strong>, no menu lateral, <strong>Identificación de personas</strong> (Identificação de pessoas).</p>
+<p>Clique no ícone do seu usuário (canto superior direito) e escolha <strong>Ajustes de organización</strong>. Depois, em <strong>Configuración</strong>, no menu lateral, <strong>Identificación de personas</strong> (Identificação de pessoas).</p>
 === FIN ===
 ```
 

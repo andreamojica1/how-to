@@ -195,6 +195,9 @@ No. From AFRUS the full transaction amount is always refunded.
 **Why don't I see the Reembolsar option?**
 It only appears on **Exitoso** transactions whose gateway allows refunds from AFRUS.
 
+**Where can I see which fundraiser made an F2F donation?**
+In the **Captador** (Fundraiser) column of the Transacciones table. Scroll the table to the right to see it. More details in the Fundraisers (F2F) guide.
+
 **Can I refund a Pix or a boleto?**
 Not from AFRUS. From the console, only approved card charges can be refunded.
 

@@ -22,7 +22,8 @@ Cada captador tem um **link pessoal para cada widget Face to Face** da sua organ
 
 ## Antes de começar
 
-- **Você precisa de acesso a Configuración** (Configurações) da sua organização.
+- **Você precisa de acesso a Configuración** (Configurações) da sua organização. Para abri-la, clique no ícone do seu usuário (canto superior direito) e escolha **Ajustes de organización** (Configurações da organização).
+   ![Menu do usuário aberto com a opção Ajustes de organización](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Você precisa de pelo menos um widget Face to Face** para que cada captador tenha o seu link.
 
 ---
@@ -61,10 +62,17 @@ No formulário Face to Face, **escolher um captador é opcional**: uma doação 
 - **Com um captador escolhido:** o nome do captador aparece no topo do formulário. Todas as doações feitas nesse dispositivo ficam atribuídas a esse captador até que ele seja trocado. Dali mesmo dá para trocar de captador ou seguir sem um.
 - **Com o link do captador:** o formulário abre com o nome dele já escolhido.
 
+## Como ver qual captador fez cada doação
+
+1. **Abra Transacciones.** No menu, clique em **Transacciones** (Transações).
+
+2. **Encontre a coluna Captador.** Role a tabela para a direita até a coluna **Captador**, ao lado de **Widget** e **Campaña** (Campanha). As doações sem captador mostram um traço (-).
+   ![Tabela de Transacciones com a coluna Captador ao lado de Widget e Campaña](img/como-ver-el-captador-de-cada-donacion-01.webp)
+
 ## Como ver o relatório F2F por captador
 
-1. **Abra o relatório.** Abra o relatório **F2F por captador** (na tela você verá o título **Reportes › F2F por captador**).
-   > **Pendente de confirmação:** por qual opção do menu se abre este relatório.
+1. **Abra o relatório.** Clique no ícone do seu usuário (canto superior direito), escolha **Ajustes de organización** (Configurações da organização) e abra o relatório **F2F por captador**. Na tela você verá o título **Reportes › F2F por captador**.
+   > **Pendente de confirmação:** em qual opção de **Ajustes de organización** fica o link para o relatório.
 
 2. **Escolha o período e o widget.** Preencha **Desde** (De) e **Hasta** (Até) e, em **Widget**, escolha um widget F2F ou **Todos los widgets F2F** (Todos os widgets F2F).
    ![Relatório F2F por captador com Desde, Hasta, Widget, o botão Exportar e a tabela por captador](img/como-ver-el-reporte-f2f-por-captador-01.webp)
@@ -87,6 +95,9 @@ Ao criá-lo, o código é sugerido a partir do nome e você pode mudá-lo. Lembr
 
 **Por que o relatório não mostra as cobranças mensais das recorrentes?**
 Porque conta só o que a pessoa captou: as doações únicas e a primeira cobrança de cada recorrente.
+
+**Onde vejo qual captador fez uma doação?**
+Em **Transacciones**, na coluna **Captador** (veja "Como ver qual captador fez cada doação").
 
 **Cada widget Face to Face tem um link diferente?**
 Sim. Cada captador tem um link e um QR para cada widget Face to Face da sua organização.

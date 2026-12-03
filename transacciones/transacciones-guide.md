@@ -193,6 +193,9 @@ No. Desde AFRUS siempre se reembolsa el monto completo de la transacción.
 **¿Por qué no veo la opción Reembolsar?**
 Aparece solo en transacciones **Exitoso** cuya pasarela permite reembolsos desde AFRUS.
 
+**¿Dónde veo qué captador hizo una donación F2F?**
+En la columna **Captador** de la tabla de Transacciones. Desplaza la tabla hacia la derecha para verla. Más detalles en la guía de Captadores (F2F).
+
 **¿Puedo reembolsar un Pix o un boleto?**
 No desde AFRUS. Desde la consola solo se reembolsan cobros con tarjeta aprobados.
 

@@ -22,7 +22,8 @@ If your organization works in Brazil, you can identify people by **CPF**. That w
 
 ## Before you start
 
-- **You need access to Configuración** (Settings) of your organization.
+- **You need access to Configuración** (Settings) of your organization. To open it, click your user icon (top right) and choose **Ajustes de organización** (Organization settings).
+   ![User menu open with the Ajustes de organización option](img/como-abrir-ajustes-de-organizacion-01.webp)
 - **Turning on identification by CPF merges people who already share a CPF** (see "Keep in mind"). Review it with your team before turning it on.
 
 ---
