@@ -47,7 +47,6 @@ También disponible en [inglés](./captadores-f2f-guide.en.md) y [portugués](./
 - Cómo obtener el enlace y el QR de un captador
 - Cómo funciona el captador en el formulario
 - Cómo ver qué captador hizo cada donación
-- Cómo ver el reporte F2F por captador
 
 ### [Guía de Identificación de personas](./identificacion-de-personas-guide.md)
 

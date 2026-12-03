@@ -14,14 +14,14 @@ Resumen: Aprende qué son los captadores y cómo AFRUS asigna cada donación car
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: como-registrar-un-captador, como-obtener-el-enlace-y-el-qr-de-un-captador, como-ver-el-reporte-f2f-por-captador, como-ver-que-captador-hizo-cada-donacion
+Relacionados: como-registrar-un-captador, como-obtener-el-enlace-y-el-qr-de-un-captador, como-ver-que-captador-hizo-cada-donacion
 --- CUERPO (HTML) ---
 <p><strong>Los captadores son las personas de tu equipo que captan donaciones en persona (cara a cara o F2F)</strong> con un widget <strong>Face to Face</strong>, por ejemplo con una tableta en la calle o en un evento.</p>
 <p>Cada captador tiene un enlace personal para cada widget Face to Face. Así, cada donación queda asignada a quien la captó, aunque varios captadores usen la misma tableta.</p>
 <h2>Dónde los encuentras</h2>
 <p>Haz clic en el ícono de tu usuario (arriba a la derecha) y elige <strong>Ajustes de organización</strong>. Luego, en <strong>Configuración</strong>, en el menú lateral, <strong>Captadores (F2F)</strong>.</p>
 <h2>Preguntas frecuentes</h2>
-<p><strong>¿Es obligatorio elegir un captador en el formulario?</strong> No. Una donación siempre se puede hacer sin captador y aparece en el reporte como <strong>Sin captador</strong>.</p>
+<p><strong>¿Es obligatorio elegir un captador en el formulario?</strong> No. Una donación siempre se puede hacer sin captador.</p>
 === FIN ===
 ```
 
@@ -35,7 +35,7 @@ Resumen: Aprende a registrar a las personas de tu equipo que captan donaciones c
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-captadores-f2f, como-obtener-el-enlace-y-el-qr-de-un-captador, como-ver-el-reporte-f2f-por-captador
+Relacionados: que-son-los-captadores-f2f, como-obtener-el-enlace-y-el-qr-de-un-captador
 --- CUERPO (HTML) ---
 <h2>Paso a paso</h2>
 <ol>
@@ -58,7 +58,7 @@ Resumen: Aprende a copiar el enlace o descargar el QR de un captador para abrir 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-captadores-f2f, como-registrar-un-captador, como-ver-el-reporte-f2f-por-captador
+Relacionados: que-son-los-captadores-f2f, como-registrar-un-captador
 --- CUERPO (HTML) ---
 <h2>Paso a paso</h2>
 <ol>
@@ -74,31 +74,6 @@ Relacionados: que-son-los-captadores-f2f, como-registrar-un-captador, como-ver-e
 ```text
 === TUTORIAL ===
 Idioma: es
-Título: Cómo ver el reporte F2F por captador
-Slug: como-ver-el-reporte-f2f-por-captador
-Categoría: Configuración
-Resumen: Aprende a ver cuántas donaciones capta cada captador, cuántas se aprueban y cuántas recurrentes nuevas suma.
-Tiempo de lectura: 2 min
-Video: no
-Imagen de portada: pendiente
-Relacionados: que-son-los-captadores-f2f, como-registrar-un-captador, como-obtener-el-enlace-y-el-qr-de-un-captador
---- CUERPO (HTML) ---
-<h2>Paso a paso</h2>
-<ol>
-<li><strong>Abre el reporte F2F por captador.</strong> Haz clic en el ícono de tu usuario (arriba a la derecha) y elige <strong>Ajustes de organización</strong>.</li>
-<li><strong>Elige el periodo y el widget</strong> en <strong>Desde</strong>, <strong>Hasta</strong> y <strong>Widget</strong>.</li>
-<li><strong>Revisa la tabla:</strong> <strong>Donaciones</strong>, <strong>Aprobadas</strong>, <strong>Rechazadas</strong>, <strong>Valor aprobado</strong>, <strong>Nuevas recurrentes</strong> y <strong>Tasa de aprobación</strong> por captador.</li>
-<li><strong>Descarga la tabla</strong> con "Exportar".</li>
-</ol>
-<h2>Preguntas frecuentes</h2>
-<p><strong>¿Qué donaciones cuenta?</strong> Las únicas y el primer cobro de las recurrentes hechas con el enlace de cada captador. Los cobros recurrentes posteriores no se incluyen.</p>
-<p><strong>¿Dónde veo las donaciones sin captador?</strong> En la fila <strong>Sin captador</strong>.</p>
-=== FIN ===
-```
-
-```text
-=== TUTORIAL ===
-Idioma: es
 Título: Cómo ver qué captador hizo cada donación
 Slug: como-ver-que-captador-hizo-cada-donacion
 Categoría: Configuración
@@ -106,7 +81,7 @@ Resumen: Aprende a ver en Transacciones qué captador hizo cada donación cara a
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-captadores-f2f, como-ver-el-reporte-f2f-por-captador
+Relacionados: que-son-los-captadores-f2f
 --- CUERPO (HTML) ---
 <h2>Paso a paso</h2>
 <ol>
@@ -130,14 +105,14 @@ Resumen: Learn what fundraisers are and how AFRUS credits each face-to-face dona
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: how-to-register-a-fundraiser, how-to-get-a-fundraisers-link-and-qr, how-to-see-the-f2f-by-fundraiser-report, how-to-see-which-fundraiser-made-each-donation
+Relacionados: how-to-register-a-fundraiser, how-to-get-a-fundraisers-link-and-qr, how-to-see-which-fundraiser-made-each-donation
 --- CUERPO (HTML) ---
 <p><strong>Fundraisers (captadores) are the people on your team who collect donations in person (face to face, or F2F)</strong> with a <strong>Face to Face</strong> widget, for example with a tablet on the street or at an event.</p>
 <p>Each fundraiser has a personal link for each Face to Face widget. That way each donation is credited to whoever collected it, even if several fundraisers use the same tablet.</p>
 <h2>Where to find them</h2>
 <p>Click your user icon (top right) and choose <strong>Ajustes de organización</strong> (Organization settings). Then, in <strong>Configuración</strong>, in the side menu, <strong>Captadores (F2F)</strong>.</p>
 <h2>Frequently asked questions</h2>
-<p><strong>Is choosing a fundraiser on the form required?</strong> No. A donation can always be made without one, and it appears in the report as <strong>Sin captador</strong> (No fundraiser).</p>
+<p><strong>Is choosing a fundraiser on the form required?</strong> No. A donation can always be made without one.</p>
 === FIN ===
 ```
 
@@ -151,7 +126,7 @@ Resumen: Learn how to register the people on your team who collect face-to-face 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-f2f-fundraisers, how-to-get-a-fundraisers-link-and-qr, how-to-see-the-f2f-by-fundraiser-report
+Relacionados: what-are-f2f-fundraisers, how-to-get-a-fundraisers-link-and-qr
 --- CUERPO (HTML) ---
 <h2>Step by step</h2>
 <ol>
@@ -174,7 +149,7 @@ Resumen: Learn how to copy the link or download the QR of a fundraiser to open t
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-f2f-fundraisers, how-to-register-a-fundraiser, how-to-see-the-f2f-by-fundraiser-report
+Relacionados: what-are-f2f-fundraisers, how-to-register-a-fundraiser
 --- CUERPO (HTML) ---
 <h2>Step by step</h2>
 <ol>
@@ -190,31 +165,6 @@ Relacionados: what-are-f2f-fundraisers, how-to-register-a-fundraiser, how-to-see
 ```text
 === TUTORIAL ===
 Idioma: en
-Título: How to see the F2F by fundraiser report
-Slug: how-to-see-the-f2f-by-fundraiser-report
-Categoría: Configuración
-Resumen: Learn how to see how many donations each fundraiser collects, how many are approved and how many new recurring donors they add.
-Tiempo de lectura: 2 min
-Video: no
-Imagen de portada: pendiente
-Relacionados: what-are-f2f-fundraisers, how-to-register-a-fundraiser, how-to-get-a-fundraisers-link-and-qr
---- CUERPO (HTML) ---
-<h2>Step by step</h2>
-<ol>
-<li><strong>Open the F2F por captador (F2F by fundraiser) report.</strong> Click your user icon (top right) and choose <strong>Ajustes de organización</strong> (Organization settings).</li>
-<li><strong>Choose the period and the widget</strong> in <strong>Desde</strong> (From), <strong>Hasta</strong> (To) and <strong>Widget</strong>.</li>
-<li><strong>Check the table:</strong> <strong>Donaciones</strong> (Donations), <strong>Aprobadas</strong> (Approved), <strong>Rechazadas</strong> (Declined), <strong>Valor aprobado</strong> (Approved amount), <strong>Nuevas recurrentes</strong> (New recurring) and <strong>Tasa de aprobación</strong> (Approval rate) per fundraiser.</li>
-<li><strong>Download the table</strong> with "Exportar" (Export).</li>
-</ol>
-<h2>Frequently asked questions</h2>
-<p><strong>Which donations does it count?</strong> One-off donations and the first charge of recurring ones made with each fundraiser's link. Later recurring charges aren't included.</p>
-<p><strong>Where do I see donations without a fundraiser?</strong> In the <strong>Sin captador</strong> row.</p>
-=== FIN ===
-```
-
-```text
-=== TUTORIAL ===
-Idioma: en
 Título: How to see which fundraiser made each donation
 Slug: how-to-see-which-fundraiser-made-each-donation
 Categoría: Configuración
@@ -222,7 +172,7 @@ Resumen: Learn how to see in Transacciones which fundraiser made each face-to-fa
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-f2f-fundraisers, how-to-see-the-f2f-by-fundraiser-report
+Relacionados: what-are-f2f-fundraisers
 --- CUERPO (HTML) ---
 <h2>Step by step</h2>
 <ol>
@@ -246,14 +196,14 @@ Resumen: Aprenda o que são os captadores e como a AFRUS atribui cada doação p
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: como-cadastrar-um-captador, como-obter-o-link-e-o-qr-de-um-captador, como-ver-o-relatorio-f2f-por-captador, como-ver-qual-captador-fez-cada-doacao
+Relacionados: como-cadastrar-um-captador, como-obter-o-link-e-o-qr-de-um-captador, como-ver-qual-captador-fez-cada-doacao
 --- CUERPO (HTML) ---
 <p><strong>Os captadores são as pessoas da sua equipe que captam doações presencialmente (face a face ou F2F)</strong> com um widget <strong>Face to Face</strong>, por exemplo com um tablet na rua ou em um evento.</p>
 <p>Cada captador tem um link pessoal para cada widget Face to Face. Assim, cada doação fica atribuída a quem a captou, mesmo que vários captadores usem o mesmo tablet.</p>
 <h2>Onde encontrar</h2>
 <p>Clique no ícone do seu usuário (canto superior direito) e escolha <strong>Ajustes de organización</strong>. Depois, em <strong>Configuración</strong>, no menu lateral, <strong>Captadores (F2F)</strong>.</p>
 <h2>Perguntas frequentes</h2>
-<p><strong>É obrigatório escolher um captador no formulário?</strong> Não. Uma doação sempre pode ser feita sem captador e aparece no relatório como <strong>Sin captador</strong> (Sem captador).</p>
+<p><strong>É obrigatório escolher um captador no formulário?</strong> Não. Uma doação sempre pode ser feita sem captador.</p>
 === FIN ===
 ```
 
@@ -267,7 +217,7 @@ Resumen: Aprenda a cadastrar as pessoas da sua equipe que captam doações prese
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-captadores-f2f, como-obter-o-link-e-o-qr-de-um-captador, como-ver-o-relatorio-f2f-por-captador
+Relacionados: o-que-sao-os-captadores-f2f, como-obter-o-link-e-o-qr-de-um-captador
 --- CUERPO (HTML) ---
 <h2>Passo a passo</h2>
 <ol>
@@ -290,7 +240,7 @@ Resumen: Aprenda a copiar o link ou baixar o QR de um captador para abrir o form
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-captadores-f2f, como-cadastrar-um-captador, como-ver-o-relatorio-f2f-por-captador
+Relacionados: o-que-sao-os-captadores-f2f, como-cadastrar-um-captador
 --- CUERPO (HTML) ---
 <h2>Passo a passo</h2>
 <ol>
@@ -306,31 +256,6 @@ Relacionados: o-que-sao-os-captadores-f2f, como-cadastrar-um-captador, como-ver-
 ```text
 === TUTORIAL ===
 Idioma: pt-BR
-Título: Como ver o relatório F2F por captador
-Slug: como-ver-o-relatorio-f2f-por-captador
-Categoría: Configuración
-Resumen: Aprenda a ver quantas doações cada captador capta, quantas são aprovadas e quantas recorrentes novas soma.
-Tiempo de lectura: 2 min
-Video: no
-Imagen de portada: pendiente
-Relacionados: o-que-sao-os-captadores-f2f, como-cadastrar-um-captador, como-obter-o-link-e-o-qr-de-um-captador
---- CUERPO (HTML) ---
-<h2>Passo a passo</h2>
-<ol>
-<li><strong>Abra o relatório F2F por captador.</strong> Clique no ícone do seu usuário (canto superior direito) e escolha <strong>Ajustes de organización</strong>.</li>
-<li><strong>Escolha o período e o widget</strong> em <strong>Desde</strong> (De), <strong>Hasta</strong> (Até) e <strong>Widget</strong>.</li>
-<li><strong>Confira a tabela:</strong> <strong>Donaciones</strong> (Doações), <strong>Aprobadas</strong> (Aprovadas), <strong>Rechazadas</strong> (Recusadas), <strong>Valor aprobado</strong> (Valor aprovado), <strong>Nuevas recurrentes</strong> (Novas recorrentes) e <strong>Tasa de aprobación</strong> (Taxa de aprovação) por captador.</li>
-<li><strong>Baixe a tabela</strong> com "Exportar".</li>
-</ol>
-<h2>Perguntas frequentes</h2>
-<p><strong>Quais doações ele conta?</strong> As únicas e a primeira cobrança das recorrentes feitas com o link de cada captador. As cobranças recorrentes seguintes não entram.</p>
-<p><strong>Onde vejo as doações sem captador?</strong> Na linha <strong>Sin captador</strong>.</p>
-=== FIN ===
-```
-
-```text
-=== TUTORIAL ===
-Idioma: pt-BR
 Título: Como ver qual captador fez cada doação
 Slug: como-ver-qual-captador-fez-cada-doacao
 Categoría: Configuración
@@ -338,7 +263,7 @@ Resumen: Aprenda a ver em Transacciones qual captador fez cada doação presenci
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-captadores-f2f, como-ver-o-relatorio-f2f-por-captador
+Relacionados: o-que-sao-os-captadores-f2f
 --- CUERPO (HTML) ---
 <h2>Passo a passo</h2>
 <ol>
