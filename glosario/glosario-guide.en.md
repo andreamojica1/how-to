@@ -40,7 +40,7 @@ A personalized link you email to someone so they can donate a set amount (or the
 **Where you see it in Afrus:** **Follow up > Links de pago**. · [Payment links guide](../follow-up/links-de-pago-guide.en.md)
 
 ### Pasarela de pago (payment gateway)
-The service that charges your organization's donations. It processes the card, Pix, boleto or other payment method the donor uses.
+The service that charges your organization's donations. It processes the card, Pix or boleto (in Brazil) or other payment method the donor uses.
 **Where you see it in Afrus:** **Ajustes de organización > Pasarelas de pago**. · [Payment gateways guide](../configuracion/pasarelas-de-pago-guide.en.md)
 
 ### Pendiente de confirmación (pending confirmation)

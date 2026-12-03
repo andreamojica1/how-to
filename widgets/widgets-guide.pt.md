@@ -135,7 +135,7 @@ A maioria dos snippets só pode ser adicionada uma vez por país; **Texto**, **I
    ![Snippet Medio de pago](img/como-configurar-los-metodos-de-pago-01.webp)
 2. **Escolha as periodicidades.** Em **Seleccionar periodicidades** marque **Única**, **Mensual**, **Trimestral**, **Semestral** e/ou **Anual** (única, mensal, trimestral, semestral, anual; pelo menos uma). Para as três últimas, veja "Como oferecer doações trimestrais, semestrais e anuais".
 3. **Escolha os gateways.** Em **Selecionar pasarelas de pago** escolha um ou vários.
-4. **Combine método e periodicidade.** Em **Empatar periodicidad y método de pago**, marque, para cada gateway e cada método (cartão, Pix, boleto etc.), em quais periodicidades ele é oferecido.
+4. **Combine método e periodicidade.** Em **Empatar periodicidad y método de pago**, marque, para cada gateway e cada método (cartão, Pix, boleto etc.; Pix e boleto só no Brasil), em quais periodicidades ele é oferecido.
 5. **Ordene os métodos.** Em **Orden de los métodos de pago Única / Mensual / Anual**, arraste os métodos. Com o botão "set default" você marca o método pré-selecionado (aparece com uma estrela).
 6. **Salve.** Clique em **Guardar Snippet** e depois em "Guardar Widget".
 
@@ -233,7 +233,7 @@ O snippet **Ofrecer única a recurrente** mostra um cartão que convida quem doa
 - **Durante o formulário:** se escolheu uma doação única, vê o cartão *"Conviértete en donante mensual"* (Torne-se doador mensal) com dois botões *"Donar {valor}/mes"*, calculados com a Taxa 1 e a Taxa 2 sobre o valor dele, e a opção *"Mantener mi donación única de {valor}"* (Manter minha doação única). Se aceitar, a doação passa a ser mensal.
 - **Depois de pagar:** se pagou uma doação única com cartão em um gateway gerenciado pela AFRUS, vê *"Conviértelo en un regalo mensual"* (Transforme em uma doação mensal) antes da página de agradecimento. Se aceitar, é criada também uma assinatura mensal; a doação única já cobrada não muda.
 
-> **Importante:** se o doador já aceitou a oferta dentro do formulário, não vê a oferta depois do pagamento. Com PayPal, débito bancário, Pix ou outros gateways não gerenciados pela AFRUS, só a oferta dentro do formulário pode aparecer.
+> **Importante:** se o doador já aceitou a oferta dentro do formulário, não vê a oferta depois do pagamento. Com PayPal, débito bancário, Pix (só no Brasil) ou outros gateways não gerenciados pela AFRUS, só a oferta dentro do formulário pode aparecer.
 
 > **Dá para desfazer?** Sim. Desative **Habilitar** e salve.
 

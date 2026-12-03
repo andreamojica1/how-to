@@ -19,7 +19,7 @@ Al entrar verás los **Indicadores globales** (**Total de personas**, **Activos*
 - **Registrar y cobrar donaciones.** Registra donaciones manuales, cobra con una tarjeta guardada o crea suscripciones desde su perfil.
 - **Respetar sus preferencias.** Gestiona el consentimiento de comunicación (opt-in) por canal.
 - **Contactarla directamente.** Envíale un link de pago personalizado o un correo.
-- **Cobrar con Pix o boleto.** Crea un Pix o un boleto puntual aunque la persona no tenga tarjeta guardada.
+- **Cobrar con Pix o boleto** (solo organizaciones en Brasil). Crea un Pix o un boleto puntual aunque la persona no tenga tarjeta guardada.
 - **Saldar un mes de su suscripción.** Aplica una donación única que hizo aparte al cobro pendiente de su suscripción.
 - **Trabajar con grupos.** Exporta, etiqueta o elimina grupos de personas.
 
@@ -218,7 +218,7 @@ Al terminar verás *"¡Link de pago creado con éxito!"* y *"Link de pago enviad
 
 Verás *"La transacción se ha creado correctamente"*.
 
-> **Importante:** la opción **Electrónica** está disponible si la persona tiene una tarjeta guardada en una pasarela que permite cobros manuales, o si tu organización puede emitir Pix o boleto (ver "Cómo crear un Pix o un boleto puntual desde el perfil de una persona"). Si no hay ninguna de las dos, **Electrónica** queda desactivada con el aviso de que no hay pasarelas de pago configuradas; en ese caso puedes registrar un pago ya recibido con **Manual**.
+> **Importante:** la opción **Electrónica** está disponible si la persona tiene una tarjeta guardada en una pasarela que permite cobros manuales, o si tu organización puede emitir Pix o boleto (solo en Brasil; ver "Cómo crear un Pix o un boleto puntual desde el perfil de una persona"). Si no hay ninguna de las dos, **Electrónica** queda desactivada con el aviso de que no hay pasarelas de pago configuradas; en ese caso puedes registrar un pago ya recibido con **Manual**.
 
 ### Nueva suscripción
 
@@ -237,6 +237,8 @@ Verás *"La subscripción se ha creado correctamente"* y la suscripción aparece
 > **Importante:** en esta ventana, las opciones **Modo enhanced** y **Modo de reintentos** no se guardan: la suscripción se crea sin ellas. Por ahora no hay una alternativa dentro de esta ventana.
 
 ## Cómo crear un Pix o un boleto puntual desde el perfil de una persona
+
+> **Solo para organizaciones en Brasil:** Pix y boleto son medios de pago de Brasil, así que esta opción aplica solo a organizaciones que operan en ese país.
 
 Úsalo cuando una persona quiere hacer una donación única con Pix o con boleto y te lo pide directamente, aunque no tenga una tarjeta guardada.
 
@@ -290,7 +292,7 @@ Al terminar, cada envío queda registrado en la pestaña **Eventos** de la perso
 
 ## Cómo aplicar una donación única a una suscripción
 
-Úsalo cuando un donante mensual pagó el mes con una donación única aparte (por ejemplo, un Pix en tu página de donación). Así el mes queda pagado y la donación cuenta una sola vez.
+Úsalo cuando un donante mensual pagó el mes con una donación única aparte (por ejemplo, en Brasil, un Pix en tu página de donación). Así el mes queda pagado y la donación cuenta una sola vez.
 
 **Antes de empezar:** solo sirve una donación única aprobada y no reembolsada, de la misma persona y en la misma moneda que la suscripción, y solo para el mes actual y los dos anteriores.
 
@@ -340,7 +342,7 @@ Porque ese filtro deja fuera los rebotes duros, las bajas y los correos deshabil
 No. Desde el perfil, el link se envía solo por correo electrónico, al correo de la persona.
 
 **¿Por qué no veo Pix ni boleto en "Nueva transacción"?**
-Tu usuario necesita permiso para operar transacciones bancarias y tu organización, una pasarela de Pix o de boleto activa. Pide ayuda al administrador de tu organización.
+Pix y boleto aplican solo a organizaciones en Brasil. Además, tu usuario necesita permiso para operar transacciones bancarias y tu organización, una pasarela de Pix o de boleto activa. Pide ayuda al administrador de tu organización.
 
 **¿Dónde veo lo que se le envió a una persona?**
 En la pestaña **Eventos** de su perfil.

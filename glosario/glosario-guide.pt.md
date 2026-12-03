@@ -40,7 +40,7 @@ Link personalizado que você envia por e-mail a uma pessoa para que ela doe um v
 **Onde você vê na Afrus:** **Follow up > Links de pago**. · [Guia de Links de pagamento](../follow-up/links-de-pago-guide.pt.md)
 
 ### Pasarela de pago (gateway de pagamento)
-O serviço que cobra as doações da sua organização. Ele processa o cartão, o Pix, o boleto ou outro meio de pagamento que o doador usar.
+O serviço que cobra as doações da sua organização. Ele processa o cartão, o Pix ou o boleto (no Brasil) ou outro meio de pagamento que o doador usar.
 **Onde você vê na Afrus:** **Ajustes de organización > Pasarelas de pago**. · [Guia de Gateways de pagamento](../configuracion/pasarelas-de-pago-guide.pt.md)
 
 ### Pendiente de confirmación (pendente de confirmação)

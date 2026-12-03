@@ -79,7 +79,7 @@ Si cambiaste algo respecto a la configuración original, arriba a la derecha ver
 > **Ten en cuenta:**
 > - Al pasar a manual, se cancelan los cobros futuros ya programados de las suscripciones. Los cobros con fecha de hoy o anterior y los boletos quedan como están.
 > - En modo manual, un cobro rechazado solo falla ese cobro: no se reintenta y no pausa ni cancela la suscripción.
-> - Las suscripciones con **Pix Automático** las cobra su pasarela en una fecha fija y no pueden estar en modo manual.
+> - Las suscripciones con **Pix Automático** (solo en Brasil) las cobra su pasarela en una fecha fija y no pueden estar en modo manual.
 > - Activa este modo solo si tu organización ya tiene definido cómo creará el cobro de cada mes. Si tienes dudas, consulta con el equipo de AFRUS antes de cambiarlo.
 
 ---

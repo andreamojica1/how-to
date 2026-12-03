@@ -272,7 +272,7 @@ Para crearlo:
 ## Para tener en cuenta
 
 - **Donaciones mensuales:** el regalo se entrega una sola vez, con el primer cobro.
-- **Pagos que tardan en confirmarse** (como boleto o Pix): el regalo se asigna cuando llega la confirmación.
+- **Pagos que tardan en confirmarse** (como boleto o Pix, en Brasil): el regalo se asigna cuando llega la confirmación.
 - **Reembolsos:** la donación queda marcada como revertida, pero el stock no vuelve solo y el regalo no se recupera automáticamente. Tu equipo decide qué hacer.
 - **Pagos que se confirman mucho después:** por privacidad, la dirección se borra pasado un tiempo. Si el pago llega después, el regalo queda **Con problema** y hay que resolverlo a mano.
 - **Si cambias un regalo** (monto, stock o etiquetas), el cambio vale para las donaciones nuevas. Los regalos ya asignados no cambian.

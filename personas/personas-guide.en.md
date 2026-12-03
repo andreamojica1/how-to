@@ -21,7 +21,7 @@ When you open it you will see the **Indicadores globales** (Global indicators: *
 - **Record and charge donations.** Record manual donations, charge a saved card or create subscriptions from their profile.
 - **Respect their preferences.** Manage communication consent (opt-in) per channel.
 - **Contact them directly.** Send them a personalized payment link or an email.
-- **Charge with Pix or boleto.** Create a one-off Pix or boleto even if the person has no saved card.
+- **Charge with Pix or boleto** (organizations in Brazil only). Create a one-off Pix or boleto even if the person has no saved card.
 - **Settle a month of their subscription.** Apply a separate one-off donation to their subscription's pending charge.
 - **Work with groups.** Export, tag or delete groups of people.
 
@@ -220,7 +220,7 @@ When you finish you will see *"¡Link de pago creado con éxito!"* (Payment link
 
 You will see *"La transacción se ha creado correctamente"* (Transaction created successfully).
 
-> **Important:** the **Electrónica** option is available if the person has a saved card in a gateway that allows manual charges, or if your organization can issue Pix or boleto (see "How to create a one-off Pix or boleto from a person's profile"). If neither applies, **Electrónica** is disabled with a notice that no payment gateways are configured; in that case you can record a payment already received with **Manual**.
+> **Important:** the **Electrónica** option is available if the person has a saved card in a gateway that allows manual charges, or if your organization can issue Pix or boleto (Brazil only; see "How to create a one-off Pix or boleto from a person's profile"). If neither applies, **Electrónica** is disabled with a notice that no payment gateways are configured; in that case you can record a payment already received with **Manual**.
 
 ### New subscription
 
@@ -239,6 +239,8 @@ You will see *"La subscripción se ha creado correctamente"* (Subscription creat
 > **Important:** in this window, the **Modo enhanced** (enhanced mode) and **Modo de reintentos** (retry mode) options are not saved: the subscription is created without them. For now there is no alternative in this window.
 
 ## How to create a one-off Pix or boleto from a person's profile
+
+> **Only for organizations in Brazil:** Pix and boleto are Brazilian payment methods, so this option only applies to organizations operating in that country.
 
 Use it when a person wants to make a one-off donation with Pix or boleto (Brazilian bank slip) and asks you directly, even if they have no saved card.
 
@@ -292,7 +294,7 @@ When you finish, each send is recorded in the person's **Eventos** (Events) tab.
 
 ## How to apply a one-off donation to a subscription
 
-Use it when a monthly donor paid the month with a separate one-off donation (for example, a Pix on your donation page). This way the month is paid and the donation counts only once.
+Use it when a monthly donor paid the month with a separate one-off donation (for example, in Brazil, a Pix on your donation page). This way the month is paid and the donation counts only once.
 
 **Before you start:** it only works with an approved, non-refunded one-off donation from the same person and in the same currency as the subscription, and only for the current month and the two previous ones.
 
@@ -342,7 +344,7 @@ Because that filter leaves out hard bounces, unsubscribes and disabled emails.
 No. From the profile, the link is sent only by email, to the person's email address.
 
 **Why don't I see Pix or boleto in "Nueva transacción"?**
-Your user needs permission to operate bank transactions, and your organization needs an active Pix or boleto gateway. Ask your organization's administrator for help.
+Pix and boleto only apply to organizations in Brazil. Also, your user needs permission to operate bank transactions, and your organization needs an active Pix or boleto gateway. Ask your organization's administrator for help.
 
 **Where can I see what was sent to a person?**
 In the **Eventos** (Events) tab of their profile.

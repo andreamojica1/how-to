@@ -135,7 +135,7 @@ Most snippets can be added only once per country; **Texto**, **Imagen**, **Separ
    ![Medio de pago snippet](img/como-configurar-los-metodos-de-pago-01.webp)
 2. **Choose the frequencies.** In **Seleccionar periodicidades** (Select frequencies) check **Única**, **Mensual**, **Trimestral**, **Semestral** and/or **Anual** (one-time, monthly, quarterly, semi-annual, annual; at least one). For the last three, see "How to offer quarterly, semi-annual and annual donations".
 3. **Choose the gateways.** In **Selecionar pasarelas de pago** (Select payment gateways) choose one or more.
-4. **Match method and frequency.** In **Empatar periodicidad y método de pago** (Match frequency and payment method), check for each gateway and each method (card, Pix, boleto, etc.) which frequencies it is offered in.
+4. **Match method and frequency.** In **Empatar periodicidad y método de pago** (Match frequency and payment method), check for each gateway and each method (card, Pix, boleto, etc.; Pix and boleto only in Brazil) which frequencies it is offered in.
 5. **Order the methods.** In **Orden de los métodos de pago Única / Mensual / Anual** (Payment method order), drag the methods. With the "set default" button you mark the preselected method (it shows a star).
 6. **Save.** Click **Guardar Snippet** and then "Guardar Widget".
 
@@ -233,7 +233,7 @@ The **Ofrecer única a recurrente** (Offer one-time to recurring) snippet shows 
 - **During the form:** if they chose a one-time donation, they see the card *"Conviértete en donante mensual"* (Become a monthly donor) with two buttons *"Donar {amount}/mes"*, calculated with Rate 1 and Rate 2 on their amount, and the option *"Mantener mi donación única de {amount}"* (Keep my one-time donation). If they accept, the donation becomes monthly.
 - **After paying:** if they paid a one-time donation by card through a gateway managed by AFRUS, they see *"Conviértelo en un regalo mensual"* (Make it a monthly gift) before the thank-you page. If they accept, a monthly subscription is also created; the one-time donation already charged does not change.
 
-> **Important:** if the donor already accepted the offer inside the form, they don't see the after-payment offer. With PayPal, bank debit, Pix or other gateways not managed by AFRUS, only the in-form offer can appear.
+> **Important:** if the donor already accepted the offer inside the form, they don't see the after-payment offer. With PayPal, bank debit, Pix (Brazil only) or other gateways not managed by AFRUS, only the in-form offer can appear.
 
 > **Can it be undone?** Yes. Turn off **Habilitar** and save.
 

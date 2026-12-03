@@ -21,7 +21,7 @@ Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total
 - **Registrar e cobrar doações.** Registre doações manuais, cobre em um cartão salvo ou crie assinaturas pelo perfil.
 - **Respeitar as preferências.** Gerencie o consentimento de comunicação (opt-in) por canal.
 - **Falar diretamente com ela.** Envie um link de pagamento personalizado ou um e-mail.
-- **Cobrar com Pix ou boleto.** Crie um Pix ou boleto avulso mesmo que a pessoa não tenha cartão salvo.
+- **Cobrar com Pix ou boleto** (só organizações no Brasil). Crie um Pix ou boleto avulso mesmo que a pessoa não tenha cartão salvo.
 - **Quitar um mês da assinatura.** Aplique uma doação única feita à parte à cobrança pendente da assinatura dela.
 - **Trabalhar com grupos.** Exporte, aplique tags ou exclua grupos de pessoas.
 
@@ -220,7 +220,7 @@ Ao terminar, você verá *"¡Link de pago creado con éxito!"* (Link de pagament
 
 Você verá *"La transacción se ha creado correctamente"* (Transação criada com sucesso).
 
-> **Importante:** a opção **Electrónica** fica disponível se a pessoa tem um cartão salvo em um gateway que permite cobranças manuais, ou se sua organização pode emitir Pix ou boleto (veja "Como criar um Pix ou boleto avulso pelo perfil de uma pessoa"). Se nenhuma das duas se aplica, **Electrónica** fica desativada com o aviso de que não há gateways de pagamento configurados; nesse caso, você pode registrar um pagamento já recebido com **Manual**.
+> **Importante:** a opção **Electrónica** fica disponível se a pessoa tem um cartão salvo em um gateway que permite cobranças manuais, ou se sua organização pode emitir Pix ou boleto (só no Brasil; veja "Como criar um Pix ou boleto avulso pelo perfil de uma pessoa"). Se nenhuma das duas se aplica, **Electrónica** fica desativada com o aviso de que não há gateways de pagamento configurados; nesse caso, você pode registrar um pagamento já recebido com **Manual**.
 
 ### Nova assinatura
 
@@ -239,6 +239,8 @@ Você verá *"La subscripción se ha creado correctamente"* (Assinatura criada c
 > **Importante:** nesta janela, as opções **Modo enhanced** e **Modo de reintentos** (modo de novas tentativas) não são salvas: a assinatura é criada sem elas. Por enquanto não há alternativa nesta janela.
 
 ## Como criar um Pix ou boleto avulso pelo perfil de uma pessoa
+
+> **Só para organizações no Brasil:** Pix e boleto são meios de pagamento do Brasil, então esta opção só se aplica a organizações que atuam no país.
 
 Use quando uma pessoa quer fazer uma doação única com Pix ou boleto e pede diretamente a você, mesmo sem cartão salvo.
 
@@ -292,7 +294,7 @@ Ao terminar, cada envio fica registrado na aba **Eventos** da pessoa.
 
 ## Como aplicar uma doação única a uma assinatura
 
-Use quando um doador mensal pagou o mês com uma doação única separada (por exemplo, um Pix na sua página de doação). Assim o mês fica pago e a doação conta uma única vez.
+Use quando um doador mensal pagou o mês com uma doação única separada (por exemplo, no Brasil, um Pix na sua página de doação). Assim o mês fica pago e a doação conta uma única vez.
 
 **Antes de começar:** só vale uma doação única aprovada e não reembolsada, da mesma pessoa e na mesma moeda da assinatura, e só para o mês atual e os dois anteriores.
 
@@ -342,7 +344,7 @@ Porque esse filtro deixa de fora hard bounces, descadastros e e-mails desativado
 Não. Pelo perfil, o link é enviado só por e-mail, para o e-mail da pessoa.
 
 **Por que não vejo Pix nem boleto em "Nueva transacción"?**
-Seu usuário precisa de permissão para operar transações bancárias e sua organização, de um gateway de Pix ou de boleto ativo. Peça ajuda ao administrador da sua organização.
+Pix e boleto só se aplicam a organizações no Brasil. Além disso, seu usuário precisa de permissão para operar transações bancárias e sua organização, de um gateway de Pix ou de boleto ativo. Peça ajuda ao administrador da sua organização.
 
 **Onde vejo o que foi enviado para uma pessoa?**
 Na aba **Eventos** do perfil dela.

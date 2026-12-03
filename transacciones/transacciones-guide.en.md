@@ -64,7 +64,7 @@ When you finish you will see *Mensaje enviado* / *"El agradecimiento se ha envia
 
 When you finish you will see *"Reembolsado con éxito."* (Refunded successfully) and the transaction changes to **Reembolsado** (Refunded). If the donation had a valid donation certificate, it is voided. If the gateway rejects the refund, you will see *"Error al reembolsar el cargo."* (Error refunding the charge) and the transaction does not change.
 
-> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen. **Pix** and **boleto** payments can't be refunded either: those are refunded outside AFRUS.
+> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen. **Pix** and **boleto** payments (Brazilian payment methods) can't be refunded either: those are refunded outside AFRUS.
 
 > **Can it be undone?** No. The money is returned through the gateway and there is no option to reverse the refund.
 
@@ -75,6 +75,8 @@ When you finish you will see *"Reembolsado con éxito."* (Refunded successfully)
 > - **Subscriptions:** refunding a **Cargo** (charge) doesn't cancel the subscription. If you want to stop future charges, cancel the subscription directly in **Suscripciones**.
 
 ## How to resend the Pix key of a pending donation
+
+> **Only for organizations in Brazil:** Pix is a Brazilian payment method, so this option only applies to organizations operating in that country.
 
 Use it when a donor with a pending Pix lost the QR code or key and still wants to pay.
 

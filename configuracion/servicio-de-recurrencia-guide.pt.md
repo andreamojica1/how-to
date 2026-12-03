@@ -81,7 +81,7 @@ Use se sua organização quer decidir ela mesma quando cada mês é cobrado, em 
 > **Atenção:**
 > - Ao passar para o manual, as cobranças futuras já agendadas das assinaturas são canceladas. Cobranças com data de hoje ou anterior e boletos ficam como estão.
 > - No modo manual, uma cobrança recusada só falha essa cobrança: não há nova tentativa e a assinatura não é pausada nem cancelada.
-> - Assinaturas com **Pix Automático** são cobradas pelo gateway em uma data fixa e não podem ficar no modo manual.
+> - Assinaturas com **Pix Automático** (só no Brasil) são cobradas pelo gateway em uma data fixa e não podem ficar no modo manual.
 > - Ative este modo só se sua organização já definiu como vai criar a cobrança de cada mês. Se tiver dúvidas, fale com a equipe da AFRUS antes de mudar.
 
 ---

@@ -133,7 +133,7 @@ La mayoría de los snippets solo se pueden agregar una vez por país; **Texto**,
    ![Snippet Medio de pago](img/como-configurar-los-metodos-de-pago-01.webp)
 2. **Elige las periodicidades.** En **Seleccionar periodicidades** marca **Única**, **Mensual**, **Trimestral**, **Semestral** y/o **Anual** (al menos una). Para las tres últimas, ver "Cómo ofrecer donaciones trimestrales, semestrales y anuales".
 3. **Elige las pasarelas.** En **Selecionar pasarelas de pago** elige una o varias.
-4. **Empata método y periodicidad.** En **Empatar periodicidad y método de pago**, marca para cada pasarela y cada método (tarjeta, Pix, boleto, etc.) en qué periodicidades se ofrece.
+4. **Empata método y periodicidad.** En **Empatar periodicidad y método de pago**, marca para cada pasarela y cada método (tarjeta, Pix, boleto, etc.; Pix y boleto solo en Brasil) en qué periodicidades se ofrece.
 5. **Ordena los métodos.** En **Orden de los métodos de pago Única / Mensual / Anual**, arrastra los métodos. Con el botón "set default" marcas el método preseleccionado (aparece con una estrella).
 6. **Guarda.** Haz clic en **Guardar Snippet** y después en "Guardar Widget".
 
@@ -231,7 +231,7 @@ El snippet **Ofrecer única a recurrente** muestra una tarjeta que invita a quie
 - **Durante el formulario:** si eligió una donación única, ve la tarjeta *"Conviértete en donante mensual"* con dos botones *"Donar {monto}/mes"*, calculados con la Tasa 1 y la Tasa 2 sobre su monto, y la opción *"Mantener mi donación única de {monto}"*. Si acepta, la donación pasa a mensual.
 - **Después de pagar:** si pagó una donación única con tarjeta en una pasarela gestionada por AFRUS, ve *"Conviértelo en un regalo mensual"* antes de la página de agradecimiento. Si acepta, se crea además una suscripción mensual; la donación única ya cobrada no cambia.
 
-> **Importante:** si el donante ya aceptó la oferta dentro del formulario, no ve la oferta después del pago. Con PayPal, débito bancario, Pix u otras pasarelas no gestionadas por AFRUS, solo puede aparecer la oferta dentro del formulario.
+> **Importante:** si el donante ya aceptó la oferta dentro del formulario, no ve la oferta después del pago. Con PayPal, débito bancario, Pix (solo en Brasil) u otras pasarelas no gestionadas por AFRUS, solo puede aparecer la oferta dentro del formulario.
 
 > **¿Se puede deshacer?** Sí, desactiva **Habilitar** y guarda.
 

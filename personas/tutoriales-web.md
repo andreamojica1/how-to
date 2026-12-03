@@ -368,6 +368,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: que-es-personas, como-crear-una-transaccion-o-suscripcion-desde-el-perfil, como-aplicar-una-donacion-unica-a-una-suscripcion
 --- CUERPO (HTML) ---
+<p><strong>Solo para organizaciones en Brasil:</strong> Pix y boleto son medios de pago de Brasil, así que esta opción aplica solo a organizaciones que operan en ese país.</p>
 <p>Si una persona quiere donar con Pix o boleto, puedes crear el cobro desde su perfil, aunque no tenga una tarjeta guardada.</p>
 <h2>Antes de empezar</h2>
 <ul>
@@ -830,6 +831,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-is-people, how-to-create-a-transaction-or-subscription-from-the-profile, how-to-apply-a-one-off-donation-to-a-subscription
 --- CUERPO (HTML) ---
+<p><strong>Only for organizations in Brazil:</strong> Pix and boleto are Brazilian payment methods, so this option only applies to organizations operating in that country.</p>
 <p>If a person wants to donate with Pix or boleto (Brazilian bank slip), you can create the charge from their profile, even if they have no saved card.</p>
 <h2>Before you start</h2>
 <ul>
@@ -1292,6 +1294,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: o-que-e-personas, como-criar-uma-transacao-ou-assinatura-pelo-perfil, como-aplicar-uma-doacao-unica-a-uma-assinatura
 --- CUERPO (HTML) ---
+<p><strong>Só para organizações no Brasil:</strong> Pix e boleto são meios de pagamento do Brasil, então esta opção só se aplica a organizações que atuam no país.</p>
 <p>Se uma pessoa quer doar com Pix ou boleto, você pode criar a cobrança pelo perfil dela, mesmo sem cartão salvo.</p>
 <h2>Antes de começar</h2>
 <ul>

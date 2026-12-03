@@ -101,7 +101,7 @@ Relacionados: que-es-el-servicio-de-recurrencia, para-que-sirve-el-servicio-de-r
 <ul>
 <li>Al pasar a manual, se cancelan los cobros futuros ya programados. Los cobros con fecha de hoy o anterior y los boletos quedan como están.</li>
 <li>Un cobro rechazado no se reintenta y no pausa ni cancela la suscripción.</li>
-<li>Las suscripciones con Pix Automático no pueden estar en modo manual.</li>
+<li>Las suscripciones con Pix Automático (solo en Brasil) no pueden estar en modo manual.</li>
 </ul>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Se puede deshacer?</strong> Sí. Vuelve a Standard o Charities cuando quieras. Los meses que se saltaron en modo manual nunca se cobran después.</p>
@@ -207,7 +207,7 @@ Relacionados: what-is-the-recurrence-service, what-is-the-recurrence-service-for
 <ul>
 <li>When you switch to manual, future scheduled charges are cancelled. Charges dated today or earlier and boletos are left as they are.</li>
 <li>A declined charge isn't retried and doesn't pause or cancel the subscription.</li>
-<li>Pix Automático subscriptions can't be in manual mode.</li>
+<li>Pix Automático subscriptions (Brazil only) can't be in manual mode.</li>
 </ul>
 <h2>Frequently asked questions</h2>
 <p><strong>Can it be undone?</strong> Yes. Go back to Standard or Charities whenever you want. The months skipped in manual mode are never charged afterwards.</p>
@@ -313,7 +313,7 @@ Relacionados: o-que-e-o-servico-de-recorrencia, para-que-serve-o-servico-de-reco
 <ul>
 <li>Ao passar para o manual, as cobranças futuras já agendadas são canceladas. Cobranças com data de hoje ou anterior e boletos ficam como estão.</li>
 <li>Uma cobrança recusada não tem nova tentativa e a assinatura não é pausada nem cancelada.</li>
-<li>Assinaturas com Pix Automático não podem ficar no modo manual.</li>
+<li>Assinaturas com Pix Automático (só no Brasil) não podem ficar no modo manual.</li>
 </ul>
 <h2>Perguntas frequentes</h2>
 <p><strong>Dá para desfazer?</strong> Sim. Volte para Standard ou Charities quando quiser. Os meses pulados no modo manual nunca são cobrados depois.</p>

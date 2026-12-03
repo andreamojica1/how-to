@@ -274,7 +274,7 @@ To create it:
 ## Good to know
 
 - **Monthly donations:** the gift is delivered only once, with the first charge.
-- **Payments that take time to confirm** (like boleto or Pix): the gift is assigned when the confirmation arrives.
+- **Payments that take time to confirm** (like boleto or Pix, in Brazil): the gift is assigned when the confirmation arrives.
 - **Refunds:** the donation is marked as reversed, but the stock doesn't come back on its own and the gift isn't recovered automatically. Your team decides what to do.
 - **Payments confirmed much later:** for privacy, the address is deleted after some time. If the payment arrives after that, the gift shows **Con problema** (With a problem) and has to be handled by hand.
 - **If you change a gift** (amount, stock or tags), the change applies to new donations. Gifts already assigned don't change.

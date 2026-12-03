@@ -62,7 +62,7 @@ Al terminar verás *Mensaje enviado* / *"El agradecimiento se ha enviado correct
 
 Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Reembolsado**. Si la donación tenía un certificado de donación vigente, se anula. Si la pasarela rechaza el reembolso, verás *"Error al reembolsar el cargo."* y la transacción no cambia.
 
-> **Importante:** siempre se reembolsa el monto completo. Desde esta pantalla no se pueden hacer reembolsos parciales. Tampoco se pueden reembolsar pagos con **Pix** ni con **boleto**: esos se reembolsan fuera de AFRUS.
+> **Importante:** siempre se reembolsa el monto completo. Desde esta pantalla no se pueden hacer reembolsos parciales. Tampoco se pueden reembolsar pagos con **Pix** ni con **boleto** (medios de pago de Brasil): esos se reembolsan fuera de AFRUS.
 
 > **¿Se puede deshacer?** No. El dinero se devuelve en la pasarela y no hay opción para revertir el reembolso.
 
@@ -73,6 +73,8 @@ Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Ree
 > - **Suscripciones:** reembolsar un **Cargo** no cancela la suscripción. Si quieres detener los cobros futuros, cancela la suscripción directamente en **Suscripciones**.
 
 ## Cómo reenviar la clave Pix de una donación pendiente
+
+> **Solo para organizaciones en Brasil:** Pix es un medio de pago de Brasil, así que esta opción aplica solo a organizaciones que operan en ese país.
 
 Úsalo cuando un donante con un Pix pendiente perdió el código QR o la clave y todavía quiere pagar.
 

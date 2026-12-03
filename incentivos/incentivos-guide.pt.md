@@ -274,7 +274,7 @@ Para criá-lo:
 ## Para levar em conta
 
 - **Doações mensais:** o presente é entregue uma única vez, com a primeira cobrança.
-- **Pagamentos que demoram para ser confirmados** (como boleto ou Pix): o presente é atribuído quando chega a confirmação.
+- **Pagamentos que demoram para ser confirmados** (como boleto ou Pix, no Brasil): o presente é atribuído quando chega a confirmação.
 - **Reembolsos:** a doação fica marcada como revertida, mas o estoque não volta sozinho e o presente não é recuperado automaticamente. Sua equipe decide o que fazer.
 - **Pagamentos confirmados muito depois:** por privacidade, o endereço é apagado depois de um tempo. Se o pagamento chegar depois disso, o presente fica **Con problema** (Com problema) e é preciso resolver à mão.
 - **Se você mudar um presente** (valor, estoque ou etiquetas), a mudança vale para as doações novas. Os presentes já atribuídos não mudam.

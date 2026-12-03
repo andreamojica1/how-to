@@ -81,7 +81,7 @@ Use it if your organization wants to decide itself when each month is charged, i
 > **Keep in mind:**
 > - When you switch to manual, the subscriptions' future scheduled charges are cancelled. Charges dated today or earlier and boletos are left as they are.
 > - In manual mode, a declined charge only fails that charge: it isn't retried and it doesn't pause or cancel the subscription.
-> - **Pix Automático** subscriptions are charged by their gateway on a fixed date and can't be in manual mode.
+> - **Pix Automático** subscriptions (Brazil only) are charged by their gateway on a fixed date and can't be in manual mode.
 > - Only turn on this mode if your organization has already defined how it will create each month's charge. If in doubt, check with the AFRUS team before changing it.
 
 ---

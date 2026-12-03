@@ -40,7 +40,7 @@ Relacionados: glosario-de-personas-y-comunicaciones, glosario-de-reportes-y-pasa
 <p>Enlace personalizado que envías por correo a una persona para que done un monto definido (o el que ella elija), de forma única o mensual.</p>
 <p><strong>Dónde lo ves en Afrus:</strong> <strong>Follow up &gt; Links de pago</strong>.</p>
 <p><strong>Pasarela de pago</strong></p>
-<p>El servicio que cobra las donaciones de tu organización. Procesa la tarjeta, el Pix, el boleto u otro medio de pago que use el donante.</p>
+<p>El servicio que cobra las donaciones de tu organización. Procesa la tarjeta, el Pix o el boleto (en Brasil) u otro medio de pago que use el donante.</p>
 <p><strong>Dónde lo ves en Afrus:</strong> <strong>Ajustes de organización &gt; Pasarelas de pago</strong>.</p>
 <p><strong>Pendiente de confirmación</strong></p>
 <p>Estado de una transacción que tu equipo tiene que confirmar o rechazar a mano, con los botones <strong>Confirmar transacción</strong> o <strong>Rechazar transacción</strong>.</p>
@@ -206,7 +206,7 @@ Relacionados: glossary-of-people-and-communications, glossary-of-reports-and-pas
 <p>A personalized link you email to someone so they can donate a set amount (or the amount they choose), once or monthly.</p>
 <p><strong>Where you see it in Afrus:</strong> <strong>Follow up &gt; Links de pago</strong>.</p>
 <p><strong>Pasarela de pago (payment gateway)</strong></p>
-<p>The service that charges your organization's donations. It processes the card, Pix, boleto or other payment method the donor uses.</p>
+<p>The service that charges your organization's donations. It processes the card, Pix or boleto (in Brazil) or other payment method the donor uses.</p>
 <p><strong>Where you see it in Afrus:</strong> <strong>Ajustes de organización &gt; Pasarelas de pago</strong>.</p>
 <p><strong>Pendiente de confirmación (pending confirmation)</strong></p>
 <p>A transaction status that your team must confirm or reject by hand, with <strong>Confirmar transacción</strong> (Confirm transaction) or <strong>Rechazar transacción</strong> (Reject transaction).</p>
@@ -372,7 +372,7 @@ Relacionados: glossario-de-pessoas-e-comunicacoes, glossario-de-relatorios-e-pas
 <p>Link personalizado que você envia por e-mail a uma pessoa para que ela doe um valor definido (ou o que ela escolher), de forma única ou mensal.</p>
 <p><strong>Onde você vê na Afrus:</strong> <strong>Follow up &gt; Links de pago</strong>.</p>
 <p><strong>Pasarela de pago (gateway de pagamento)</strong></p>
-<p>O serviço que cobra as doações da sua organização. Ele processa o cartão, o Pix, o boleto ou outro meio de pagamento que o doador usar.</p>
+<p>O serviço que cobra as doações da sua organização. Ele processa o cartão, o Pix ou o boleto (no Brasil) ou outro meio de pagamento que o doador usar.</p>
 <p><strong>Onde você vê na Afrus:</strong> <strong>Ajustes de organización &gt; Pasarelas de pago</strong>.</p>
 <p><strong>Pendiente de confirmación (pendente de confirmação)</strong></p>
 <p>Status de uma transação que a sua equipe precisa confirmar ou recusar manualmente, com <strong>Confirmar transacción</strong> (Confirmar transação) ou <strong>Rechazar transacción</strong> (Recusar transação).</p>

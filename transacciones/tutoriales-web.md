@@ -262,6 +262,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: que-son-las-transacciones, como-filtrar-un-grupo-de-transacciones, como-reembolsar-una-donacion
 --- CUERPO (HTML) ---
+<p><strong>Solo para organizaciones en Brasil:</strong> Pix es un medio de pago de Brasil, así que esta opción aplica solo a organizaciones que operan en ese país.</p>
 <p>Si un donante perdió el código QR o la clave de un Pix pendiente, puedes reenviársela desde el detalle de la transacción.</p>
 <h2>Paso a paso</h2>
 <ol>
@@ -546,6 +547,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-are-transactions, how-to-filter-a-group-of-transactions, how-to-refund-a-donation
 --- CUERPO (HTML) ---
+<p><strong>Only for organizations in Brazil:</strong> Pix is a Brazilian payment method, so this option only applies to organizations operating in that country.</p>
 <p>If a donor lost the QR code or key of a pending Pix, you can resend it from the transaction's detail.</p>
 <h2>Step by step</h2>
 <ol>
@@ -830,6 +832,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: o-que-sao-as-transacoes, como-filtrar-um-grupo-de-transacoes, como-reembolsar-uma-doacao
 --- CUERPO (HTML) ---
+<p><strong>Só para organizações no Brasil:</strong> o Pix é um meio de pagamento do Brasil, então esta opção só se aplica a organizações que atuam no país.</p>
 <p>Se um doador perdeu o QR code ou a chave de um Pix pendente, você pode reenviá-la pelo detalhe da transação.</p>
 <h2>Passo a passo</h2>
 <ol>
