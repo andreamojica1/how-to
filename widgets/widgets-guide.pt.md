@@ -176,16 +176,18 @@ Ao terminar, o doador verá uma aba por frequência com seus valores sugeridos e
 
 Além da doação única e da mensal, seu formulário pode oferecer doações **Trimestral** (a cada 3 meses), **Semestral** (a cada 6 meses) e **Anual** (a cada 12 meses). Este editor abre no console antigo.
 
-**Antes de começar:** a AFRUS habilita cada frequência por gateway. Enquanto não estiver habilitada, a opção não aparece no formulário, mesmo marcada no editor. Peça à AFRUS para confirmar quais gateways as têm antes de planejar uma campanha com elas.
+**Antes de começar:**
+- **Nem todos os gateways de pagamento suportam cobranças recorrentes trimestrais, semestrais e anuais.** Você só verá essas frequências nos gateways que as suportam.
+- A AFRUS habilita cada frequência por gateway. Enquanto não estiver habilitada, a opção não aparece no formulário, mesmo marcada no editor. Peça à AFRUS para confirmar quais gateways as têm antes de planejar uma campanha com elas.
 
 1. **Marque as frequências.** No editor do widget, abra o snippet **Medio de pago** (Meio de pagamento) e, em **Seleccionar periodicidades** (Selecionar periodicidades), marque as que quer oferecer: **Única**, **Mensual**, **Trimestral**, **Semestral** e/ou **Anual**.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+   ![Snippet Medio de pago com Seleccionar periodicidades e Única, Mensual, Trimestral, Semestral e Anual marcadas](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-01.webp)
 
 2. **Combine cada frequência com um gateway.** Em **Empatar periodicidad y método de pago** (Combinar periodicidade e método de pagamento), cada gateway tem uma grade com uma linha por método de pagamento e uma coluna por frequência. Marque onde cada frequência é oferecida. Uma frequência sem nenhuma caixa marcada não é oferecida no formulário. Role a grade para o lado para ver todas as frequências.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+   ![Empatar periodicidad y método de pago com as colunas Trimestral, Semestral e Anual de cada gateway](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-02.webp)
 
 3. **Defina os valores de cada frequência.** No snippet **Donación** (Doação), clique em "Configurar frecuencias" (Configurar frequências). A janela **Selecciones las cantidades por frecuencias** tem uma aba por frequência marcada: defina o **Mínimo** e os valores sugeridos, e marque o padrão com a estrela.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+   ![Janela Selecciones las cantidades por frecuencias com a aba Trimestral aberta](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-03.webp)
 
 4. **Salve.** Clique em **Guardar Snippet** e depois em "Guardar Widget". O doador verá uma aba por frequência acima dos valores.
 

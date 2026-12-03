@@ -83,15 +83,15 @@ Use quando um doador com um Pix pendente perdeu o QR code ou a chave e ainda que
 1. **Encontre a doação.** Em **Transacciones**, filtre por **Metodo de pago** (Método de pagamento) Pix e **Estados** pendente, e coloque o período em **ALL** para ver também as doações mais antigas.
 
 2. **Abra a transação.** Clique no **ID**. No detalhe, você verá o painel da chave Pix.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-01 — detalle de una transacción Pix pendiente con el panel de la clave Pix -->
+   ![Detalhe de uma transação Pix pendente com o painel Clave Pix e os botões Copiar clave e Enviar al donante (dados do doador desfocados)](img/como-reenviar-una-clave-pix-01.webp)
 
 3. **Confira o estado da chave.** O painel pode mostrar:
-   - **A chave copia e cola com a validade:** você pode copiá-la ou enviá-la.
+   - **A chave copia e cola com a validade:** você pode copiá-la com "Copiar clave" (Copiar chave) ou enviá-la com "Enviar al donante" (Enviar ao doador).
    - **Vencida:** não pode mais ser paga; copiar e enviar ficam desativados.
    - **Sem chave guardada:** não há nada para reenviar. Crie um Pix novo pelo perfil da pessoa (veja o guia de Pessoas) ou envie o link da sua página de doação.
 
-4. **Envie a chave ao doador.** Clique no botão para enviá-la ao doador. Abre a janela de mensagem com a chave já escrita: você pode enviar por e-mail ou, se sua organização tem o WhatsApp conectado e um modelo aprovado, por WhatsApp.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-02 — ventana para enviar la clave Pix al donante, con la opción de correo o WhatsApp -->
+4. **Envie a chave ao doador.** Clique em "Enviar al donante". Abre a janela **Enviar un mensaje al donante** (Enviar uma mensagem ao doador) com o assunto e a chave já escritos: você pode enviar por e-mail ou, se sua organização tem o WhatsApp conectado e um modelo aprovado, por WhatsApp.
+   ![Janela Enviar un mensaje al donante com o assunto e a chave Pix já escrita na mensagem (dados desfocados)](img/como-reenviar-una-clave-pix-02.webp)
 
 Ao terminar, o envio fica registrado na aba **Eventos** da pessoa. Quando o doador paga, o gateway confirma e a doação fica paga sozinha.
 

@@ -83,15 +83,15 @@ Use it when a donor with a pending Pix lost the QR code or key and still wants t
 1. **Find the donation.** In **Transacciones**, filter by **Metodo de pago** (Payment method) Pix and **Estados** (Statuses) pending, and set the date range to **ALL** to also see older donations.
 
 2. **Open the transaction.** Click the **ID**. In the detail you'll see the Pix key panel.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-01 — detalle de una transacción Pix pendiente con el panel de la clave Pix -->
+   ![Detail of a pending Pix transaction with the Clave Pix panel and the Copiar clave and Enviar al donante buttons (donor data blurred)](img/como-reenviar-una-clave-pix-01.webp)
 
 3. **Check the key's status.** The panel can show:
-   - **The copy-and-paste key with its expiry date:** you can copy or send it.
+   - **The copy-and-paste key with its expiry date:** you can copy it with "Copiar clave" (Copy key) or send it with "Enviar al donante" (Send to donor).
    - **Expired:** it can no longer be paid; copy and send are disabled.
    - **No key stored:** there's nothing to resend. Create a new Pix from the person's profile (see the People guide) or send them the link to your donation page.
 
-4. **Send the key to the donor.** Click the button to send it to the donor. The message window opens with the key already written: you can send it by email or, if your organization has WhatsApp connected and an approved template, by WhatsApp.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-02 — ventana para enviar la clave Pix al donante, con la opción de correo o WhatsApp -->
+4. **Send the key to the donor.** Click "Enviar al donante". The **Enviar un mensaje al donante** (Send a message to the donor) window opens with the subject and the key already written: you can send it by email or, if your organization has WhatsApp connected and an approved template, by WhatsApp.
+   ![Enviar un mensaje al donante window with the subject and the Pix key already written in the message (data blurred)](img/como-reenviar-una-clave-pix-02.webp)
 
 When you finish, the send is recorded in the person's **Eventos** (Events) tab. When the donor pays, the gateway confirms it and the donation is marked as paid on its own.
 

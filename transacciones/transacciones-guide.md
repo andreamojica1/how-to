@@ -81,15 +81,15 @@ Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Ree
 1. **Busca la donación.** En **Transacciones**, filtra por **Metodo de pago** Pix y **Estados** pendiente, y pon el rango de fechas en **ALL** para ver también las donaciones más antiguas.
 
 2. **Abre la transacción.** Haz clic en el **ID**. En el detalle verás el panel de la clave Pix.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-01 — detalle de una transacción Pix pendiente con el panel de la clave Pix -->
+   ![Detalle de una transacción Pix pendiente con el panel Clave Pix y los botones Copiar clave y Enviar al donante (datos del donante difuminados)](img/como-reenviar-una-clave-pix-01.webp)
 
 3. **Revisa el estado de la clave.** El panel puede mostrar:
-   - **La clave copia y pega con su fecha de validez:** puedes copiarla o enviarla.
+   - **La clave copia y pega con su fecha de validez:** puedes copiarla con "Copiar clave" o enviarla con "Enviar al donante".
    - **Vencida:** ya no se puede pagar; copiar y enviar quedan desactivados.
    - **Sin clave guardada:** no hay nada que reenviar. Crea un Pix nuevo desde el perfil de la persona (ver la guía de Personas) o envíale el enlace de tu página de donación.
 
-4. **Envía la clave al donante.** Pulsa el botón para enviarla al donante. Se abre la ventana de mensaje con la clave ya escrita: puedes enviarla por correo o, si tu organización tiene WhatsApp conectado y una plantilla aprobada, por WhatsApp.
-   <!-- captura pendiente: como-reenviar-una-clave-pix-02 — ventana para enviar la clave Pix al donante, con la opción de correo o WhatsApp -->
+4. **Envía la clave al donante.** Pulsa "Enviar al donante". Se abre la ventana **Enviar un mensaje al donante** con el asunto y la clave ya escritos: puedes enviarla por correo o, si tu organización tiene WhatsApp conectado y una plantilla aprobada, por WhatsApp.
+   ![Ventana Enviar un mensaje al donante con el asunto y la clave Pix ya escrita en el mensaje (datos difuminados)](img/como-reenviar-una-clave-pix-02.webp)
 
 Al terminar, el envío queda registrado en la pestaña **Eventos** de la persona. Cuando el donante paga, la pasarela lo confirma y la donación queda pagada sola.
 

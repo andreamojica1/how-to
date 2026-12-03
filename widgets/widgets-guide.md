@@ -174,16 +174,18 @@ Al terminar, el donante verá una pestaña por frecuencia con tus montos sugerid
 
 Además de la donación única y la mensual, tu formulario puede ofrecer donaciones **Trimestral** (cada 3 meses), **Semestral** (cada 6 meses) y **Anual** (cada 12 meses). Este editor se abre en la consola anterior.
 
-**Antes de empezar:** AFRUS habilita cada frecuencia por pasarela. Mientras no esté habilitada, la opción no aparece en el formulario aunque la marques en el editor. Pide a AFRUS que confirme qué pasarelas las tienen antes de planear una campaña con ellas.
+**Antes de empezar:**
+- **No todas las pasarelas de pago soportan cobros recurrentes trimestrales, semestrales y anuales.** Solo verás estas frecuencias en las pasarelas que las soportan.
+- AFRUS habilita cada frecuencia por pasarela. Mientras no esté habilitada, la opción no aparece en el formulario aunque la marques en el editor. Pide a AFRUS que confirme qué pasarelas las tienen antes de planear una campaña con ellas.
 
 1. **Marca las frecuencias.** En el editor del widget, abre el snippet **Medio de pago** y, en **Seleccionar periodicidades**, marca las que quieres ofrecer: **Única**, **Mensual**, **Trimestral**, **Semestral** y/o **Anual**.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+   ![Snippet Medio de pago con Seleccionar periodicidades y Única, Mensual, Trimestral, Semestral y Anual marcadas](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-01.webp)
 
 2. **Empata cada frecuencia con una pasarela.** En **Empatar periodicidad y método de pago**, cada pasarela tiene una grilla con una fila por método de pago y una columna por frecuencia. Marca dónde se ofrece cada frecuencia. Una frecuencia sin ninguna casilla marcada no se ofrece en el formulario. Desplaza la grilla hacia el lado para ver todas las frecuencias.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+   ![Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual de cada pasarela](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-02.webp)
 
 3. **Define los montos de cada frecuencia.** En el snippet **Donación**, haz clic en "Configurar frecuencias". En la ventana **Selecciones las cantidades por frecuencias** hay una pestaña por frecuencia marcada: define el **Mínimo** y los montos sugeridos, y marca con la estrella el predeterminado.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+   ![Ventana Selecciones las cantidades por frecuencias con la pestaña Trimestral abierta](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-03.webp)
 
 4. **Guarda.** Haz clic en **Guardar Snippet** y después en "Guardar Widget". El donante verá una pestaña por frecuencia encima de los montos.
 

@@ -176,16 +176,18 @@ When you finish, donors will see one tab per frequency with your suggested amoun
 
 Besides one-time and monthly donations, your form can offer **Trimestral** (quarterly, every 3 months), **Semestral** (semi-annual, every 6 months) and **Anual** (annual, every 12 months) donations. This editor opens in the old console.
 
-**Before you start:** AFRUS enables each frequency per gateway. Until it's enabled, the option doesn't appear on the form even if you tick it in the editor. Ask AFRUS to confirm which gateways have them before you plan a campaign around them.
+**Before you start:**
+- **Not every payment gateway supports quarterly, semi-annual and annual recurring charges.** You'll only see these frequencies on the gateways that support them.
+- AFRUS enables each frequency per gateway. Until it's enabled, the option doesn't appear on the form even if you tick it in the editor. Ask AFRUS to confirm which gateways have them before you plan a campaign around them.
 
 1. **Tick the frequencies.** In the widget editor, open the **Medio de pago** (Payment method) snippet and, in **Seleccionar periodicidades** (Select frequencies), tick the ones you want to offer: **Única**, **Mensual**, **Trimestral**, **Semestral** and/or **Anual**.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-01 — snippet Medio de pago con Seleccionar periodicidades abierto y Trimestral, Semestral y Anual marcadas -->
+   ![Medio de pago snippet with Seleccionar periodicidades and Única, Mensual, Trimestral, Semestral and Anual ticked](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-01.webp)
 
 2. **Match each frequency to a gateway.** In **Empatar periodicidad y método de pago** (Match frequency and payment method), each gateway has a grid with one row per payment method and one column per frequency. Tick where each frequency is offered. A frequency with no ticked box isn't offered on the form. Scroll the grid sideways to see every frequency.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-02 — grilla Empatar periodicidad y método de pago con las columnas Trimestral, Semestral y Anual -->
+   ![Empatar periodicidad y método de pago with the Trimestral, Semestral and Anual columns of each gateway](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-02.webp)
 
 3. **Set the amounts for each frequency.** In the **Donación** (Donation) snippet, click "Configurar frecuencias" (Configure frequencies). The **Selecciones las cantidades por frecuencias** window has one tab per ticked frequency: set the **Mínimo** (Minimum) and the suggested amounts, and mark the default one with the star.
-   <!-- captura pendiente: como-ofrecer-frecuencias-trimestral-semestral-y-anual-03 — ventana Selecciones las cantidades por frecuencias con una pestaña por frecuencia -->
+   ![Selecciones las cantidades por frecuencias window with the Trimestral tab open](img/como-ofrecer-frecuencias-trimestral-semestral-y-anual-03.webp)
 
 4. **Save.** Click **Guardar Snippet** and then "Guardar Widget". The donor will see one tab per frequency above the amounts.
 

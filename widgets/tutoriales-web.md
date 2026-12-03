@@ -432,7 +432,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: como-configurar-los-metodos-de-pago-del-widget, como-configurar-el-snippet-donacion
 --- CUERPO (HTML) ---
-<p>Además de la única y la mensual, tu formulario puede ofrecer donaciones <strong>Trimestral</strong>, <strong>Semestral</strong> y <strong>Anual</strong>. AFRUS habilita cada frecuencia por pasarela: confirma con AFRUS cuáles las tienen antes de planear una campaña.</p>
+<p>Además de la única y la mensual, tu formulario puede ofrecer donaciones <strong>Trimestral</strong>, <strong>Semestral</strong> y <strong>Anual</strong>. No todas las pasarelas de pago soportan cobros recurrentes trimestrales, semestrales y anuales, y AFRUS habilita cada frecuencia por pasarela: confirma con AFRUS cuáles las tienen antes de planear una campaña.</p>
 <h2>Paso a paso</h2>
 <ol>
 <li><strong>Marca las frecuencias</strong> en el snippet <strong>Medio de pago</strong>, en <strong>Seleccionar periodicidades</strong>.</li>
@@ -442,7 +442,7 @@ Relacionados: como-configurar-los-metodos-de-pago-del-widget, como-configurar-el
 </ol>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Cuándo se hace el siguiente cobro?</strong> El mismo día, 3, 6 o 12 meses después. Si ese día no existe en el mes, el último día del mes.</p>
-<p><strong>¿Por qué no aparece la pestaña en el formulario?</strong> Ninguna pasarela del formulario tiene esa frecuencia habilitada, o no la empataste con ningún método de pago.</p>
+<p><strong>¿Por qué no aparece la pestaña en el formulario?</strong> La pasarela no soporta esa frecuencia o no la tiene habilitada, o no la empataste con ningún método de pago.</p>
 === FIN ===
 ```
 
@@ -877,7 +877,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: how-to-set-up-widget-payment-methods, how-to-set-up-the-donation-snippet
 --- CUERPO (HTML) ---
-<p>Besides one-time and monthly, your form can offer <strong>Trimestral</strong> (quarterly), <strong>Semestral</strong> (semi-annual) and <strong>Anual</strong> (annual) donations. AFRUS enables each frequency per gateway: check with AFRUS which ones have them before you plan a campaign.</p>
+<p>Besides one-time and monthly, your form can offer <strong>Trimestral</strong> (quarterly), <strong>Semestral</strong> (semi-annual) and <strong>Anual</strong> (annual) donations. Not every payment gateway supports quarterly, semi-annual and annual recurring charges, and AFRUS enables each frequency per gateway: check with AFRUS which ones have them before you plan a campaign.</p>
 <h2>Step by step</h2>
 <ol>
 <li><strong>Tick the frequencies</strong> in the <strong>Medio de pago</strong> (Payment method) snippet, in <strong>Seleccionar periodicidades</strong> (Select frequencies).</li>
@@ -887,7 +887,7 @@ Relacionados: how-to-set-up-widget-payment-methods, how-to-set-up-the-donation-s
 </ol>
 <h2>Frequently asked questions</h2>
 <p><strong>When is the next charge made?</strong> On the same day, 3, 6 or 12 months later. If that day doesn't exist in the month, on the last day of the month.</p>
-<p><strong>Why doesn't the tab appear on the form?</strong> None of the form's gateways has that frequency enabled, or you didn't match it with any payment method.</p>
+<p><strong>Why doesn't the tab appear on the form?</strong> The gateway doesn't support that frequency or doesn't have it enabled, or you didn't match it with any payment method.</p>
 === FIN ===
 ```
 
@@ -1322,7 +1322,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: como-configurar-os-metodos-de-pagamento-do-widget, como-configurar-o-snippet-doacao
 --- CUERPO (HTML) ---
-<p>Além da única e da mensal, seu formulário pode oferecer doações <strong>Trimestral</strong>, <strong>Semestral</strong> e <strong>Anual</strong>. A AFRUS habilita cada frequência por gateway: confirme com a AFRUS quais as têm antes de planejar uma campanha.</p>
+<p>Além da única e da mensal, seu formulário pode oferecer doações <strong>Trimestral</strong>, <strong>Semestral</strong> e <strong>Anual</strong>. Nem todos os gateways de pagamento suportam cobranças recorrentes trimestrais, semestrais e anuais, e a AFRUS habilita cada frequência por gateway: confirme com a AFRUS quais as têm antes de planejar uma campanha.</p>
 <h2>Passo a passo</h2>
 <ol>
 <li><strong>Marque as frequências</strong> no snippet <strong>Medio de pago</strong>, em <strong>Seleccionar periodicidades</strong>.</li>
@@ -1332,6 +1332,6 @@ Relacionados: como-configurar-os-metodos-de-pagamento-do-widget, como-configurar
 </ol>
 <h2>Perguntas frequentes</h2>
 <p><strong>Quando é feita a próxima cobrança?</strong> No mesmo dia, 3, 6 ou 12 meses depois. Se esse dia não existir no mês, no último dia do mês.</p>
-<p><strong>Por que a aba não aparece no formulário?</strong> Nenhum gateway do formulário tem essa frequência habilitada, ou você não a combinou com nenhum método de pagamento.</p>
+<p><strong>Por que a aba não aparece no formulário?</strong> O gateway não suporta essa frequência ou não a tem habilitada, ou você não a combinou com nenhum método de pagamento.</p>
 === FIN ===
 ```
