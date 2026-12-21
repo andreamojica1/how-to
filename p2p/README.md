@@ -14,7 +14,9 @@ También disponible en [inglés](./p2p-guide.en.md) y [portugués](./p2p-guide.p
 - Cómo activar Peer to peer en una campaña
 - Cómo cambiar las imágenes de portada (de la campaña y del recaudador)
 - Qué pasa después de que un simpatizante llena el formulario de registro o de donación
-- Cómo ver quién hace Peer to peer, aprobar o rechazar recaudadores y saber cuánto han recaudado
+- Cómo ver quién hace Peer to peer, aprobar o rechazar recaudadores y saber cuánto han recaudado (menú **Fundraising > Recaudadores peer to peer**)
+- Cómo configurar las opciones de la página de un recaudador (mostrar u ocultar la meta, aceptar mensajes)
+- Cómo ver y borrar los mensajes de los simpatizantes
 - Estados, limitaciones y preguntas frecuentes
 
 ## Audiencia
@@ -23,4 +25,4 @@ También disponible en [inglés](./p2p-guide.en.md) y [portugués](./p2p-guide.p
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-21*

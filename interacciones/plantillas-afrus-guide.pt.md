@@ -77,7 +77,8 @@ Veja a coluna **Propietario** (Proprietário):
 
 - **Em um Blast:** na etapa de conteúdo, entre em **Galería de plantillas** (Galeria de modelos) e clique em "Usar Plantilla" (Usar modelo). Depois você pode ajustá-lo no editor.
 - **Em um autoresponder:** na etapa **Diseño** (Design), escolha **Galería de diseños** (Galeria de designs).
-- **Em fluxos de trabalho e landings:** também aparecem os modelos do tipo correspondente.
+- **Em um fluxo de trabalho:** em uma etapa **Enviar e-mail**, clique em "Editar e-mail" e entre em **Galeria**. Explicamos em [Como configurar um e-mail em um fluxo](./flujos-de-trabajo-guide.pt.md#como-configurar-um-e-mail-em-um-fluxo).
+- **Em landings:** também aparecem os modelos do tipo correspondente.
 
 Nas galerias de e-mail aparecem os modelos do tipo **Email**: os genéricos e os da sua organização.
 
@@ -100,4 +101,4 @@ Não. Os modelos de **Organización** são só seus. Os **Genéricos** são os q
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-21*

@@ -13,13 +13,16 @@ También disponible en [inglés](./personas-guide.en.md) y [portugués](./person
 - Qué es Personas y para qué sirve
 - Cómo crear, filtrar, descargar y eliminar personas
 - Cómo ver los eventos, las transacciones y las suscripciones de una persona
+- Cómo ver qué cambió en el perfil de una persona (pestaña Historial)
+- Qué datos ves en la pestaña Contacto (tratamiento, género, empresa, sitio web, estado del lead y métodos de pago)
 - Cómo activar o desactivar el opt-in
 - Recordatorios, notas y campos personalizados en el perfil
 - Cómo enviar links de pago personalizados
 - Cómo crear transacciones y suscripciones desde el perfil
-- Cómo crear un Pix o un boleto puntual
+- Cómo crear un Pix o un boleto puntual (y enviarlo por correo o WhatsApp)
 - Cómo enviar un correo a la persona
 - Cómo aplicar una donación única a una suscripción
+- Acceso de solo lectura para cuentas Donación Segura
 
 ## Audiencia
 
@@ -27,4 +30,4 @@ También disponible en [inglés](./personas-guide.en.md) y [portugués](./person
 
 ---
 
-*Última actualización: 2026-12-02*
+*Última actualización: 2026-12-21*

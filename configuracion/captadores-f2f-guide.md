@@ -1,6 +1,6 @@
 # Guía de Captadores (F2F)
 
-Con esta guía sabrás qué son los captadores, cómo registrarlos, cómo obtener el enlace y el QR de cada uno, cómo funciona el captador en el formulario y cómo ver qué captador hizo cada donación.
+Con esta guía sabrás qué son los captadores, cómo registrarlos, cómo obtener el enlace y el QR de cada uno, cómo funciona el captador en el formulario, cómo ver qué captador hizo cada donación y cómo ver el reporte de resultados por captador.
 
 *Módulo: Configuración · Menú: en **Configuración**, **Captadores (F2F)** · Audiencia: equipos de recaudación cara a cara (F2F) y administradores*
 
@@ -17,6 +17,7 @@ Cada captador tiene un **enlace personal para cada widget Face to Face** de tu o
 - **Saber qué captador hizo cada donación**, aunque varios usen el mismo dispositivo.
 - **Compartir varios captadores en un mismo dispositivo**, sin crear un formulario por persona.
 - **Abrir el formulario listo para el turno**, con el captador ya elegido, con su enlace o su QR.
+- **Medir los resultados de cada captador** en un período: donaciones, aprobadas, monto y nuevas recurrentes.
 
 ## Antes de empezar
 
@@ -67,6 +68,28 @@ En el formulario Face to Face, **elegir un captador es opcional**: una donación
 2. **Busca la columna Captador.** Desplaza la tabla hacia la derecha hasta la columna **Captador**, junto a **Widget** y **Campaña**. Las donaciones sin captador muestran un guion (-).
    ![Tabla de Transacciones con la columna Captador junto a Widget y Campaña](img/como-ver-el-captador-de-cada-donacion-01.webp)
 
+## Cómo ver y exportar el reporte por captador
+
+Úsalo para saber cuántas donaciones consiguió cada captador en un período, cuántas se aprobaron y cuánto recaudó.
+
+1. **Abre el reporte.** En el menú, ve a **Data > F2F por captador**. Verás el título **Reportes › F2F por captador** y el texto *"Donaciones captadas en persona, por captador, en el período."*
+   <!-- captura pendiente: como-ver-el-reporte-por-captador-01 — reporte F2F por captador con los filtros Desde, Hasta y Widget y la tabla por captador -->
+
+2. **Elige el período y el widget.** En **Desde** y **Hasta**, elige las fechas (al abrir, el reporte muestra desde el día 1 del mes en curso hasta hoy). En **Widget**, deja **Todos los widgets F2F** o elige uno.
+
+3. **Lee la tabla.** Cada fila es un captador, con estas columnas:
+   - **Donaciones:** todas las donaciones hechas con el enlace del captador.
+   - **Aprobadas**, **Rechazadas** (incluye pagos fallidos y rechazados) y **Pendientes / otros** (pendientes, reembolsadas y otros estados; pasa el cursor sobre el número para ver el detalle). **Donaciones** es la suma de las tres.
+   - **Valor aprobado:** el monto de las donaciones aprobadas.
+   - **Nuevas recurrentes:** solo los primeros cobros aprobados de donaciones recurrentes.
+   - **Tasa de aprobación:** Aprobadas / (Aprobadas + Rechazadas).
+   Al final verás la fila **Total** y la fila **Sin captador**, con las donaciones hechas sin elegir captador.
+
+4. **Exporta si lo necesitas.** Pulsa "Exportar" y elige CSV o Excel (XLSX). Si ves *"No se pudo exportar el reporte. Inténtalo de nuevo."*, vuelve a intentarlo.
+   <!-- captura pendiente: como-ver-el-reporte-por-captador-02 — menú del botón Exportar con las opciones CSV y Excel (XLSX) -->
+
+> **Ten en cuenta:** el reporte cuenta las donaciones únicas y el primer cobro de las recurrentes. Los cobros recurrentes de los meses siguientes no se incluyen. Si la fecha inicial es posterior a la final, la pantalla te pide corregirla.
+
 ---
 
 ## Preguntas frecuentes
@@ -83,8 +106,11 @@ En **Transacciones**, en la columna **Captador** (ver "Cómo ver qué captador h
 **¿Cada widget Face to Face tiene un enlace distinto?**
 Sí. Cada captador tiene un enlace y un QR por cada widget Face to Face de tu organización.
 
+**¿El reporte por captador incluye los cobros mensuales de las donaciones recurrentes?**
+No. Cuenta las donaciones únicas y solo el primer cobro de las recurrentes, que es lo que consiguió el captador en persona.
+
 ---
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-12-02*
+*Última actualización: 2026-12-21*

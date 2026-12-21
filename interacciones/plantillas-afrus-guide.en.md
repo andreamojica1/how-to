@@ -77,7 +77,8 @@ Look at the **Propietario** (Owner) column:
 
 - **In a Blast:** in the content step, go to **Galería de plantillas** (Template gallery) and click "Usar Plantilla" (Use template). Then you can adjust it in the editor.
 - **In an autoresponder:** in the **Diseño** (Design) step, choose **Galería de diseños** (Design gallery).
-- **In workflows and landings:** templates of the matching type also appear.
+- **In a workflow:** in a **Send email** step, click "Edit email" and open **Gallery**. We explain it in [How to set up an email in a workflow](./flujos-de-trabajo-guide.en.md#how-to-set-up-an-email-in-a-workflow).
+- **In landings:** templates of the matching type also appear.
 
 Email galleries show **Email** templates: the generic ones and your organization's.
 
@@ -100,4 +101,4 @@ No. **Organización** templates are yours only. **Genérica** templates are the 
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-21*

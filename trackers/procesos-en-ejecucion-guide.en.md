@@ -14,14 +14,15 @@ With this guide you will know whether an action you ran on many people at once (
 
 When you do something to many people at once, AFRUS doesn't do it all in one second: it goes person by person, in the background, while you keep working. This screen shows how far along each of those actions is.
 
-Four actions appear here:
+These actions appear here:
 
 - **Adding a tag** to a group of people.
 - **Deleting** a group of people.
 - **Changing the communication permission** (opt-in) of a group.
-- **Enrolling** a group of people in a workflow.
+- **Checking the donors** of several transactions at once against AML lists, if your organization has the Compliance module (see the [Compliance guide](../follow-up/compliance-guide.en.md)).
+- **Enrolling** a group of people in a workflow. Today this is not an action your team starts from the console: people enter workflows through their triggers (see the [Workflows guide](../interacciones/flujos-de-trabajo-guide.en.md)). If you see a process of this type, you only need to follow its progress.
 
-Imports, downloads and email sends do not appear here.
+Imports, downloads and email sends do not appear here. Neither do Pix or Pagar.me boleto charges for a segment, nor Boleto Itaú batches: each has its own tracker under **Trackers** (see the [Pix and Pagar.me boletos guide](./pix-y-boletos-guide.en.md) and the [Boleto Itaú guide](../follow-up/boleto-itau-guide.en.md)).
 
 ## What it is for
 
@@ -60,14 +61,15 @@ Imports, downloads and email sends do not appear here.
 | **Actualizado en** (Updated on) | The last time it moved forward |
 | **Tipo** (Type) | Which action it is (see the table below) |
 
-**The Tipo column** shows an English name:
+**The Tipo column** shows most types with a technical English name; donor verification appears translated:
 
 | Tipo | Which action |
 |---|---|
 | `tag` | Adding a tag to a group |
 | `delete` | Deleting a group of people |
 | `opt-in` | Changing a group's communication permission |
-| `workflow_enroll` | Enrolling a group in a workflow |
+| `workflow_enroll` | Enrollment of a group in a workflow (not started by your team from the console) |
+| **Donor verification** | Checking the donors of several transactions against AML lists (Compliance only) |
 
 > **Tip:** if the **Actualizado en** time doesn't change for a long time, the process has stopped.
 
@@ -78,7 +80,7 @@ When a tagging action finishes, AFRUS also leaves a notice in your notifications
 If, after reloading, **Finalizado** still says "No" and **Total de leads procesados** isn't moving, the process has stopped. This screen has no retry button.
 
 - **If it was a tag:** add it again to the same group. People who already have the tag won't get it twice.
-- **If it was a deletion, a permission change or a workflow enrollment:** write down the process **ID** and contact AFRUS support.
+- **If it was a deletion, a permission change, a donor verification or a workflow enrollment:** write down the process **ID** and contact AFRUS support.
 
 ---
 
@@ -88,10 +90,13 @@ If, after reloading, **Finalizado** still says "No" and **Total de leads procesa
 No. Reload it to see the progress.
 
 **Why don't I see my import here?**
-Because imports are not shown on this screen. This list only shows tags, deletions, permission changes and workflow enrollments.
+Because imports are not shown on this screen. This list only shows tags, deletions, permission changes, donor verifications and workflow enrollments.
+
+**Where do I see my Pix, boletos or remessas?**
+In their own trackers: **Trackers > Pix**, **Trackers > Pagar.me boletos** and **Trackers > Pix Automático** (Brazilian organizations only) for segment charges, and **Trackers > Boletos Itaú** for Boleto Itaú batches.
 
 ---
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-21*

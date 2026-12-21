@@ -1,6 +1,6 @@
 # Guia de Captadores (F2F)
 
-Com este guia você vai saber o que são os captadores, como cadastrá-los, como obter o link e o QR de cada um, como o captador funciona no formulário e como ver qual captador fez cada doação.
+Com este guia você vai saber o que são os captadores, como cadastrá-los, como obter o link e o QR de cada um, como o captador funciona no formulário, como ver qual captador fez cada doação e como ver o relatório de resultados por captador.
 
 *Módulo: Configuración (Configurações) · Menu: em **Configuración**, **Captadores (F2F)** · Público: equipes de captação presencial (F2F) e administradores*
 
@@ -19,6 +19,7 @@ Cada captador tem um **link pessoal para cada widget Face to Face** da sua organ
 - **Saber qual captador fez cada doação**, mesmo que vários usem o mesmo dispositivo.
 - **Compartilhar vários captadores no mesmo dispositivo**, sem criar um formulário por pessoa.
 - **Abrir o formulário pronto para o turno**, com o captador já escolhido, pelo link ou QR dele.
+- **Medir os resultados de cada captador** em um período: doações, aprovadas, valor e novas recorrentes.
 
 ## Antes de começar
 
@@ -69,6 +70,28 @@ No formulário Face to Face, **escolher um captador é opcional**: uma doação 
 2. **Encontre a coluna Captador.** Role a tabela para a direita até a coluna **Captador**, ao lado de **Widget** e **Campaña** (Campanha). As doações sem captador mostram um traço (-).
    ![Tabela de Transacciones com a coluna Captador ao lado de Widget e Campaña](img/como-ver-el-captador-de-cada-donacion-01.webp)
 
+## Como ver e exportar o relatório por captador
+
+Use para saber quantas doações cada captador conseguiu em um período, quantas foram aprovadas e quanto ele arrecadou.
+
+1. **Abra o relatório.** No menu, vá em **Data > F2F por captador**. Você verá o título **Reportes › F2F por captador** (Relatórios › F2F por captador) e o texto *"Doações captadas presencialmente, por captador, no período."*
+   <!-- captura pendiente: como-ver-el-reporte-por-captador-01 — reporte F2F por captador con los filtros Desde, Hasta y Widget y la tabla por captador -->
+
+2. **Escolha o período e o widget.** Em **Desde** (De) e **Hasta** (Até), escolha as datas (ao abrir, o relatório mostra do dia 1 do mês atual até hoje). Em **Widget**, deixe **Todos los widgets F2F** (Todos os widgets F2F) ou escolha um.
+
+3. **Leia a tabela.** Cada linha é um captador, com estas colunas:
+   - **Donaciones** (Doações): todas as doações feitas pelo link do captador.
+   - **Aprobadas** (Aprovadas), **Rechazadas** (Recusadas: inclui pagamentos falhados e recusados) e **Pendientes / otros** (Pendentes / outros: pendentes, reembolsadas e outros status; passe o cursor sobre o número para ver o detalhe). **Donaciones** é a soma das três.
+   - **Valor aprobado** (Valor aprovado): o valor das doações aprovadas.
+   - **Nuevas recurrentes** (Novas recorrentes): só as primeiras cobranças aprovadas de doações recorrentes.
+   - **Tasa de aprobación** (Taxa de aprovação): Aprovadas / (Aprovadas + Recusadas).
+   No final você verá a linha **Total** e a linha **Sin captador** (Sem captador), com as doações feitas sem escolher captador.
+
+4. **Exporte se precisar.** Clique em "Exportar" e escolha CSV ou Excel (XLSX). Se aparecer *"Não foi possível exportar o relatório. Tente novamente."*, tente de novo.
+   <!-- captura pendiente: como-ver-el-reporte-por-captador-02 — menú del botón Exportar con las opciones CSV y Excel (XLSX) -->
+
+> **Atenção:** o relatório conta as doações únicas e a primeira cobrança das recorrentes. As cobranças recorrentes dos meses seguintes não entram. Se a data inicial for posterior à final, a tela pede para corrigir.
+
 ---
 
 ## Perguntas frequentes
@@ -85,8 +108,11 @@ Em **Transacciones**, na coluna **Captador** (veja "Como ver qual captador fez c
 **Cada widget Face to Face tem um link diferente?**
 Sim. Cada captador tem um link e um QR para cada widget Face to Face da sua organização.
 
+**O relatório por captador inclui as cobranças mensais das doações recorrentes?**
+Não. Ele conta as doações únicas e só a primeira cobrança das recorrentes, que é o que o captador conseguiu presencialmente.
+
 ---
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-12-02*
+*Última atualização: 2026-12-21*

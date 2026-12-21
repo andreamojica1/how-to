@@ -1,6 +1,6 @@
 # Follow up
 
-Documentación del grupo **Follow up**: todo lo que necesita atención de tu equipo después de una donación (cobros recurrentes con problemas, donaciones sin completar, fraude, spam, links de pago y boletos Itaú).
+Documentación del grupo **Follow up**: todo lo que necesita atención de tu equipo después de una donación (cobros recurrentes con problemas, donaciones sin completar, fraude, verificación de donantes, spam, links de pago y boletos Itaú).
 
 > **[Volver al índice general](../README.md)**
 
@@ -32,6 +32,15 @@ También disponible en [inglés](./radar-monitor-de-fraude-guide.en.md) y [portu
 - Cómo marcar una transacción como fraude y cómo revisar el Radar
 - Mecanismos de AFRUS para combatir el fraude
 
+### [Guía de Compliance](./compliance-guide.md)
+
+También disponible en [inglés](./compliance-guide.en.md) y [portugués](./compliance-guide.pt.md).
+
+- Qué es Compliance y para qué sirve (solo organizaciones con el módulo contratado)
+- Cómo verificar al donante de una transacción, varias transacciones a la vez o una persona desde su perfil
+- Cómo revisar la lista de Compliance y cómo revisar una coincidencia
+- Resultados y qué hacer en cada uno, uso del mes y preguntas frecuentes
+
 ### [Guía de Leads spam](./leads-spam-guide.md)
 
 También disponible en [inglés](./leads-spam-guide.en.md) y [portugués](./leads-spam-guide.pt.md).
@@ -53,9 +62,11 @@ También disponible en [inglés](./links-de-pago-guide.en.md) y [portugués](./l
 
 También disponible en [inglés](./boleto-itau-guide.en.md) y [portugués](./boleto-itau-guide.pt.md).
 
-- Qué es Boleto Itaú y para qué sirve
+- Qué es Boleto Itaú y para qué sirve (la misma pantalla de **Trackers > Boletos Itaú**)
 - Cómo funciona el recorrido completo y cómo se generan los boletos en lote
-- Indicadores, estados de retorno y estados de lote
+- Cómo leer el tablero: período, indicadores, embudo, gráficos y lotes
+- Cómo registrar la donación de boletos pagados sin donación y cómo volver a generar la remesa
+- Cómo revisar un lote: etapas, motivos, filtro por etapa y exportación a CSV
 
 ### [Guía de Importaciones - itaú](./importaciones-itau-guide.md)
 
@@ -71,4 +82,4 @@ También disponible en [inglés](./importaciones-itau-guide.en.md) y [portugués
 
 ---
 
-*Última actualización: 2026-10-20*
+*Última actualización: 2026-12-21*

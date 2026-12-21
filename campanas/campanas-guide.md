@@ -1,8 +1,8 @@
 # Guía de Campañas
 
-Después de leer esta guía sabrás qué es una campaña en AFRUS, para qué sirve, cómo vincularle widgets y una página de agradecimiento, cómo mostrar su progreso y sus donantes en tu web, y cómo medir su rentabilidad con costos, Analytics y KPI Merge Tags.
+Después de leer esta guía sabrás qué es una campaña en AFRUS, para qué sirve, cómo vincularle widgets y una página de agradecimiento, cómo mostrar su progreso y sus donantes en tu web, y cómo medir su rentabilidad con costos (en cada campaña o todos juntos en **Fundraising > Costos**), Analytics y KPI Merge Tags.
 
-*Módulo: Campañas · Menú: **Fundraising > Campañas** · Audiencia: equipos de recaudación, marketing digital y dirección*
+*Módulo: Campañas · Menú: **Fundraising > Campañas** y **Fundraising > Costos** · Audiencia: equipos de recaudación, marketing digital y dirección*
 
 ---
 
@@ -18,6 +18,7 @@ Encuentras tus campañas en **Fundraising > Campañas**. Desde la lista puedes c
 - **Medir la conversión de tus widgets.** La **Tasa de conversión** compara donaciones y registros con las veces que se mostraron los widgets de la campaña.
 - **Usar una página de agradecimiento común** para todos los widgets de la campaña que la usen.
 - **Medir la rentabilidad.** Registras los costos de la campaña y ves ROI, costo por transacción, costo por donante recurrente, Lifetime Value y más en el Dashboard de Analytics.
+- **Ver todos tus costos juntos.** En **Fundraising > Costos** revisas, filtras y registras los costos de todas tus campañas en un solo lugar, sin entrar campaña por campaña.
 - **Mostrar tu campaña en tu web.** Con el **Crowdfunding widget** muestras el progreso hacia la meta; con el **Componente donantes**, la lista de personas que donaron.
 - **Contar el impacto en cifras.** Con los **KPI Merge Tags** insertas cifras calculadas (por ejemplo, "comidas donadas") en correos automáticos o en landings.
 
@@ -43,7 +44,7 @@ Al vincular un widget, sus donaciones y registros quedan asociados a la campaña
 
 3. **Guarda los cambios del widget.**
 
-Al terminar, el widget aparece en la tabla **Widgets de la campaña**, dentro del detalle de la campaña, y sus donaciones y registros quedan asociados a ella.
+Al terminar, el widget aparece en la tabla **Widgets de la campaña**, dentro del detalle de la campaña, y sus donaciones y registros quedan asociados a ella. En esa tabla, el **ID** de cada widget es un enlace: púlsalo para abrir el dashboard de ese widget.
 
 - **Con una sola campaña**, el donante no ve nada distinto en el formulario.
 - **Con más de una campaña**, el donante ve un desplegable **Elige tu campaña** dentro del formulario, con la primera campaña ya elegida. Así puede decidir a qué iniciativa va su donación.
@@ -91,7 +92,7 @@ Puedes medir tres tipos de meta, en **Tipo de componente**:
 
 Y dos formas de fijar la meta, en **Tipo de meta**:
 
-- **Fija:** escribes la meta, eliges la moneda (solo en recaudación) y la **Fecha** y **Hora** de cierre.
+- **Fija:** escribes la meta, eliges la moneda (solo en recaudación) y la **Fecha** y **Hora** de cierre. La moneda que elijas queda guardada en esa versión y vuelve a aparecer cuando la abres.
 - **Dinámica:** usa la **Meta de recaudación** de la campaña; no te pide meta, moneda, fecha ni hora.
 
 **Cómo configurarlo:**
@@ -100,10 +101,12 @@ Y dos formas de fijar la meta, en **Tipo de meta**:
    ![Configurador del Crowdfunding widget con Tipo de componente, Tipo de meta y el botón Copiar código de inserción](img/que-es-el-crowdfunding-widget-01.webp)
 2. **Configura la meta.** En la pestaña **Configuración**, elige **Tipo de componente** y **Tipo de meta**, y completa los datos que te pida.
 3. **Ajusta el diseño.** En la pestaña **Estilos**, elige **Tipografía** (Roboto, Arial, Open Sans o Times New Roman), **Tamaño de tipografía** (de 12 a 20) y **Color primario**, para que combine con tu web.
-4. **Guarda.** Pulsa "Guardar". Cada guardado crea una versión nueva, que puedes elegir en **Versiones**.
+4. **Guarda.** Pulsa "Guardar". Verás *"Configuración guardada"*; si algo falla, verás *"No se pudo guardar la configuración"* y podrás intentarlo de nuevo. Cada guardado crea una versión nueva, que puedes elegir en **Versiones**.
 5. **Copia el código.** Pulsa "Copiar código de inserción" y pégalo en el HTML de tu sitio.
 
 > **Importante:** la tipografía, el tamaño, el color y el idioma van dentro del código que copias. Si cambias algo y guardas, copia y pega el código de nuevo para que tu web use la versión nueva.
+
+> **Ten en cuenta:** la meta, la fecha y la hora que escribes en el Crowdfunding widget son solo del bloque: no cambian la **Meta de recaudación** de la campaña.
 
 ## Qué es el Componente donantes
 
@@ -113,9 +116,10 @@ Y dos formas de fijar la meta, en **Tipo de meta**:
 
 1. **Abre el configurador.** En **Fundraising > Campañas**, abre el menú de tres puntos de la fila y elige **Componente donantes**.
    ![Configurador del Componente donantes con el título, la tipografía, el color y la vista previa](img/que-es-el-componente-donantes-01.webp)
-2. **Personalízalo.** Configura **Título**, **Tipografía**, **Color primario**, el tema **Light** o **Dark** y el interruptor **Activo** / **Inactivo**. La vista previa usa nombres de ejemplo, no tus donantes reales.
-3. **Guarda.** Pulsa "Guardar" (o "Actualizar" si ya existía).
-4. **Copia el código** de inserción y pégalo en tu web.
+   <!-- captura desactualizada: la pantalla ahora está traducida (tema Claro/Oscuro en lugar de Light/Dark) -->
+2. **Personalízalo.** En **Configuración**, ajusta **Título**, **Tipografía**, **Color primario**, el tema **Claro** u **Oscuro** y el interruptor **Activo** / **Inactivo**. La vista previa usa nombres de ejemplo, no tus donantes reales.
+3. **Guarda.** Pulsa "Guardar" (o "Actualizar" si ya existía). Verás *"Configuración guardada exitosamente"* (o *"Configuración actualizada exitosamente"*). Si ves *"Error al guardar la configuración. Intenta nuevamente."*, vuelve a pulsar el botón.
+4. **Copia el código.** Pulsa "Copiar código de inserción" y pégalo en tu web.
 
 > **Importante:** el título, el tema y **Activo** / **Inactivo** se aplican sin tocar tu web. La tipografía y el color van dentro del código: si los cambias, copia y pega el código de nuevo. Si lo pones en **Inactivo**, el bloque deja de mostrarse.
 
@@ -149,6 +153,42 @@ Al terminar, el costo aparece en **Lista de costos** (columnas **Fecha**, **Valo
 > **Tener en cuenta:** el valor se guarda sin decimales (por ejemplo, 150,75 queda como 150). Registra los montos redondeados. Los costos se registran siempre en la moneda de tu organización.
 
 > **¿Se puede deshacer?** Puedes editar un costo. Eliminarlo pide confirmación y no se puede deshacer.
+
+> **Consejo:** si quieres ver o registrar los costos de varias campañas a la vez, usa **Fundraising > Costos** (sección siguiente).
+
+## Cómo registrar y revisar los costos de todas tus campañas
+
+**Fundraising > Costos** reúne en una sola lista los costos de todas las campañas de tu organización, con filtros y totales. Desde aquí también puedes agregar, editar y eliminar costos sin entrar a cada campaña.
+
+**Antes de empezar:** para ver esta sección, tu rol necesita el mismo permiso que para ver campañas.
+
+**Parte 1 — Revisar tus costos**
+
+1. **Abre la sección.** Entra a **Fundraising > Costos**. Verás el título **Costos**, dos tarjetas de totales y la tabla **Lista de costos**.
+   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01 — pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la tabla Lista de costos -->
+2. **Elige el periodo.** Usa la barra de fechas: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** o **PERSONALIZADO**. Por defecto está en **ALL**, que muestra todos los costos sin límite de fecha.
+3. **Filtra la lista.** Usa los filtros **Campaña**, **Widget** y **Tipo** (los dos primeros tienen buscador). Pulsa "Reset" para quitar los filtros. Así encuentras rápido cuánto gastaste en una campaña, un widget o un tipo de costo.
+4. **Lee los totales.** Las tarjetas se recalculan con el periodo y los filtros que elegiste, siempre en la moneda de tu organización:
+   - **Total:** la suma de los costos del periodo y los filtros.
+   - **Gasto promedio por campaña:** el total dividido entre las campañas que tienen costos en esos filtros.
+5. **Revisa el detalle.** La tabla muestra **Campaña**, **Widget**, **Valor**, **Tipo**, **Fecha** (la fecha de gasto), **Nota** y las acciones. Puedes ordenar por **Valor**, **Tipo** y **Fecha** (al abrir, primero lo más reciente) y elegir 10, 25 o 50 filas por página. Pulsa el nombre de la campaña para abrir su detalle, o el del widget para abrir su dashboard.
+
+> **Importante:** también verás los costos de campañas que ya eliminaste, marcados con la etiqueta **Eliminada**. Esas campañas no se pueden abrir.
+
+**Parte 2 — Agregar, editar o eliminar un costo**
+
+6. **Pulsa "Agregar costo".**
+   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06 — formulario de nuevo costo con el campo Campaña al inicio -->
+7. **Elige la campaña.** En **Campaña** (obligatorio), selecciona la campaña del costo. Al elegirla, el campo **Widget** muestra solo los widgets de esa campaña; si cambias de campaña y el widget elegido no le pertenece, se borra.
+8. **Completa los datos.** Son los mismos que en la pestaña **Costos** de la campaña: **Costo** (mayor que 0), **Tipo** (**Publicidad (working media)** o **Costos de apoyo y producción**), **Fecha de gasto**, **Widget** (opcional) y **Nota** (opcional).
+9. **Pulsa "Agregar"** (o "Guardar" si estás editando). Si no se puede guardar, el formulario queda abierto con lo que escribiste y verás *"No se pudo guardar el costo"* o el motivo.
+10. **Edita o elimina un costo.** Usa los iconos de la fila. Para eliminar, confirma con "Eliminar" en el aviso *"¿Estás seguro de que deseas eliminar este costo? Esta acción no se puede deshacer."*
+
+Al terminar, el costo aparece en **Lista de costos** y suma en las tarjetas. Si la lista queda vacía, verás *"No se encontraron costos"*: agrega un costo o ajusta los filtros.
+
+> **Tener en cuenta:** como en la campaña, el valor se guarda sin decimales y en la moneda de tu organización.
+
+> **¿Se puede deshacer?** Puedes editar un costo en cualquier momento. Eliminarlo no se puede deshacer.
 
 ## Analytics de campañas: qué datos obtienes, cómo se activa y cómo analizarlos
 
@@ -256,6 +296,12 @@ Marca la campaña por defecto de tu organización (solo puede haber una). A ella
 **¿Por qué no veo mi campaña al vincularla en el widget?**
 Porque está inactiva. El editor de widgets solo muestra campañas activas: enciende **Campaña activa** en el detalle de la campaña.
 
+**¿Puedo ver los costos de todas mis campañas juntos?**
+Sí. Entra a **Fundraising > Costos**: verás todos los costos de tu organización en una sola lista, con filtros por campaña, widget, tipo y fechas.
+
+**¿El Crowdfunding widget cambia la meta de mi campaña?**
+No. La meta y la fecha que pones en el Crowdfunding widget son solo del bloque. La **Meta de recaudación** de la campaña se edita en la campaña.
+
 **¿La campaña puede tener una moneda distinta?**
 No. La meta y los costos se registran siempre en la moneda de tu organización.
 
@@ -266,4 +312,4 @@ Por ahora solo está confirmado su uso en landings. Para correos automáticos us
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-28*
+*Última actualización: 2026-12-21*

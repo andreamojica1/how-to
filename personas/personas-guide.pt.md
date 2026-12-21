@@ -1,6 +1,6 @@
 # Guia de Personas (Pessoas)
 
-Depois de ler este guia, você vai saber o que é Personas, para que serve e como criar, filtrar, baixar, gerenciar e excluir seus contatos, além de usar tudo o que o perfil de cada pessoa oferece.
+Depois de ler este guia, você vai saber o que é Personas, para que serve e como criar, filtrar, baixar, gerenciar e excluir seus contatos, além de usar tudo o que o perfil de cada pessoa oferece, incluindo o histórico de alterações dos dados dela.
 
 *Módulo: Personas (Pessoas) · Menu: **Personas** · Público: equipes de captação, relacionamento com doadores e comunicação*
 
@@ -10,14 +10,15 @@ Depois de ler este guia, você vai saber o que é Personas, para que serve e com
 
 ## O que é Personas
 
-**Personas é a base de contatos da sua organização na AFRUS.** Ali está cada pessoa que se cadastrou, doou ou foi criada manualmente pela sua equipe, com seus dados, tags, consentimentos de comunicação (opt-in), transações, assinaturas, notas, lembretes e o histórico do que ela fez.
+**Personas é a base de contatos da sua organização na AFRUS.** Ali está cada pessoa que se cadastrou, doou ou foi criada manualmente pela sua equipe, com seus dados, tags, consentimentos de comunicação (opt-in), métodos de pagamento salvos, transações, assinaturas, notas, lembretes, o histórico do que ela fez e o histórico de alterações do perfil.
 
-Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total de personas**, **Activos**, **Suscriptores** e **Monto total** — total de pessoas, ativos, assinantes e valor total), uma busca, uma barra de datas, os botões "Crear persona" (Criar pessoa), "Acciones" (Ações) e "Ver procesos" (Ver processos), e a tabela de pessoas. Ao clicar no **ID** de uma pessoa, abre-se o perfil dela, com as abas **Contacto** (Contato), **Transacciones** (Transações), **Subscripciones** (Assinaturas), **Recordatorios** (Lembretes), **Notas** e **Eventos**.
+Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total de personas**, **Activos**, **Suscriptores** e **Monto total** — total de pessoas, ativos, assinantes e valor total), uma busca, uma barra de datas, os botões "Crear persona" (Criar pessoa), "Acciones" (Ações) e "Ver procesos" (Ver processos), e a tabela de pessoas. Ao clicar no **ID** de uma pessoa, abre-se o perfil dela, com as abas **Contacto** (Contato), **Transacciones** (Transações), **Subscripciones** (Assinaturas), **Recordatorios** (Lembretes), **Notas**, **Eventos** e **Historial** (Histórico).
 
 ## Para que serve
 
 - **Encontrar seus contatos.** Busque e filtre por tag, tipo, scoring, campanha, widget, UTM, se são contatáveis e datas.
 - **Conhecer cada pessoa.** Veja o perfil completo e o histórico de tudo o que ela fez.
+- **Saber quem mudou o quê.** Confira em **Historial** (Histórico) cada alteração nos dados da pessoa, com a data, quem fez e o valor anterior e o novo.
 - **Registrar e cobrar doações.** Registre doações manuais, cobre em um cartão salvo ou crie assinaturas pelo perfil.
 - **Respeitar as preferências.** Gerencie o consentimento de comunicação (opt-in) por canal.
 - **Falar diretamente com ela.** Envie um link de pagamento personalizado ou um e-mail.
@@ -28,6 +29,7 @@ Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total
 ## Antes de começar
 
 - **Permissões.** Para excluir pessoas, seu usuário precisa de permissão para editar pessoas.
+- **Contas Donación Segura (Doação Segura).** Se sua conta tem o perfil **Donación Segura**, em Personas você pode consultar a lista e os perfis e exportar, mas não pode criar, editar nem excluir pessoas, mudar tags, notas, lembretes ou opt-in, enviar mensagens, nem criar transações, assinaturas, links de pagamento ou reembolsos. Essas opções não aparecem na tela. As outras seções do menu mostram *"Disponible en la versión completa"* (Disponível na versão completa): para usá-las, clique em "Escríbenos" (Fale conosco) ou fale com seu CSM.
 
 ---
 
@@ -38,7 +40,7 @@ Ao entrar, você verá os **Indicadores globales** (Indicadores globais: **Total
 1. **Abra o formulário.** Em **Personas**, clique em "Crear persona" (Criar pessoa).
    ![Formulário Crear Persona com Información Básica, Más información, Etiquetas e Opt In](img/como-crear-una-persona-01.webp)
 
-2. **Preencha os dados.** O **Correo electrónico** (e-mail) é obrigatório e precisa ter formato válido; **Nombre** (nome) e **Apellido** (sobrenome) só aceitam letras. Você também pode preencher **Número de teléfono** (telefone), **Tipo de documento**, **Documento**, **Campaña** (campanha), **Widget**, data de nascimento, país, estado, cidade, CEP, fuso horário, endereço, empresa e **Etiquetas** (tags). Quanto mais dados você preencher, melhor poderá segmentar depois.
+2. **Preencha os dados.** O **Correo electrónico** (e-mail) é obrigatório e precisa ter formato válido; **Nombre** (nome) e **Apellido** (sobrenome) só aceitam letras. Você também pode preencher **Número de teléfono** (telefone), **Tipo de documento**, **Documento**, **Campaña** (campanha), **Widget**, data de nascimento, país, estado, cidade, CEP, fuso horário, endereço, empresa e **Etiquetas** (tags). Quanto mais dados você preencher, melhor poderá segmentar depois. **Tratamiento** (Tratamento), **Género** (Gênero) e **Sitio web** (Site) não estão neste formulário: preencha-os depois com "Editar" na aba **Contacto** do perfil.
 
 3. **Preencha os campos personalizados.** A seção **Información Personalizada** (Informação personalizada) mostra os campos próprios da sua organização.
 
@@ -61,7 +63,7 @@ Ao terminar, você verá *"Lead creado con éxito"* (Lead criado com sucesso) e 
 
 4. **Revise ou limpe os filtros.** Cada filtro ativo aparece como uma tag que você pode remover pelo X. Para limpar tudo, clique em "Restablecer" (Redefinir).
 
-Ao terminar, a tabela e o texto *"Total de personas que coinciden: N."* (Total de pessoas correspondentes: N.) são atualizados.
+Ao terminar, a tabela e o texto *"Total de personas que coinciden: N."* (Total de pessoas correspondentes: N.) são atualizados. Passe o mouse sobre o ícone de informação ao lado desse texto para ver se o total inclui ou não as pessoas não contactáveis.
 
 > **Importante:** ao abrir a lista, o período é **o mês atual**. Assim que você aplica um filtro ou uma busca, o período passa para **ALL** (todas as datas).
 
@@ -72,7 +74,7 @@ Ao terminar, a tabela e o texto *"Total de personas que coinciden: N."* (Total d
 
 1. **Filtre a lista.** Aplique os filtros, a busca e as datas de que precisa.
 
-2. **Escolha quais linhas exportar (opcional).** Marque as linhas que quiser. Se marcar a página inteira, aparece o link **Seleccionar las N personas de la base.** (Selecionar as N pessoas da base).
+2. **Escolha quais linhas exportar (opcional).** Marque as linhas que quiser. Se marcar a página inteira, aparece o link **Seleccionar las N personas de la base.** (Selecionar as N pessoas da base). O contador verde ao lado da paginação mostra quantas pessoas você selecionou: ele fica em 0 até você marcar linhas ou selecionar toda a base.
 
 3. **Abra a exportação.** Clique em "Acciones" (Ações) e escolha "Exportar".
    ![Janela Descargas com Fuente de datos e Tipo de archivo](img/como-descargar-un-grupo-de-personas-03.webp)
@@ -102,6 +104,24 @@ Ao terminar, você verá *"El proceso de exportacion ha comenzado, ten en cuenta
 4. **Abra um evento.** Clique nele para ver o detalhe: **ID del evento** (ID do evento), **Monto** (valor), **Score** e, se for uma mensagem, o modelo, o remetente e o destinatário, entre outros dados.
 
 5. **Atualize a lista se precisar.** O botão com o horário da última atualização recarrega os eventos.
+
+Os e-mails de um fluxo de trabalho aparecem com a etiqueta **Sequência**, o nome do fluxo e a etapa; os das sequências antigas, como **Sequência legada** (veja [Onde ver os envios de um fluxo no perfil da pessoa](../interacciones/flujos-de-trabajo-guide.pt.md#onde-ver-os-envios-de-um-fluxo-no-perfil-da-pessoa)).
+
+## Como ver o que mudou no perfil de uma pessoa
+
+Use quando quiser saber quem alterou um dado da pessoa (por exemplo, o e-mail ou o telefone), quando e qual era o valor anterior.
+
+1. **Abra o perfil.** Em **Personas**, clique no **ID** da pessoa.
+2. **Entre na aba Historial.** **Historial** (Histórico) é a última aba, depois de **Eventos**. Você verá a tabela *Historial de cambios* (Histórico de alterações).
+<!-- captura pendiente: como-ver-el-historial-de-cambios-de-una-persona-01 — pestaña Historial del perfil con la tabla Historial de cambios y varias filas (datos difuminados) -->
+3. **Leia cada linha.** Cada alteração mostra:
+   - **Fecha** (Data): o dia e a hora da alteração.
+   - **Modificado por** (Alterado por): o usuário que fez a alteração, ou **Sistema** se não foi alguém da sua equipe.
+   - **Campo:** o dado que mudou (por exemplo, **Correo electrónico** — e-mail, **Teléfono** — telefone, **Tratamiento** — tratamento, **Empresa**, **Campos personalizados**, **Estado del correo** — status do e-mail, ou **Etiquetas** — tags).
+   - **Antes** e **Después** (Depois): o valor anterior e o novo. Um valor vazio aparece como **(vacío)** (vazio), e os dados de sim ou não, como **Sí** ou **No**. Nas tags você verá **Etiqueta añadida** (Tag adicionada) ou **Etiqueta eliminada** (Tag removida).
+4. **Mude de página ou o número de linhas.** Com os controles abaixo da tabela, você pode ver 10, 25, 50 ou 100 alterações por página (25 por padrão).
+
+Se ainda não houver alterações, você verá *"Aún no hay cambios registrados"* (Ainda não há alterações registradas). Assim sua equipe pode conferir um dado alterado sem precisar perguntar quem mexeu nele.
 
 ## Como ativar ou desativar o opt-in
 
@@ -171,6 +191,20 @@ Você verá *"El recordatorio se ha creado correctamente"* (Lembrete criado com 
 
 Você verá *"La nota se ha creado correctamente"* (Nota criada com sucesso). A *"Lista de notas"* mostra **Responsable** (quem a criou), **Fecha**, **Categoría** e **Nota**; dá para filtrar por categoria, atualizar e excluir notas.
 
+## O que você vê na aba Contacto
+
+A aba **Contacto** (Contato) reúne os dados da pessoa. Além dos dados de sempre, você verá:
+
+- **Em Información Básica** (Informação Básica): **Tratamiento** (Tratamento: **Sr.**, **Sra.** ou **Sres.** — Sr., Sra., Srs.) e **Género** (Gênero: **Masculino** ou **Femenino** — Masculino, Feminino). Eles são escolhidos em "Editar".
+- **Em Más información** (Mais informação): **Empresa** e **Sitio web** (Site), com "-" se estiverem vazios, e **Estado del lead** (Status do lead), que mostra o status da pessoa em cor. Passe o mouse por cima para ver o que significa (veja "Dados e status").
+- **Métodos de pago** (Métodos de pagamento): cada cartão salvo da pessoa aparece como um painel com o logo e o nome da bandeira e os últimos 4 dígitos. Abra-o para ver **Número de tarjeta** (Número do cartão), **Fecha de vencimiento** (Data de validade) e **Pasarela de pago** (Gateway de pagamento). Se a bandeira não for reconhecida, você verá **No especificado** (Não especificado). Só aparecem os cartões que o gateway tem salvos e que podem ser usados de novo; se não houver nenhum, você verá *"No hay métodos de pago registrados"* (Nenhum método de pagamento registrado).
+<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-01 — pestaña Contacto con Información Básica (Tratamiento, Género) y Más información (Empresa, Sitio web, Estado del lead con su explicación al pasar el ratón) -->
+<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-02 — tarjeta Métodos de pago con un panel abierto (Número de tarjeta, Fecha de vencimiento, Pasarela de pago) -->
+
+Se a sua organização tem Compliance, você verá o cartão **Compliance** no cabeçalho do perfil e, nesta aba, o cartão **Verificação do doador** com o botão "Verificar doador" (veja [Como verificar uma pessoa pelo perfil](../follow-up/compliance-guide.pt.md#como-verificar-uma-pessoa-pelo-perfil)).
+
+Se, ao salvar as alterações em "Editar", você vir *"Este correo ya está en uso por otro contacto"* (Este e-mail já está em uso por outro contato), esse e-mail já pertence a outra pessoa da sua base: procure-a na lista antes de continuar.
+
 ## Onde ver as informações dos campos personalizados
 
 - **No perfil:** aba **Contacto**, cartão **Más información** (Mais informações), seção **Información Personalizada** (Informação personalizada). Cada campo aparece com seu valor, ou com "-" se estiver vazio. A seção só aparece se a pessoa tiver algum campo personalizado.
@@ -212,7 +246,7 @@ Ao terminar, você verá *"¡Link de pago creado con éxito!"* (Link de pagament
    - **Manual** (*"Pagos en efectivo, consignación, billetera o cheque"*: dinheiro, depósito, carteira ou cheque): registra um pagamento que você já recebeu fora da AFRUS.
 
 3. **Preencha os dados.**
-   - Em **Electrónica**: **Método de pago** (forma de pagamento — o cartão usado mais recentemente aparece primeiro, marcado **Usado recientemente**), **Monto** (valor), **Moneda** (moeda), **Campaña** e **Widget**.
+   - Em **Electrónica**: **Método de pago** (forma de pagamento — o cartão usado mais recentemente aparece primeiro, marcado **Usado recientemente**), **Monto** (valor), **Moneda** (moeda), **Campaña** e **Widget**. Os cartões salvos na AvalPay ou na CardNet aparecem em **Métodos de pago** do perfil, mas não são oferecidos aqui para cobrar.
    - Em **Manual**: **Método de pago** (**Efectivo** — dinheiro, **Cheque**, **Transferencia** — transferência, ou **Billetera digital** — carteira digital), **Monto**, **Moneda**, **Referencia (Opcional)**, **Fecha de transacción** (data da transação), **Fecha de registro en afrus** (data de registro na AFRUS), **Campaña** e **Widget**. Se o widget for de produtos, você escolhe produtos e quantidades e o valor é calculado automaticamente.
    - O **Widget** é escolhido depois da **Campaña**.
 
@@ -226,7 +260,7 @@ Você verá *"La transacción se ha creado correctamente"* (Transação criada c
 
 1. **Abra a janela.** No perfil, clique em "Nueva suscripción" (Nova assinatura); abre-se a janela *"Nueva subscripcion"*.
 
-2. **Escolha a forma de pagamento e o valor.** Em **Metodo de pago**, escolha um cartão salvo da pessoa ou outro meio configurado, e digite o **Monto** (obrigatório, maior que 0).
+2. **Escolha a forma de pagamento e o valor.** Em **Metodo de pago**, escolha um cartão salvo da pessoa ou outro meio configurado, e digite o **Monto** (obrigatório, maior que 0). Os cartões salvos na AvalPay ou na CardNet não são oferecidos aqui.
 
 3. **Escolha o dia da cobrança, se aparecer.** Se o cartão usa o motor de recorrência da AFRUS, escolha **Fecha automática (recomendada)** (data automática, recomendada), **Fecha de creación de la suscripción** (data de criação da assinatura) ou **Fecha de cobro** (data de cobrança: um dia de 1 a 28).
 
@@ -262,13 +296,13 @@ Use quando uma pessoa quer fazer uma doação única com Pix ou boleto e pede di
    ![Lista Método de pago com um cartão salvo, Pix e Boleto Bancario](img/como-crear-un-pix-o-boleto-puntual-04.webp)
 
 5. **Preencha os dados.** **Monto** (Valor), **Campaña** (Campanha) e **Widget** são obrigatórios; a moeda é BRL.
-   - **Se escolheu Pix:** se sua organização tem dois gateways de Pix, escolha um em **Pasarela de Pix** (Gateway do Pix); com um só, ele é usado direto. Em **Expira en** (Expira em) você pode deixar **Predeterminado de la organización** (Padrão da organização) ou escolher outro prazo. Clique em "Generar Pix" (Gerar Pix).
+   - **Se escolheu Pix:** se sua organização tem dois gateways de Pix, escolha um em **Pasarela de Pix** (Gateway do Pix); com um só, ele é usado direto. Em **Expira en** (Expira em) você pode deixar **Predeterminado de la organización** (Padrão da organização) ou escolher **1 hora**, **6 horas**, **24 horas**, **3 días** ou **7 días** (1 hora, 6 horas, 24 horas, 3 dias, 7 dias); o vencimento aparece no horário de São Paulo. Clique em "Generar Pix" (Gerar Pix).
    ![Formulário de Pix com Pasarela de Pix, Expira en e o botão Generar Pix](img/como-crear-un-pix-o-boleto-puntual-05.webp)
    - **Se escolheu boleto:** confira o **Vencimiento** (Vencimento; por padrão, hoje + 3 dias) e clique em "Generar boleto y enviar" (Gerar boleto e enviar).
    ![Formulário de Boleto bancario com Vencimiento e o botão Generar boleto y enviar](img/como-crear-un-pix-o-boleto-puntual-06.webp)
 
 Ao terminar:
-- **Pix:** você verá a chave Pix copia e cola com a validade, e poderá copiá-la ou enviá-la ao doador. A doação aparece como um Pix pendente nas **Transacciones** da pessoa e é marcada como paga sozinha quando o gateway confirma o pagamento.
+- **Pix:** você verá a chave Pix copia e cola com a validade, e poderá copiá-la com "Copiar clave" (Copiar chave) ou enviá-la com "Enviar al donante" (Enviar ao doador). Ao enviar, você escolhe o **Canal**: **Email** (a AFRUS escreve o e-mail no idioma do doador e adiciona a chave) ou **WhatsApp**, se sua organização tem o WhatsApp Business conectado e pelo menos um modelo aprovado pela Meta sem cabeçalho de imagem, vídeo ou documento. Com WhatsApp você escolhe a **Plantilla** (Modelo), preenche cada variável (o botão "Usar código Pix" coloca a chave), confere a **Vista previa** (Pré-visualização) e envia. A doação aparece como um Pix pendente nas **Transacciones** da pessoa e é marcada como paga sozinha quando o gateway confirma o pagamento.
 - **Boleto:** a pessoa recebe o boleto por e-mail com a resposta automática **Boleto: envío del boleto**. Você verá a linha digitável, o PDF e a opção de reenviar o e-mail.
 
 > **Dá para desfazer?** Não pela AFRUS. Se não for pago, o Pix vence no prazo e o boleto é cancelado 3 dias depois do vencimento.
@@ -289,6 +323,8 @@ Ao terminar:
 3. **Envie.** Clique em "Enviar". A janela informa se o e-mail ficou na fila, se não foi enviado (com o motivo) ou se falhou.
 
 Ao terminar, cada envio fica registrado na aba **Eventos** da pessoa.
+
+> **Atenção:** pelo perfil, esta mensagem é enviada só por e-mail. O WhatsApp só está disponível para enviar a chave de um Pix pendente com "Enviar al donante", usando um modelo aprovado pela Meta (veja "Como criar um Pix ou boleto avulso pelo perfil de uma pessoa" e, no guia de Transações, "Como reenviar a chave Pix de uma doação pendente").
 
 > **Atenção:** a mensagem só é enviada se a pessoa aceitou o canal e pode ser contatada. Motivos comuns para não ser enviada: sem e-mail, o e-mail voltou (bounce) ou a pessoa pediu para não receber e-mails. Se a janela disser que o envio não pôde ser confirmado, confira **Eventos** antes de enviar de novo.
 
@@ -315,10 +351,27 @@ Ao terminar, a doação única passa a ser a cobrança desse mês. A cobrança p
 | Dado | Valores |
 |---|---|
 | **Tipo** | **Lead**, **Activo** (Ativo), **Recurrente** (Recorrente) |
+| **Estado del lead** (Status do lead) | **Lead**, **Donante** (Doador), **Recurrente** (Recorrente), **Abandonado**, **Comprador**, **Inactivo** (Inativo), **Permanente**, **Bloqueado**, **Anónimo** (Anônimo), **Fraude**, **Rechazado** (Rejeitado) |
 | Status do e-mail | **No verificado** (Não verificado), **Verificado**, **Soft Bounce**, **Hard Bounce**, **Opt Out**, **Deshabilitado** (Desativado) |
 | Colunas da lista | **ID**, **Nombre**, **Correo electrónico**, **Fecha**, **Tipo**, **Scoring**, **Total de transacciones ($)**, **Campaña**, **Widget de origen**, **UTM Campaign de origen**, **Tags** |
 
 > **O que significa cada tipo:** **Lead** é uma pessoa sem nenhuma transação; **Activo** (Ativo) é uma pessoa com pelo menos uma transação; e **Recurrente** (Recorrente) é uma pessoa com uma assinatura.
+
+**Tipo** e **Estado del lead** são dados diferentes: **Tipo** é a etiqueta do cabeçalho do perfil e o filtro da lista; **Estado del lead** aparece em **Más información** na aba **Contacto**. Ao passar o mouse pelo status, a AFRUS explica o que ele significa:
+
+| Estado del lead | O que significa |
+|---|---|
+| **Lead** | Cadastrou-se, mas ainda não fez nenhuma doação |
+| **Donante** (Doador) | Fez pelo menos uma doação |
+| **Recurrente** (Recorrente) | Tem uma assinatura de doação recorrente ativa |
+| **Abandonado** | Começou uma doação, mas não a concluiu |
+| **Comprador** | Concluiu uma compra |
+| **Inactivo** (Inativo) | Não está mais ativo nem interagindo |
+| **Permanente** | Doador de longa data com atividade constante |
+| **Bloqueado** | A conta foi bloqueada |
+| **Anónimo** (Anônimo) | Doou de forma anônima, sem dados de identificação |
+| **Fraude** | Marcado por atividade fraudulenta |
+| **Rechazado** (Rejeitado) | O cadastro ou a doação foi rejeitado |
 
 Se o e-mail voltou, o perfil mostra *"Tiene Hard Bounce"* ou *"Tiene Soft Bounce"*. Se a pessoa foi marcada como spam, o perfil mostra *"Esta persona fue marcada como spam y está oculta de listas, segmentos, exportaciones y envíos."* (Esta pessoa foi marcada como spam e está oculta de listas, segmentos, exportações e envios.) com o botão "No es spam" (Não é spam).
 
@@ -349,6 +402,18 @@ Pix e boleto só se aplicam a organizações no Brasil. Além disso, seu usuári
 **Onde vejo o que foi enviado para uma pessoa?**
 Na aba **Eventos** do perfil dela.
 
+**Posso ver quem mudou o e-mail de uma pessoa?**
+Sim. Na aba **Historial** (Histórico) do perfil você verá a data, quem fez a alteração e o e-mail anterior e o novo.
+
+**Posso enviar um WhatsApp para uma pessoa pelo perfil?**
+Só para enviar a chave de um Pix pendente, com "Enviar al donante" e um modelo aprovado pela Meta. "Mensaje por email" só envia e-mails.
+
+**Por que não consigo criar nem editar pessoas?**
+Se sua conta tem o perfil **Donación Segura** (Doação Segura), em Personas você só pode consultar e exportar. Se precisar de mais, fale com seu CSM. Se não for o seu caso, peça ao administrador da sua organização que revise as permissões do seu usuário.
+
+**Por que não vejo um cartão da pessoa ao cobrar em "Nueva transacción"?**
+Os cartões salvos na AvalPay ou na CardNet aparecem em **Métodos de pago**, mas não podem ser usados para cobrar pelo perfil.
+
 **Posso recuperar uma pessoa que excluí?**
 Não. A exclusão é permanente e inclui eventos, transações e assinaturas.
 
@@ -356,4 +421,4 @@ Não. A exclusão é permanente e inclui eventos, transações e assinaturas.
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-12-02*
+*Última atualização: 2026-12-21*

@@ -15,6 +15,8 @@ También disponible en [inglés](./segmentos-basico-guide.en.md) y [portugués](
 - Cómo crear un segmento y cómo cambiar un segmento guardado
 - Cómo crear una etiqueta y qué hacer después de segmentar
 - Para qué sirve cada acción: Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar
+- Cómo generar Pix o boleto para un segmento (solo organizaciones en Brasil): Pix, boleto Pagar.me o donación mensual con Pix Automático o boleto, y cada persona con su propio monto
+- Cómo generar el archivo de remesa bancaria (CNAB) (solo organizaciones en Brasil)
 
 ### [Guía de Tags](./tags-guide.md)
 
@@ -29,10 +31,12 @@ También disponible en [inglés](./tags-guide.en.md) y [portugués](./tags-guide
 
 También disponible en [inglés](./importaciones-guide.en.md) y [portugués](./importaciones-guide.pt.md).
 
-- Qué son las importaciones y para qué sirven
-- Cómo importar un archivo de contactos (Leads) o de donaciones (Transacciones)
-- Qué tener en cuenta al importar
-- Resultados de una importación y qué hacer si hay errores
+- Qué son las importaciones y para qué sirven (Personas, Transacciones únicas, Suscripciones y Cargos de una suscripción)
+- Cómo importar personas o transacciones con el asistente de 5 pasos (versión nueva, se activa por organización)
+- Cómo importar suscripciones y sus cargos (solo como registro: AFRUS nunca las cobra)
+- Cómo corregir filas con error, ver el historial y el detalle, y deshacer una importación (hasta 7 días)
+- Estados y motivos de error frecuentes
+- Versión anterior: cómo importar Leads o Transacciones, qué tener en cuenta y resultados
 
 ### [Guía de Descargas](./descargas-guide.md)
 
@@ -46,10 +50,11 @@ También disponible en [inglés](./descargas-guide.en.md) y [portugués](./desca
 
 También disponible en [inglés](./reporte-general-guide.en.md) y [portugués](./reporte-general-guide.pt.md).
 
-- Qué es el Reporte general y para qué sirve
+- Qué es el Reporte general y para qué sirve (abre en el mes en curso)
 - Cómo analizar sus 5 zonas y las tablas por origen
+- Qué significa cada indicador (las explicaciones que ves al pasar el ratón)
 - Para qué son los filtros Presets, Año y Mes
-- Qué descarga el botón Descargar
+- Cómo descargar el reporte en CSV o Excel (XLSX)
 
 ## Audiencia
 
@@ -57,4 +62,4 @@ También disponible en [inglés](./reporte-general-guide.en.md) y [portugués](.
 
 ---
 
-*Última actualización: 2026-12-02*
+*Última actualización: 2026-12-21*

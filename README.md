@@ -32,7 +32,7 @@ La lista de todos los pagos de tu organización, con sus acciones de reembolso, 
 
 ### [Suscripciones](./suscripciones/)
 
-La lista de las donaciones recurrentes de tu organización.
+La lista de las donaciones recurrentes de tu organización, con sus indicadores, informes y la recuperación de cobros fallidos.
 
 - [Guía de Suscripciones](./suscripciones/suscripciones-guide.md)
 
@@ -44,11 +44,12 @@ Envíos masivos con plantillas aprobadas por Meta y respuesta a tus contactos de
 
 ### [Follow up](./follow-up/)
 
-Todo lo que necesita atención de tu equipo después de una donación (cobros recurrentes con problemas, donaciones sin completar, fraude, spam, links de pago y boletos Itaú).
+Todo lo que necesita atención de tu equipo después de una donación (cobros recurrentes con problemas, donaciones sin completar, fraude, verificación de donantes, spam, links de pago y boletos Itaú).
 
 - [Guía de Tareas de suscripciones](./follow-up/tareas-de-suscripciones-guide.md)
 - [Guía de Transacciones abandonadas](./follow-up/transacciones-abandonadas-guide.md)
 - [Guía de Radar - monitor de fraude](./follow-up/radar-monitor-de-fraude-guide.md)
+- [Guía de Compliance](./follow-up/compliance-guide.md)
 - [Guía de Leads spam](./follow-up/leads-spam-guide.md)
 - [Guía de Links de pago](./follow-up/links-de-pago-guide.md)
 - [Guía de Boleto Itaú](./follow-up/boleto-itau-guide.md)
@@ -56,7 +57,7 @@ Todo lo que necesita atención de tu equipo después de una donación (cobros re
 
 ### [Campañas](./campanas/)
 
-Agrupa las donaciones y registros de tus widgets bajo un objetivo de recaudación y mide sus resultados.
+Agrupa las donaciones y registros de tus widgets bajo un objetivo de recaudación, registra sus costos y mide sus resultados.
 
 - [Guía de Campañas](./campanas/campanas-guide.md)
 
@@ -126,30 +127,33 @@ Las herramientas de inteligencia artificial de AFRUS: entrenamiento, envíos, ch
 
 ### [Interacciones](./interacciones/)
 
-Los correos automáticos, los envíos masivos y las plantillas de tu organización.
+Los correos automáticos, los envíos masivos, los flujos de trabajo y las plantillas de tu organización.
 
 - [Guía de Autoresponders](./interacciones/autoresponders-guide.md)
 - [Guía de Blast](./interacciones/blast-guide.md)
 - [Guía de Plantillas AFRUS](./interacciones/plantillas-afrus-guide.md)
+- [Guía de Flujos de trabajo](./interacciones/flujos-de-trabajo-guide.md)
 
 ### [Trackers](./trackers/)
 
 Las pantallas para revisar qué está procesando AFRUS y qué se envió.
 
 - [Guía de Procesos en ejecucion](./trackers/procesos-en-ejecucion-guide.md)
+- [Guía de Pix y boletos Pagar.me](./trackers/pix-y-boletos-guide.md)
 - [Guía de Logs de interacciones](./trackers/logs-de-interacciones-guide.md)
 - [Guía de Logs de analytics](./trackers/logs-de-analytics-guide.md)
 - [Guía de Monitor de interacciones](./trackers/monitor-de-interacciones-guide.md)
 
 ### [Configuración](./configuracion/)
 
-Los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo, cobros recurrentes, captadores F2F, identificación de personas y llaves de API.
+Los ajustes de tu organización: pasarelas de pago, moneda, campos personalizados, correo, cobros recurrentes, correos de servicio, captadores F2F, identificación de personas y llaves de API.
 
 - [Guía de Pasarelas de pago](./configuracion/pasarelas-de-pago-guide.md)
 - [Guía de Moneda de la organización](./configuracion/moneda-de-organizacion-guide.md)
 - [Guía de Campos personalizados](./configuracion/campos-personalizados-guide.md)
 - [Guía de Automatización Onboarding](./configuracion/automatizacion-onboarding-guide.md)
 - [Guía de Servicio de recurrencia](./configuracion/servicio-de-recurrencia-guide.md)
+- [Guía de Correos de servicio](./configuracion/correos-de-servicio-guide.md)
 - [Guía de Captadores (F2F)](./configuracion/captadores-f2f-guide.md)
 - [Guía de Identificación de personas](./configuracion/identificacion-de-personas-guide.md)
 - [Guía de Acceso API](./configuracion/acceso-api-guide.md)
@@ -162,4 +166,4 @@ Las transferencias que AFRUS le hace a tu organización con el dinero de tus don
 
 ---
 
-*Última actualización del índice: 2026-12-02*
+*Última actualización del índice: 2026-12-21*

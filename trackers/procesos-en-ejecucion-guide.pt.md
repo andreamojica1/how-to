@@ -14,14 +14,15 @@ Com este guia, você vai saber se uma ação que fez sobre muitas pessoas de uma
 
 Quando você faz algo com muitas pessoas de uma vez, a AFRUS não faz tudo em um segundo: ela vai pessoa por pessoa, em segundo plano, enquanto você continua trabalhando. Esta tela mostra em que ponto está cada uma dessas ações.
 
-Aparecem aqui quatro ações:
+Aparecem aqui estas ações:
 
 - **Colocar uma etiqueta** em um grupo de pessoas.
 - **Excluir** um grupo de pessoas.
 - **Mudar a permissão de comunicação** (opt-in) de um grupo.
-- **Inscrever** um grupo de pessoas em um fluxo de trabalho.
+- **Verificar os doadores** de várias transações de uma vez em listas AML, se a sua organização tem o módulo Compliance (veja o [guia de Compliance](../follow-up/compliance-guide.pt.md)).
+- **Inscrever** um grupo de pessoas em um fluxo de trabalho. Hoje esta não é uma ação que a sua equipe inicia pelo console: as pessoas entram nos fluxos pelos gatilhos (veja o [guia de Fluxos de trabalho](../interacciones/flujos-de-trabajo-guide.pt.md)). Se você vir um processo deste tipo, basta acompanhar o andamento.
 
-Importações, downloads e envios de e-mail não aparecem aqui.
+Importações, downloads e envios de e-mail não aparecem aqui. Também não aparecem as cobranças por Pix ou boleto Pagar.me de um segmento nem os lotes do Boleto Itaú: cada um tem o seu tracker em **Trackers** (veja o [guia de Pix e boletos Pagar.me](./pix-y-boletos-guide.pt.md) e o [guia do Boleto Itaú](../follow-up/boleto-itau-guide.pt.md)).
 
 ## Para que serve
 
@@ -60,14 +61,15 @@ Importações, downloads e envios de e-mail não aparecem aqui.
 | **Actualizado en** (Atualizado em) | A última vez que avançou |
 | **Tipo** | Qual ação é (veja a tabela abaixo) |
 
-**A coluna Tipo** mostra um nome em inglês:
+**A coluna Tipo** mostra quase todos os tipos com um nome em inglês; a verificação de doadores aparece traduzida:
 
 | Tipo | Qual ação |
 |---|---|
 | `tag` | Colocar uma etiqueta em um grupo |
 | `delete` | Excluir um grupo de pessoas |
 | `opt-in` | Mudar a permissão de comunicação de um grupo |
-| `workflow_enroll` | Inscrever um grupo em um fluxo de trabalho |
+| `workflow_enroll` | Inscrição de um grupo em um fluxo de trabalho (não é iniciada pela sua equipe no console) |
+| **Verificação de doadores** | Verificar em listas AML os doadores de várias transações (só com Compliance) |
 
 > **Dica:** se o horário de **Actualizado en** não muda por muito tempo, o processo parou.
 
@@ -78,7 +80,7 @@ Quando termina de colocar uma etiqueta, a AFRUS também deixa um aviso nas suas 
 Se, depois de recarregar, **Finalizado** continua em "No" e **Total de leads procesados** não avança, o processo parou. Esta tela não tem botão para tentar de novo.
 
 - **Se era uma etiqueta:** coloque-a de novo no mesmo grupo. Quem já tem a etiqueta não fica duplicado.
-- **Se era uma exclusão, uma mudança de permissão ou uma inscrição em fluxo:** anote o **ID** do processo e fale com o suporte da AFRUS.
+- **Se era uma exclusão, uma mudança de permissão, uma verificação de doadores ou uma inscrição em fluxo:** anote o **ID** do processo e fale com o suporte da AFRUS.
 
 ---
 
@@ -88,10 +90,13 @@ Se, depois de recarregar, **Finalizado** continua em "No" e **Total de leads pro
 Não. Recarregue para ver o andamento.
 
 **Por que não vejo minha importação aqui?**
-Porque as importações não aparecem nesta tela. Esta lista mostra só etiquetas, exclusões, mudanças de permissão e inscrições em fluxos.
+Porque as importações não aparecem nesta tela. Esta lista mostra só etiquetas, exclusões, mudanças de permissão, verificações de doadores e inscrições em fluxos.
+
+**Onde vejo meus Pix, boletos ou remessas?**
+Nos seus próprios trackers: **Trackers > Pix**, **Trackers > Boletos Pagar.me** e **Trackers > Pix Automático** (só organizações do Brasil) para as cobranças de um segmento, e **Trackers > Boletos Itaú** para os lotes do Boleto Itaú.
 
 ---
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-21*

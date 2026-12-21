@@ -14,7 +14,7 @@ Resumen: Aprende qué es una campaña en AFRUS: el lugar donde agrupas las donac
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirve-una-campana, como-vincular-un-widget-con-una-campana, como-vincular-una-pagina-de-agradecimiento-a-una-campana, que-es-el-crowdfunding-widget, que-es-el-componente-donantes, como-usar-el-centro-de-costos-de-una-campana, como-usar-analytics-de-campanas, como-usar-kpi-merge-tags
+Relacionados: para-que-sirve-una-campana, como-vincular-un-widget-con-una-campana, como-vincular-una-pagina-de-agradecimiento-a-una-campana, que-es-el-crowdfunding-widget, que-es-el-componente-donantes, como-usar-el-centro-de-costos-de-una-campana, como-registrar-y-revisar-los-costos-de-todas-tus-campanas, como-usar-analytics-de-campanas, como-usar-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p><strong>Una campaña agrupa las donaciones y los registros que entran por uno o varios widgets bajo un mismo objetivo de recaudación.</strong> Tiene un nombre interno, un nombre público, una descripción, una meta en la moneda de tu organización y un estado (activa o inactiva).</p>
 <h2>Dónde la encuentras</h2>
@@ -47,7 +47,7 @@ Resumen: Aprende para qué sirve una campaña: seguir tu meta, medir la conversi
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-es-una-campana, como-vincular-un-widget-con-una-campana, como-usar-analytics-de-campanas, que-es-el-crowdfunding-widget
+Relacionados: que-es-una-campana, como-vincular-un-widget-con-una-campana, como-usar-analytics-de-campanas, como-registrar-y-revisar-los-costos-de-todas-tus-campanas
 --- CUERPO (HTML) ---
 <p>Con una campaña puedes:</p>
 <ul>
@@ -55,6 +55,7 @@ Relacionados: que-es-una-campana, como-vincular-un-widget-con-una-campana, como-
 <li><strong>Medir la conversión de tus widgets.</strong> La <strong>Tasa de conversión</strong> compara donaciones y registros con las veces que se mostraron los widgets de la campaña.</li>
 <li><strong>Usar una página de agradecimiento común</strong> para todos los widgets de la campaña que la usen.</li>
 <li><strong>Medir la rentabilidad.</strong> Registras los costos y ves ROI, costo por transacción, costo por donante recurrente, Lifetime Value y más en el Dashboard de Analytics.</li>
+<li><strong>Ver todos tus costos juntos</strong> en <strong>Fundraising &gt; Costos</strong>, con filtros por campaña, widget, tipo y fechas.</li>
 <li><strong>Mostrar tu campaña en tu web</strong> con el <strong>Crowdfunding widget</strong> (progreso hacia la meta) y el <strong>Componente donantes</strong> (lista de personas que donaron).</li>
 <li><strong>Contar el impacto en cifras</strong> con los <strong>KPI Merge Tags</strong>, que insertan cifras calculadas en correos automáticos o landings.</li>
 </ul>
@@ -84,7 +85,7 @@ Relacionados: que-es-una-campana, como-vincular-una-pagina-de-agradecimiento-a-u
 <li><strong>Elige la campaña.</strong> En el panel <strong>Renderización</strong>, en <strong>Elige tus campañas</strong>, selecciona una o varias campañas.</li>
 <li><strong>Guarda los cambios del widget.</strong></li>
 </ol>
-<p>Al terminar, el widget aparece en la tabla <strong>Widgets de la campaña</strong> del detalle de la campaña. Si eliges más de una campaña, el donante verá un desplegable <strong>Elige tu campaña</strong> en el formulario, con la primera ya elegida.</p>
+<p>Al terminar, el widget aparece en la tabla <strong>Widgets de la campaña</strong> del detalle de la campaña; pulsa el <strong>ID</strong> de un widget en esa tabla para abrir su dashboard. Si eliges más de una campaña, el donante verá un desplegable <strong>Elige tu campaña</strong> en el formulario, con la primera ya elegida.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Por qué no veo mi campaña en el editor?</strong> Porque está inactiva. Enciende <strong>Campaña activa</strong> en el detalle de la campaña.</p>
 <p><strong>¿Se puede deshacer?</strong> Sí. Quita la campaña en <strong>Elige tus campañas</strong> y guarda.</p>
@@ -142,11 +143,12 @@ Relacionados: que-es-una-campana, que-es-el-componente-donantes, para-que-sirve-
 <li><strong>Abre el configurador.</strong> En <strong>Fundraising &gt; Campañas</strong>, menú de tres puntos de la fila, <strong>Crowdfunding widget</strong>.</li>
 <li><strong>Configura la meta</strong> en la pestaña <strong>Configuración</strong>.</li>
 <li><strong>Ajusta el diseño</strong> en <strong>Estilos</strong>: <strong>Tipografía</strong>, <strong>Tamaño de tipografía</strong> y <strong>Color primario</strong>.</li>
-<li><strong>Pulsa "Guardar".</strong> Cada guardado crea una versión nueva, que puedes elegir en <strong>Versiones</strong>.</li>
+<li><strong>Pulsa "Guardar".</strong> Verás <em>"Configuración guardada"</em> (o <em>"No se pudo guardar la configuración"</em> si algo falla). Cada guardado crea una versión nueva, que puedes elegir en <strong>Versiones</strong>; con meta <strong>Fija</strong>, la moneda elegida queda guardada en la versión.</li>
 <li><strong>Pulsa "Copiar código de inserción"</strong> y pégalo en el HTML de tu sitio.</li>
 </ol>
 <h2>Preguntas frecuentes</h2>
 <p><strong>Cambié el diseño y mi web no cambió, ¿por qué?</strong> La tipografía, el tamaño, el color y el idioma van dentro del código. Después de guardar, copia y pega el código de nuevo.</p>
+<p><strong>¿El Crowdfunding widget cambia la meta de mi campaña?</strong> No. La meta y la fecha que escribes aquí son solo del bloque; no cambian la <strong>Meta de recaudación</strong> de la campaña.</p>
 === FIN ===
 ```
 
@@ -166,8 +168,8 @@ Relacionados: que-es-una-campana, que-es-el-crowdfunding-widget, para-que-sirve-
 <h2>Paso a paso</h2>
 <ol>
 <li><strong>Abre el configurador.</strong> En <strong>Fundraising &gt; Campañas</strong>, menú de tres puntos de la fila, <strong>Componente donantes</strong>.</li>
-<li><strong>Personalízalo.</strong> Configura <strong>Título</strong>, <strong>Tipografía</strong>, <strong>Color primario</strong>, el tema <strong>Light</strong> o <strong>Dark</strong> y el interruptor <strong>Activo</strong> / <strong>Inactivo</strong>. La vista previa usa nombres de ejemplo.</li>
-<li><strong>Pulsa "Guardar"</strong> (o "Actualizar" si ya existía).</li>
+<li><strong>Personalízalo.</strong> Configura <strong>Título</strong>, <strong>Tipografía</strong>, <strong>Color primario</strong>, el tema <strong>Claro</strong> u <strong>Oscuro</strong> y el interruptor <strong>Activo</strong> / <strong>Inactivo</strong>. La vista previa usa nombres de ejemplo.</li>
+<li><strong>Pulsa "Guardar"</strong> (o "Actualizar" si ya existía). Verás <em>"Configuración guardada exitosamente"</em> o <em>"Configuración actualizada exitosamente"</em>.</li>
 <li><strong>Copia el código de inserción</strong> y pégalo en tu web.</li>
 </ol>
 <h2>Preguntas frecuentes</h2>
@@ -186,7 +188,7 @@ Resumen: Aprende a registrar los costos de tu campaña en la pestaña Costos par
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-es-una-campana, como-usar-analytics-de-campanas, como-usar-kpi-merge-tags
+Relacionados: que-es-una-campana, como-registrar-y-revisar-los-costos-de-todas-tus-campanas, como-usar-analytics-de-campanas, como-usar-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p>El centro de costos es la pestaña <strong>Costos</strong> de la campaña. Sirve para saber cuánto invertiste, para que AFRUS calcule indicadores como Resultado, ROI o costo por transacción, y para activar el Dashboard de Analytics: "Ver Analytics" solo se habilita cuando hay al menos un costo.</p>
 <h2>Paso a paso</h2>
@@ -200,6 +202,39 @@ Relacionados: que-es-una-campana, como-usar-analytics-de-campanas, como-usar-kpi
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Puedo registrar decimales?</strong> El valor se guarda sin decimales, así que registra montos redondeados. Los costos van siempre en la moneda de tu organización.</p>
 <p><strong>¿Se puede deshacer?</strong> Puedes editar un costo. Eliminarlo pide confirmación y no se puede deshacer.</p>
+<p><strong>¿Puedo ver los costos de todas mis campañas juntos?</strong> Sí, en <strong>Fundraising &gt; Costos</strong>.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo registrar y revisar los costos de todas tus campañas
+Slug: como-registrar-y-revisar-los-costos-de-todas-tus-campanas
+Categoría: Campañas
+Resumen: Aprende a ver, filtrar y registrar en Fundraising > Costos los costos de todas tus campañas en un solo lugar.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-una-campana, como-usar-el-centro-de-costos-de-una-campana, como-usar-analytics-de-campanas
+--- CUERPO (HTML) ---
+<p><strong>Fundraising &gt; Costos</strong> reúne en una sola lista los costos de todas las campañas de tu organización, con filtros y totales. Desde aquí también puedes agregar, editar y eliminar costos sin entrar a cada campaña.</p>
+<h2>Antes de empezar</h2>
+<ul><li><strong>Permiso:</strong> tu rol necesita el mismo permiso que para ver campañas.</li></ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la sección.</strong> Entra a <strong>Fundraising &gt; Costos</strong>.</li>
+<li><strong>Elige el periodo.</strong> Usa la barra de fechas (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> o <strong>PERSONALIZADO</strong>). Por defecto está en <strong>ALL</strong>: todos los costos.</li>
+<li><strong>Filtra la lista</strong> por <strong>Campaña</strong>, <strong>Widget</strong> o <strong>Tipo</strong>. "Reset" quita los filtros.</li>
+<li><strong>Lee los totales.</strong> <strong>Total</strong> suma los costos del periodo y los filtros; <strong>Gasto promedio por campaña</strong> divide ese total entre las campañas que tienen costos. Siempre en la moneda de tu organización.</li>
+<li><strong>Revisa el detalle</strong> en <strong>Lista de costos</strong>: <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong>, <strong>Tipo</strong>, <strong>Fecha</strong> y <strong>Nota</strong>. Pulsa la campaña para abrir su detalle, o el widget para abrir su dashboard.</li>
+<li><strong>Agrega un costo.</strong> Pulsa "Agregar costo", elige la <strong>Campaña</strong> y completa <strong>Costo</strong> (mayor que 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong>, <strong>Widget</strong> (opcional, solo de esa campaña) y <strong>Nota</strong> (opcional). Pulsa "Agregar".</li>
+<li><strong>Edita o elimina</strong> un costo con los iconos de la fila. Eliminar pide confirmación.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Por qué veo costos de una campaña con la etiqueta Eliminada?</strong> Son costos de campañas que ya eliminaste. Siguen en la lista, pero esas campañas no se pueden abrir.</p>
+<p><strong>¿Puedo registrar decimales?</strong> No. El valor se guarda sin decimales, como en la pestaña <strong>Costos</strong> de la campaña.</p>
+<p><strong>¿Se puede deshacer?</strong> Puedes editar un costo en cualquier momento. Eliminarlo no se puede deshacer.</p>
 === FIN ===
 ```
 
@@ -286,7 +321,7 @@ Resumen: Learn what a campaign is in AFRUS: where you group your widgets' donati
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-a-campaign-for, how-to-link-a-widget-to-a-campaign, how-to-link-a-thank-you-page-to-a-campaign, what-is-the-crowdfunding-widget, what-is-the-donors-component, how-to-use-the-campaign-cost-center, how-to-use-campaign-analytics, how-to-use-kpi-merge-tags
+Relacionados: what-is-a-campaign-for, how-to-link-a-widget-to-a-campaign, how-to-link-a-thank-you-page-to-a-campaign, what-is-the-crowdfunding-widget, what-is-the-donors-component, how-to-use-the-campaign-cost-center, how-to-record-and-review-the-costs-of-all-your-campaigns, how-to-use-campaign-analytics, how-to-use-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p><strong>A campaign groups the donations and registrations that come in through one or more widgets under a single fundraising goal.</strong> It has an internal name, a public name, a description, a goal in your organization's currency and a status (active or inactive). Labels are shown as they appear in the Spanish version of the console.</p>
 <h2>Where to find it</h2>
@@ -319,7 +354,7 @@ Resumen: Learn what a campaign is for: tracking your goal, measuring conversion 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-a-campaign, how-to-link-a-widget-to-a-campaign, how-to-use-campaign-analytics, what-is-the-crowdfunding-widget
+Relacionados: what-is-a-campaign, how-to-link-a-widget-to-a-campaign, how-to-use-campaign-analytics, how-to-record-and-review-the-costs-of-all-your-campaigns
 --- CUERPO (HTML) ---
 <p>With a campaign you can:</p>
 <ul>
@@ -327,6 +362,7 @@ Relacionados: what-is-a-campaign, how-to-link-a-widget-to-a-campaign, how-to-use
 <li><strong>Measure your widgets' conversion.</strong> The <strong>Tasa de conversión</strong> (Conversion rate) compares donations and registrations with the number of times the campaign's widgets were shown.</li>
 <li><strong>Use a shared thank-you page</strong> for every campaign widget that uses it.</li>
 <li><strong>Measure return.</strong> Record costs and see ROI, cost per transaction, cost per recurring donor, Lifetime Value and more in the Analytics dashboard.</li>
+<li><strong>See all your costs together</strong> in <strong>Fundraising &gt; Costos</strong> (Costs), with filters by campaign, widget, type and dates.</li>
 <li><strong>Show your campaign on your website</strong> with the <strong>Crowdfunding widget</strong> (progress towards the goal) and the <strong>Componente donantes</strong> (Donors component, list of people who donated).</li>
 <li><strong>Tell your impact in numbers</strong> with <strong>KPI Merge Tags</strong>, which insert calculated figures into automated emails or landings.</li>
 </ul>
@@ -356,7 +392,7 @@ Relacionados: what-is-a-campaign, how-to-link-a-thank-you-page-to-a-campaign, wh
 <li><strong>Choose the campaign.</strong> In the <strong>Renderización</strong> (Rendering) panel, in <strong>Elige tus campañas</strong> (Choose your campaigns), select one or more campaigns.</li>
 <li><strong>Save the widget changes.</strong></li>
 </ol>
-<p>When you finish, the widget appears in the <strong>Widgets de la campaña</strong> (Campaign widgets) table in the campaign detail. If you choose more than one campaign, donors see an <strong>Elige tu campaña</strong> (Choose your campaign) drop-down in the form, with the first one preselected.</p>
+<p>When you finish, the widget appears in the <strong>Widgets de la campaña</strong> (Campaign widgets) table in the campaign detail; click a widget's <strong>ID</strong> in that table to open its dashboard. If you choose more than one campaign, donors see an <strong>Elige tu campaña</strong> (Choose your campaign) drop-down in the form, with the first one preselected.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Why don't I see my campaign in the editor?</strong> Because it is inactive. Turn on <strong>Campaña activa</strong> in the campaign detail.</p>
 <p><strong>Can it be undone?</strong> Yes. Remove the campaign in <strong>Elige tus campañas</strong> and save.</p>
@@ -414,11 +450,12 @@ Relacionados: what-is-a-campaign, what-is-the-donors-component, what-is-a-campai
 <li><strong>Open the configurator.</strong> In <strong>Fundraising &gt; Campañas</strong>, row's three-dot menu, <strong>Crowdfunding widget</strong>.</li>
 <li><strong>Set the goal</strong> in the <strong>Configuración</strong> (Settings) tab.</li>
 <li><strong>Adjust the design</strong> in <strong>Estilos</strong> (Styles): <strong>Tipografía</strong> (font), <strong>Tamaño de tipografía</strong> (font size) and <strong>Color primario</strong> (primary color).</li>
-<li><strong>Click "Guardar" (Save).</strong> Each save creates a new version, which you can choose in <strong>Versiones</strong>.</li>
+<li><strong>Click "Guardar" (Save).</strong> You will see <em>"Configuración guardada"</em> (Configuration saved), or <em>"No se pudo guardar la configuración"</em> (The configuration could not be saved) if something fails. Each save creates a new version, which you can choose in <strong>Versiones</strong>; with a <strong>Fija</strong> (Fixed) goal, the chosen currency is saved in the version.</li>
 <li><strong>Click "Copiar código de inserción" (Copy embed code)</strong> and paste it into your site's HTML.</li>
 </ol>
 <h2>Frequently asked questions</h2>
 <p><strong>I changed the design and my website didn't change. Why?</strong> Font, size, color and language are inside the code. After saving, copy and paste the code again.</p>
+<p><strong>Does the Crowdfunding widget change my campaign's goal?</strong> No. The goal and date you type here belong to the block only; they don't change the campaign's <strong>Meta de recaudación</strong> (fundraising goal).</p>
 === FIN ===
 ```
 
@@ -438,7 +475,7 @@ Relacionados: what-is-a-campaign, what-is-the-crowdfunding-widget, what-is-a-cam
 <h2>Step by step</h2>
 <ol>
 <li><strong>Open the configurator.</strong> In <strong>Fundraising &gt; Campañas</strong>, row's three-dot menu, <strong>Componente donantes</strong>.</li>
-<li><strong>Customize it.</strong> Set <strong>Título</strong> (Title), <strong>Tipografía</strong> (Font), <strong>Color primario</strong> (Primary color), the <strong>Light</strong> or <strong>Dark</strong> theme and the <strong>Activo</strong> / <strong>Inactivo</strong> (Active / Inactive) switch. The preview uses sample names.</li>
+<li><strong>Customize it.</strong> Set <strong>Título</strong> (Title), <strong>Tipografía</strong> (Typography), <strong>Color primario</strong> (Primary color), the <strong>Claro</strong> or <strong>Oscuro</strong> (Light or Dark) theme and the <strong>Activo</strong> / <strong>Inactivo</strong> (Active / Inactive) switch. The preview uses sample names.</li>
 <li><strong>Click "Guardar" (Save)</strong> (or "Actualizar" — Update — if it already existed).</li>
 <li><strong>Copy the embed code</strong> and paste it into your website.</li>
 </ol>
@@ -458,7 +495,7 @@ Resumen: Learn how to record your campaign's costs in the Costs tab to measure i
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-a-campaign, how-to-use-campaign-analytics, how-to-use-kpi-merge-tags
+Relacionados: what-is-a-campaign, how-to-record-and-review-the-costs-of-all-your-campaigns, how-to-use-campaign-analytics, how-to-use-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p>The cost center is the campaign's <strong>Costos</strong> (Costs) tab. It tells you how much you invested, lets AFRUS calculate indicators such as Result, ROI or cost per transaction, and turns on the Analytics dashboard: "Ver Analytics" (View Analytics) is only enabled once there is at least one cost. Labels are shown as they appear in the Spanish version of the console.</p>
 <h2>Step by step</h2>
@@ -472,6 +509,39 @@ Relacionados: what-is-a-campaign, how-to-use-campaign-analytics, how-to-use-kpi-
 <h2>Frequently asked questions</h2>
 <p><strong>Can I record decimals?</strong> The value is saved without decimals, so record rounded amounts. Costs are always in your organization's currency.</p>
 <p><strong>Can it be undone?</strong> You can edit a cost. Deleting it asks for confirmation and cannot be undone.</p>
+<p><strong>Can I see the costs of all my campaigns together?</strong> Yes, in <strong>Fundraising &gt; Costos</strong> (Costs).</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to record and review the costs of all your campaigns
+Slug: how-to-record-and-review-the-costs-of-all-your-campaigns
+Categoría: Campaigns
+Resumen: Learn how to see, filter and record the costs of all your campaigns in one place, in Fundraising > Costos (Costs).
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-a-campaign, how-to-use-the-campaign-cost-center, how-to-use-campaign-analytics
+--- CUERPO (HTML) ---
+<p><strong>Fundraising &gt; Costos</strong> (Costs) brings together in one list the costs of every campaign in your organization, with filters and totals. From here you can also add, edit and delete costs without opening each campaign. Labels are shown as they appear in the Spanish version of the console.</p>
+<h2>Before you start</h2>
+<ul><li><strong>Permission:</strong> your role needs the same permission as for viewing campaigns.</li></ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the section.</strong> Go to <strong>Fundraising &gt; Costos</strong>.</li>
+<li><strong>Choose the period.</strong> Use the date bar (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> or <strong>PERSONALIZADO</strong> — Custom). By default it is set to <strong>ALL</strong>: every cost.</li>
+<li><strong>Filter the list</strong> by <strong>Campaña</strong> (Campaign), <strong>Widget</strong> or <strong>Tipo</strong> (Type). "Reset" clears the filters.</li>
+<li><strong>Read the totals.</strong> <strong>Total</strong> adds up the costs in the period and filters; <strong>Gasto promedio por campaña</strong> (Average spend per campaign) divides that total by the campaigns that have costs. Always in your organization's currency.</li>
+<li><strong>Check the detail</strong> in <strong>Lista de costos</strong> (Cost list): <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong> (Value), <strong>Tipo</strong>, <strong>Fecha</strong> (Date) and <strong>Nota</strong> (Note). Click the campaign to open its detail, or the widget to open its dashboard.</li>
+<li><strong>Add a cost.</strong> Click "Agregar costo" (Add cost), choose the <strong>Campaña</strong> and fill in <strong>Costo</strong> (Cost, greater than 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong> (Expense date), <strong>Widget</strong> (optional, only from that campaign) and <strong>Nota</strong> (optional). Click "Agregar" (Add).</li>
+<li><strong>Edit or delete</strong> a cost with the row's icons. Deleting asks for confirmation.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Why do I see costs from a campaign labeled Eliminada?</strong> <strong>Eliminada</strong> (Deleted) marks costs from campaigns you have deleted. They stay in the list, but those campaigns cannot be opened.</p>
+<p><strong>Can I record decimals?</strong> No. The value is saved without decimals, as in the campaign's <strong>Costos</strong> tab.</p>
+<p><strong>Can it be undone?</strong> You can edit a cost at any time. Deleting it cannot be undone.</p>
 === FIN ===
 ```
 
@@ -558,7 +628,7 @@ Resumen: Aprenda o que é uma campanha na AFRUS: onde você agrupa as doações 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-serve-uma-campanha, como-vincular-um-widget-a-uma-campanha, como-vincular-uma-pagina-de-agradecimento-a-uma-campanha, o-que-e-o-crowdfunding-widget, o-que-e-o-componente-de-doadores, como-usar-o-centro-de-custos-da-campanha, como-usar-o-analytics-de-campanhas, como-usar-kpi-merge-tags
+Relacionados: para-que-serve-uma-campanha, como-vincular-um-widget-a-uma-campanha, como-vincular-uma-pagina-de-agradecimento-a-uma-campanha, o-que-e-o-crowdfunding-widget, o-que-e-o-componente-de-doadores, como-usar-o-centro-de-custos-da-campanha, como-registrar-e-revisar-os-custos-de-todas-as-suas-campanhas, como-usar-o-analytics-de-campanhas, como-usar-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p><strong>Uma campanha agrupa as doações e os cadastros que chegam por um ou vários widgets sob um mesmo objetivo de captação.</strong> Ela tem um nome interno, um nome público, uma descrição, uma meta na moeda da sua organização e um status (ativa ou inativa). Os nomes de tela aparecem como na versão em espanhol do console.</p>
 <h2>Onde encontrar</h2>
@@ -591,7 +661,7 @@ Resumen: Aprenda para que serve uma campanha: acompanhar sua meta, medir convers
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-e-uma-campanha, como-vincular-um-widget-a-uma-campanha, como-usar-o-analytics-de-campanhas, o-que-e-o-crowdfunding-widget
+Relacionados: o-que-e-uma-campanha, como-vincular-um-widget-a-uma-campanha, como-usar-o-analytics-de-campanhas, como-registrar-e-revisar-os-custos-de-todas-as-suas-campanhas
 --- CUERPO (HTML) ---
 <p>Com uma campanha você pode:</p>
 <ul>
@@ -599,6 +669,7 @@ Relacionados: o-que-e-uma-campanha, como-vincular-um-widget-a-uma-campanha, como
 <li><strong>Medir a conversão dos seus widgets.</strong> A <strong>Tasa de conversión</strong> (Taxa de conversão) compara doações e cadastros com o número de vezes que os widgets da campanha foram exibidos.</li>
 <li><strong>Usar uma página de agradecimento comum</strong> para todos os widgets da campanha que a utilizem.</li>
 <li><strong>Medir o retorno.</strong> Registre os custos e veja ROI, custo por transação, custo por doador recorrente, Lifetime Value e mais no painel de Analytics.</li>
+<li><strong>Ver todos os seus custos juntos</strong> em <strong>Fundraising &gt; Costos</strong> (Custos), com filtros por campanha, widget, tipo e datas.</li>
 <li><strong>Mostrar sua campanha no seu site</strong> com o <strong>Crowdfunding widget</strong> (progresso até a meta) e o <strong>Componente donantes</strong> (Componente de doadores, lista de pessoas que doaram).</li>
 <li><strong>Contar o impacto em números</strong> com os <strong>KPI Merge Tags</strong>, que inserem números calculados em e-mails automáticos ou landings.</li>
 </ul>
@@ -628,7 +699,7 @@ Relacionados: o-que-e-uma-campanha, como-vincular-uma-pagina-de-agradecimento-a-
 <li><strong>Escolha a campanha.</strong> No painel <strong>Renderización</strong> (Renderização), em <strong>Elige tus campañas</strong> (Escolha suas campanhas), selecione uma ou várias campanhas.</li>
 <li><strong>Salve as alterações do widget.</strong></li>
 </ol>
-<p>Ao terminar, o widget aparece na tabela <strong>Widgets de la campaña</strong> (Widgets da campanha) no detalhe da campanha. Se você escolher mais de uma campanha, o doador verá uma lista suspensa <strong>Elige tu campaña</strong> (Escolha sua campanha) no formulário, com a primeira já selecionada.</p>
+<p>Ao terminar, o widget aparece na tabela <strong>Widgets de la campaña</strong> (Widgets da campanha) no detalhe da campanha; clique no <strong>ID</strong> de um widget nessa tabela para abrir o dashboard dele. Se você escolher mais de uma campanha, o doador verá uma lista suspensa <strong>Elige tu campaña</strong> (Escolha sua campanha) no formulário, com a primeira já selecionada.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Por que não vejo minha campanha no editor?</strong> Porque ela está inativa. Ligue <strong>Campaña activa</strong> no detalhe da campanha.</p>
 <p><strong>Dá para desfazer?</strong> Sim. Remova a campanha em <strong>Elige tus campañas</strong> e salve.</p>
@@ -686,11 +757,12 @@ Relacionados: o-que-e-uma-campanha, o-que-e-o-componente-de-doadores, para-que-s
 <li><strong>Abra o configurador.</strong> Em <strong>Fundraising &gt; Campañas</strong>, menu de três pontos da linha, <strong>Crowdfunding widget</strong>.</li>
 <li><strong>Configure a meta</strong> na aba <strong>Configuración</strong> (Configuração).</li>
 <li><strong>Ajuste o visual</strong> em <strong>Estilos</strong>: <strong>Tipografía</strong> (fonte), <strong>Tamaño de tipografía</strong> (tamanho da fonte) e <strong>Color primario</strong> (cor primária).</li>
-<li><strong>Clique em "Guardar" (Salvar).</strong> Cada salvamento cria uma nova versão, que você pode escolher em <strong>Versiones</strong>.</li>
+<li><strong>Clique em "Guardar" (Salvar).</strong> Você verá <em>"Configuración guardada"</em> (Configuração salva), ou <em>"No se pudo guardar la configuración"</em> (Não foi possível salvar a configuração) se algo falhar. Cada salvamento cria uma nova versão, que você pode escolher em <strong>Versiones</strong>; com meta <strong>Fija</strong> (Fixa), a moeda escolhida fica salva na versão.</li>
 <li><strong>Clique em "Copiar código de inserción" (Copiar código de incorporação)</strong> e cole no HTML do seu site.</li>
 </ol>
 <h2>Perguntas frequentes</h2>
 <p><strong>Mudei o visual e meu site não mudou. Por quê?</strong> Fonte, tamanho, cor e idioma vão dentro do código. Depois de salvar, copie e cole o código de novo.</p>
+<p><strong>O Crowdfunding widget muda a meta da minha campanha?</strong> Não. A meta e a data que você digita aqui são só do bloco; não mudam a <strong>Meta de recaudación</strong> (meta de captação) da campanha.</p>
 === FIN ===
 ```
 
@@ -710,7 +782,7 @@ Relacionados: o-que-e-uma-campanha, o-que-e-o-crowdfunding-widget, para-que-serv
 <h2>Passo a passo</h2>
 <ol>
 <li><strong>Abra o configurador.</strong> Em <strong>Fundraising &gt; Campañas</strong>, menu de três pontos da linha, <strong>Componente donantes</strong>.</li>
-<li><strong>Personalize.</strong> Configure <strong>Título</strong>, <strong>Tipografía</strong> (fonte), <strong>Color primario</strong> (cor primária), o tema <strong>Light</strong> ou <strong>Dark</strong> e a chave <strong>Activo</strong> / <strong>Inactivo</strong> (Ativo / Inativo). A prévia usa nomes de exemplo.</li>
+<li><strong>Personalize.</strong> Configure <strong>Título</strong>, <strong>Tipografía</strong> (fonte), <strong>Color primario</strong> (cor primária), o tema <strong>Claro</strong> ou <strong>Oscuro</strong> (Claro ou Escuro) e a chave <strong>Activo</strong> / <strong>Inactivo</strong> (Ativo / Inativo). A prévia usa nomes de exemplo.</li>
 <li><strong>Clique em "Guardar" (Salvar)</strong> (ou "Actualizar" — Atualizar — se já existia).</li>
 <li><strong>Copie o código de incorporação</strong> e cole no seu site.</li>
 </ol>
@@ -730,7 +802,7 @@ Resumen: Aprenda a registrar os custos da sua campanha na aba Costos para medir 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-e-uma-campanha, como-usar-o-analytics-de-campanhas, como-usar-kpi-merge-tags
+Relacionados: o-que-e-uma-campanha, como-registrar-e-revisar-os-custos-de-todas-as-suas-campanhas, como-usar-o-analytics-de-campanhas, como-usar-kpi-merge-tags
 --- CUERPO (HTML) ---
 <p>O centro de custos é a aba <strong>Costos</strong> (Custos) da campanha. Ele mostra quanto você investiu, permite que a AFRUS calcule indicadores como Resultado, ROI ou custo por transação e ativa o painel de Analytics: "Ver Analytics" só é habilitado quando há pelo menos um custo. Os nomes de tela aparecem como na versão em espanhol do console.</p>
 <h2>Passo a passo</h2>
@@ -744,6 +816,39 @@ Relacionados: o-que-e-uma-campanha, como-usar-o-analytics-de-campanhas, como-usa
 <h2>Perguntas frequentes</h2>
 <p><strong>Posso registrar centavos?</strong> O valor é salvo sem centavos, então registre valores arredondados. Os custos ficam sempre na moeda da sua organização.</p>
 <p><strong>Dá para desfazer?</strong> Você pode editar um custo. Excluí-lo pede confirmação e não pode ser desfeito.</p>
+<p><strong>Posso ver os custos de todas as minhas campanhas juntos?</strong> Sim, em <strong>Fundraising &gt; Costos</strong> (Custos).</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como registrar e revisar os custos de todas as suas campanhas
+Slug: como-registrar-e-revisar-os-custos-de-todas-as-suas-campanhas
+Categoría: Campanhas
+Resumen: Aprenda a ver, filtrar e registrar os custos de todas as suas campanhas em um só lugar, em Fundraising > Costos (Custos).
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-uma-campanha, como-usar-o-centro-de-custos-da-campanha, como-usar-o-analytics-de-campanhas
+--- CUERPO (HTML) ---
+<p><strong>Fundraising &gt; Costos</strong> (Custos) reúne em uma só lista os custos de todas as campanhas da sua organização, com filtros e totais. Daqui você também pode adicionar, editar e excluir custos sem abrir cada campanha. Os nomes de tela aparecem como na versão em espanhol do console.</p>
+<h2>Antes de começar</h2>
+<ul><li><strong>Permissão:</strong> seu perfil precisa da mesma permissão usada para ver campanhas.</li></ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a seção.</strong> Entre em <strong>Fundraising &gt; Costos</strong>.</li>
+<li><strong>Escolha o período.</strong> Use a barra de datas (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> ou <strong>PERSONALIZADO</strong>). Por padrão fica em <strong>ALL</strong>: todos os custos.</li>
+<li><strong>Filtre a lista</strong> por <strong>Campaña</strong> (Campanha), <strong>Widget</strong> ou <strong>Tipo</strong>. "Reset" limpa os filtros.</li>
+<li><strong>Leia os totais.</strong> <strong>Total</strong> soma os custos do período e dos filtros; <strong>Gasto promedio por campaña</strong> (Gasto médio por campanha) divide esse total pelas campanhas que têm custos. Sempre na moeda da sua organização.</li>
+<li><strong>Confira o detalhe</strong> em <strong>Lista de costos</strong> (Lista de custos): <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong>, <strong>Tipo</strong>, <strong>Fecha</strong> (Data) e <strong>Nota</strong>. Clique na campanha para abrir o detalhe dela, ou no widget para abrir o dashboard dele.</li>
+<li><strong>Adicione um custo.</strong> Clique em "Agregar costo" (Adicionar custo), escolha a <strong>Campaña</strong> e preencha <strong>Costo</strong> (Custo, maior que 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong> (Data do gasto), <strong>Widget</strong> (opcional, só dessa campanha) e <strong>Nota</strong> (opcional). Clique em "Agregar" (Adicionar).</li>
+<li><strong>Edite ou exclua</strong> um custo com os ícones da linha. Excluir pede confirmação.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Por que vejo custos de uma campanha com a etiqueta Eliminada?</strong> <strong>Eliminada</strong> (Excluída) marca custos de campanhas que você já excluiu. Eles continuam na lista, mas essas campanhas não podem ser abertas.</p>
+<p><strong>Posso registrar centavos?</strong> Não. O valor é salvo sem centavos, como na aba <strong>Costos</strong> da campanha.</p>
+<p><strong>Dá para desfazer?</strong> Você pode editar um custo a qualquer momento. Excluí-lo não pode ser desfeito.</p>
 === FIN ===
 ```
 

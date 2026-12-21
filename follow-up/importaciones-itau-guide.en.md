@@ -51,7 +51,7 @@ You will see the **Importación en proceso** (Import in progress) dialog: *"El p
 
 ### What AFRUS does with the file
 
-For each line in the file, AFRUS identifies the person the boleto belongs to. If they have a CEP, document type and number, it records a **successful donation** for the boleto's amount, in Brazilian reais (BRL), with boleto as the payment method, in the chosen campaign and widget. If that data is missing, the line goes to **Error** and the boleto shows as **Pagado - no registrado** (Paid – not recorded) in **Follow up > Boleto Itaú**.
+For each line in the file, AFRUS identifies the person the boleto belongs to. If they have a CEP, document type and number, it records a **successful donation** for the boleto's amount, in Brazilian reais (BRL), with boleto as the payment method, in the chosen campaign and widget. If that data is missing, the line goes to **Error** and the boleto shows in the **Paid, not recorded** stage in **Follow up > Boleto Itaú**, where you can fix the data and register the donation.
 
 The import is finished when every line has been processed.
 
@@ -98,4 +98,4 @@ No. Only active campaigns are listed.
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-21*

@@ -14,7 +14,7 @@ Resumen: Aprende qué son los captadores y cómo AFRUS asigna cada donación car
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: como-registrar-un-captador, como-obtener-el-enlace-y-el-qr-de-un-captador, como-ver-que-captador-hizo-cada-donacion
+Relacionados: como-registrar-un-captador, como-obtener-el-enlace-y-el-qr-de-un-captador, como-ver-que-captador-hizo-cada-donacion, como-ver-el-reporte-por-captador
 --- CUERPO (HTML) ---
 <p><strong>Los captadores son las personas de tu equipo que captan donaciones en persona (cara a cara o F2F)</strong> con un widget <strong>Face to Face</strong>, por ejemplo con una tableta en la calle o en un evento.</p>
 <p>Cada captador tiene un enlace personal para cada widget Face to Face. Así, cada donación queda asignada a quien la captó, aunque varios captadores usen la misma tableta.</p>
@@ -81,7 +81,7 @@ Resumen: Aprende a ver en Transacciones qué captador hizo cada donación cara a
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-captadores-f2f
+Relacionados: que-son-los-captadores-f2f, como-ver-el-reporte-por-captador
 --- CUERPO (HTML) ---
 <h2>Paso a paso</h2>
 <ol>
@@ -90,6 +90,32 @@ Relacionados: que-son-los-captadores-f2f
 </ol>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Qué significa un guion en la columna Captador?</strong> Que la donación se hizo sin captador.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo ver el reporte por captador
+Slug: como-ver-el-reporte-por-captador
+Categoría: Configuración
+Resumen: Aprende a ver y exportar cuántas donaciones consiguió cada captador F2F en un período, cuántas se aprobaron y cuánto recaudó.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-son-los-captadores-f2f, como-ver-que-captador-hizo-cada-donacion, como-registrar-un-captador
+--- CUERPO (HTML) ---
+<p>El reporte <strong>F2F por captador</strong> muestra las donaciones captadas en persona por cada captador en el período que elijas.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre el reporte.</strong> En el menú, ve a <strong>Data &gt; F2F por captador</strong>.</li>
+<li><strong>Elige el período y el widget.</strong> En <strong>Desde</strong> y <strong>Hasta</strong>, elige las fechas (por defecto, del día 1 del mes en curso a hoy). En <strong>Widget</strong>, deja <strong>Todos los widgets F2F</strong> o elige uno.</li>
+<li><strong>Lee la tabla.</strong> Por captador verás <strong>Donaciones</strong>, <strong>Aprobadas</strong>, <strong>Rechazadas</strong>, <strong>Pendientes / otros</strong>, <strong>Valor aprobado</strong>, <strong>Nuevas recurrentes</strong> y <strong>Tasa de aprobación</strong> (Aprobadas / (Aprobadas + Rechazadas)), más las filas <strong>Total</strong> y <strong>Sin captador</strong>.</li>
+<li><strong>Exporta si lo necesitas</strong> con "Exportar", en CSV o Excel (XLSX).</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Incluye los cobros mensuales de las recurrentes?</strong> No. Cuenta las donaciones únicas y solo el primer cobro de las recurrentes. <strong>Nuevas recurrentes</strong> cuenta solo los primeros cobros aprobados.</p>
+<p><strong>¿Qué es la fila Sin captador?</strong> Las donaciones hechas en widgets F2F sin elegir un captador.</p>
 === FIN ===
 ```
 
@@ -105,7 +131,7 @@ Resumen: Learn what fundraisers are and how AFRUS credits each face-to-face dona
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: how-to-register-a-fundraiser, how-to-get-a-fundraisers-link-and-qr, how-to-see-which-fundraiser-made-each-donation
+Relacionados: how-to-register-a-fundraiser, how-to-get-a-fundraisers-link-and-qr, how-to-see-which-fundraiser-made-each-donation, how-to-see-the-fundraiser-report
 --- CUERPO (HTML) ---
 <p><strong>Fundraisers (captadores) are the people on your team who collect donations in person (face to face, or F2F)</strong> with a <strong>Face to Face</strong> widget, for example with a tablet on the street or at an event.</p>
 <p>Each fundraiser has a personal link for each Face to Face widget. That way each donation is credited to whoever collected it, even if several fundraisers use the same tablet.</p>
@@ -172,7 +198,7 @@ Resumen: Learn how to see in Transacciones which fundraiser made each face-to-fa
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-f2f-fundraisers
+Relacionados: what-are-f2f-fundraisers, how-to-see-the-fundraiser-report
 --- CUERPO (HTML) ---
 <h2>Step by step</h2>
 <ol>
@@ -181,6 +207,32 @@ Relacionados: what-are-f2f-fundraisers
 </ol>
 <h2>Frequently asked questions</h2>
 <p><strong>What does a dash in the Captador column mean?</strong> That the donation was made without a fundraiser.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to see the fundraiser report
+Slug: how-to-see-the-fundraiser-report
+Categoría: Configuración
+Resumen: Learn how to see and export how many donations each F2F fundraiser got in a period, how many were approved and how much they raised.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-are-f2f-fundraisers, how-to-see-which-fundraiser-made-each-donation, how-to-register-a-fundraiser
+--- CUERPO (HTML) ---
+<p>The <strong>F2F por captador</strong> (F2F by fundraiser) report shows the donations collected in person by each fundraiser in the period you choose.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the report.</strong> In the menu, go to <strong>Data &gt; F2F por captador</strong> (Data &gt; F2F by fundraiser).</li>
+<li><strong>Choose the period and the widget.</strong> In <strong>Desde</strong> (From) and <strong>Hasta</strong> (To), choose the dates (by default, from the 1st of the current month to today). In <strong>Widget</strong>, keep <strong>Todos los widgets F2F</strong> (All F2F widgets) or choose one.</li>
+<li><strong>Read the table.</strong> For each fundraiser you'll see <strong>Donaciones</strong> (Donations), <strong>Aprobadas</strong> (Approved), <strong>Rechazadas</strong> (Declined), <strong>Pendientes / otros</strong> (Pending / other), <strong>Valor aprobado</strong> (Approved amount), <strong>Nuevas recurrentes</strong> (New recurring) and <strong>Tasa de aprobación</strong> (Approval rate: Approved / (Approved + Declined)), plus the <strong>Total</strong> and <strong>Sin captador</strong> (No fundraiser) rows.</li>
+<li><strong>Export it if you need to</strong> with "Exportar" (Export), as CSV or Excel (XLSX).</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Does it include the monthly charges of recurring donations?</strong> No. It counts one-off donations and only the first charge of recurring ones. <strong>Nuevas recurrentes</strong> counts only approved first charges.</p>
+<p><strong>What is the Sin captador row?</strong> The donations made on F2F widgets without choosing a fundraiser.</p>
 === FIN ===
 ```
 
@@ -196,7 +248,7 @@ Resumen: Aprenda o que são os captadores e como a AFRUS atribui cada doação p
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: como-cadastrar-um-captador, como-obter-o-link-e-o-qr-de-um-captador, como-ver-qual-captador-fez-cada-doacao
+Relacionados: como-cadastrar-um-captador, como-obter-o-link-e-o-qr-de-um-captador, como-ver-qual-captador-fez-cada-doacao, como-ver-o-relatorio-por-captador
 --- CUERPO (HTML) ---
 <p><strong>Os captadores são as pessoas da sua equipe que captam doações presencialmente (face a face ou F2F)</strong> com um widget <strong>Face to Face</strong>, por exemplo com um tablet na rua ou em um evento.</p>
 <p>Cada captador tem um link pessoal para cada widget Face to Face. Assim, cada doação fica atribuída a quem a captou, mesmo que vários captadores usem o mesmo tablet.</p>
@@ -263,7 +315,7 @@ Resumen: Aprenda a ver em Transacciones qual captador fez cada doação presenci
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-captadores-f2f
+Relacionados: o-que-sao-os-captadores-f2f, como-ver-o-relatorio-por-captador
 --- CUERPO (HTML) ---
 <h2>Passo a passo</h2>
 <ol>
@@ -272,5 +324,31 @@ Relacionados: o-que-sao-os-captadores-f2f
 </ol>
 <h2>Perguntas frequentes</h2>
 <p><strong>O que significa um traço na coluna Captador?</strong> Que a doação foi feita sem captador.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como ver o relatório por captador
+Slug: como-ver-o-relatorio-por-captador
+Categoría: Configuración
+Resumen: Aprenda a ver e exportar quantas doações cada captador F2F conseguiu em um período, quantas foram aprovadas e quanto arrecadou.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-sao-os-captadores-f2f, como-ver-qual-captador-fez-cada-doacao, como-cadastrar-um-captador
+--- CUERPO (HTML) ---
+<p>O relatório <strong>F2F por captador</strong> mostra as doações captadas presencialmente por cada captador no período que você escolher.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra o relatório.</strong> No menu, vá em <strong>Data &gt; F2F por captador</strong>.</li>
+<li><strong>Escolha o período e o widget.</strong> Em <strong>Desde</strong> (De) e <strong>Hasta</strong> (Até), escolha as datas (por padrão, do dia 1 do mês atual até hoje). Em <strong>Widget</strong>, deixe <strong>Todos los widgets F2F</strong> (Todos os widgets F2F) ou escolha um.</li>
+<li><strong>Leia a tabela.</strong> Por captador você verá <strong>Donaciones</strong> (Doações), <strong>Aprobadas</strong> (Aprovadas), <strong>Rechazadas</strong> (Recusadas), <strong>Pendientes / otros</strong> (Pendentes / outros), <strong>Valor aprobado</strong> (Valor aprovado), <strong>Nuevas recurrentes</strong> (Novas recorrentes) e <strong>Tasa de aprobación</strong> (Taxa de aprovação: Aprovadas / (Aprovadas + Recusadas)), além das linhas <strong>Total</strong> e <strong>Sin captador</strong> (Sem captador).</li>
+<li><strong>Exporte se precisar</strong> com "Exportar", em CSV ou Excel (XLSX).</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Inclui as cobranças mensais das recorrentes?</strong> Não. Conta as doações únicas e só a primeira cobrança das recorrentes. <strong>Nuevas recurrentes</strong> conta só as primeiras cobranças aprovadas.</p>
+<p><strong>O que é a linha Sin captador?</strong> As doações feitas em widgets F2F sem escolher um captador.</p>
 === FIN ===
 ```

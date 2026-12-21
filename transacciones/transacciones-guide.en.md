@@ -1,6 +1,6 @@
 # Transactions guide
 
-After reading this guide you will know what the Transactions module is, what it is for, and how to send an AI thank-you, refund, mark fraud, download, filter and check why a payment failed.
+After reading this guide you will know what the Transactions module is, what it is for, and how to send an AI thank-you, refund, confirm pending payments, mark fraud, download, filter, check why a payment failed and resend a transaction to Salesforce.
 
 *Module: Transacciones (Transactions) · Menu: **Transacciones** · Audience: fundraising, donor care and finance teams*
 
@@ -21,11 +21,13 @@ Subscriptions themselves (the commitment to give every month) are not here: you 
 - **Clean up fraud.** Mark fraudulent payments to remove them from the list and from your database.
 - **Export to Excel.** Download a group of transactions: the ones you choose or all those matching your filters.
 - **Say thank you with AI.** Send the donor a thank-you email written with AI.
+- **Keep Salesforce up to date.** Resend to Salesforce a transaction that didn't reach it, if your organization has that integration.
 
 ## Before you start
 
 - **By default the list shows the current month** (**MTD**). Change the period in the date bar if you are looking for older payments.
 - **The list updates when you open the screen or change a filter.** It does not refresh on its own while open.
+- **The table has two horizontal scroll bars**, one at the top and one at the bottom, that move together. Use the top one to reach the columns on the right without scrolling to the end of the page.
 
 ---
 
@@ -58,21 +60,68 @@ When you finish you will see *Mensaje enviado* / *"El agradecimiento se ha envia
 - its gateway to allow refunds from AFRUS (otherwise the **Reembolsar** (Refund) option does not appear);
 - your user to have permission for banking operations on transactions. Without it the refund fails: ask an administrator in your organization to do it.
 
-1. **Open the row menu.** In **Transacciones**, find the donation, open the three-dot menu at the start of the row and choose **Reembolsar**. The same option is in the menu of the **Transacciones** tab of the person's profile and in a subscription's **Historico** (History).
+1. **Open the row menu.** In **Transacciones**, find the donation, open the three-dot menu at the start of the row and choose **Reembolsar**. The same option is in the transaction details ("Reembolsar" button), in the menu of the **Transacciones** tab of the person's profile and in a subscription's **Historico** (History).
    ![Three-dot menu of a successful transaction with the Reembolsar option](img/como-reembolsar-una-donacion-01.webp)
-2. **Confirm.** In the **Reembolsar Cargo** (Refund charge) dialog (*"Estas seguro que deseas reembolsar este cargo?"* — Are you sure you want to refund this charge?), click "Confirmar" (Confirm). To cancel, click "Cerrar" (Close).
+2. **Confirm.** In the **Reembolsar Cargo** (Refund charge) dialog (*"Estas seguro que deseas reembolsar este cargo?"* — Are you sure you want to refund this charge?), click "Confirmar" (Confirm). To cancel, click "Cerrar" (Close). From the details of a one-time donation the dialog is called **Reembolsar transacción** (Refund transaction).
 
-When you finish you will see *"Reembolsado con éxito."* (Refunded successfully) and the transaction changes to **Reembolsado** (Refunded). If the donation had a valid donation certificate, it is voided. If the gateway rejects the refund, you will see *"Error al reembolsar el cargo."* (Error refunding the charge) and the transaction does not change.
+When you finish you will see *"Reembolsado con éxito."* (Refunded successfully) and the transaction changes to **Reembolsado** (Refunded). If the donation had a valid donation certificate, it is voided.
 
-> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen. **Pix** and **boleto** payments (Brazilian payment methods) can't be refunded either: those are refunded outside AFRUS.
+**Pix refunds.** A Pix charged through **Pagar.me v5** can also be refunded from AFRUS. In that case the gateway needs some time to return the money, and you will see *"Reembolso solicitado. La pasarela lo está procesando; la transacción se marcará como reembolsada cuando lo confirme."* (Refund requested. The gateway is processing it; the transaction will be marked as refunded once it confirms.) The transaction changes to **Reembolsado** when the gateway confirms it.
+
+> **Important:** refund Pix payments from the **transaction details** (click the **ID**). If you do it from the list menu, for now the message says *"Reembolsado con éxito."* even though the gateway is still processing the refund. The refund is processed anyway; only the message differs.
+<!-- captura pendiente: como-reembolsar-una-donacion-02 — aviso "Reembolso solicitado…" en el detalle de una transacción Pix de Pagar.me v5 -->
+
+**If the refund doesn't go through**, the message tells you why:
+
+| Message | What to do |
+|---|---|
+| *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* (This payment method cannot be refunded from Afrus with this gateway.) | Make the refund directly at the gateway. |
+| *"Esta pasarela todavía no permite reembolsos desde Afrus."* (This gateway does not support refunds from Afrus yet.) | Make the refund directly at the gateway. |
+| *"Esta transacción ya fue reembolsada."* (already refunded) / *"No queda importe por reembolsar…"* (Nothing left to refund: a refund is already in progress or completed.) | Nothing to do: the refund already exists or is in progress. |
+| *"Ya hay un reembolso en curso para esta transacción…"* (A refund is already in progress. Try again in a few minutes.) | Wait a few minutes and check the status before trying again. |
+| *"No pudimos confirmar el reembolso…"* (We could not confirm the refund. Check the status in a few minutes.) | Wait a few minutes and check whether the transaction is already **Reembolsado**. |
+| *"La pasarela rechazó el reembolso…"* (The gateway refused the refund. Check the reason at the gateway, for example insufficient balance, and try again.) | Check your gateway account, solve the reason and try again. |
+| *"No tienes permiso para reembolsar transacciones."* (You do not have permission to refund transactions.) | Ask an administrator in your organization to make the refund. |
+| *"AvalPay solo permite reembolsos dentro de las 24 horas posteriores al cobro."* (AvalPay only allows refunds within 24 hours of the charge.) | The AvalPay window has passed: handle the refund directly with AvalPay. |
+| *"AvalPay solo permite reembolsar desde Afrus los cobros con tarjeta."* (card charges only) / *"Los pagos PSE no se pueden reembolsar desde Afrus…"* (PSE payments can't be refunded from Afrus) | Handle the refund with the bank or with AvalPay. |
+
+> **Important:** the full amount is always refunded. Partial refunds are not possible from this screen.
 
 > **Can it be undone?** No. The money is returned through the gateway and there is no option to reverse the refund.
 
 > **Keep in mind:**
 > - **How long the money takes to reach the donor:** it depends on the bank. Some return it in 3 days and others can take up to 30 business days.
 > - **Refund window:** from AFRUS you can refund up to 24 hours after the charge. After that, write to your payment gateway provider. If you use the AFRUS payment gateway, write to soportepagos@afrus.ai and the AFRUS team will make the refund.
+>
+> **Pending confirmation:** whether the 24-hour window applies to every gateway. The console only shows that limit for AvalPay.
 > - **If it fails:** wait a few minutes and check the transaction's status before trying again. Trying again on the same charge never refunds it twice.
 > - **Subscriptions:** refunding a **Cargo** (charge) doesn't cancel the subscription. If you want to stop future charges, cancel the subscription directly in **Suscripciones**.
+
+## How to confirm or reject a transaction awaiting confirmation
+
+Some transactions stay in **Pendiente de confirmación** (Awaiting confirmation): your team decides whether they are charged or not.
+
+1. **Find the transaction.** In **Transacciones**, look for the ones with **Pendiente de confirmación** status. You can use the **Estados** (Statuses) filter.
+2. **Choose the action.** Open the three-dot menu at the start of the row and choose **Confirmar transacción** (Confirm transaction) or **Rechazar transacción** (Reject transaction). The same options are in the transaction details.
+<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-01 — menú de tres puntos de una transacción Pendiente de confirmación con Confirmar transacción y Rechazar transacción -->
+3. **Confirm.** The dialog shows the transaction ID (*"Estás a punto de confirmar la transacción con ID…"* — You are about to confirm the transaction with ID…). Check it's the right one and accept.
+
+When you finish you will see *"Transacción confirmada con éxito."* (Transaction confirmed successfully) or *"Transacción rechazada con éxito."* (Transaction rejected successfully).
+
+**If it can't be confirmed**, the message tells you why:
+
+| Message | What to do |
+|---|---|
+| *"Esta transacción no tiene una tarjeta guardada y no se puede cobrar. Recházala."* (No saved card; it cannot be charged. Reject it.) | Reject it with **Rechazar transacción**. |
+| *"Esta transacción no tiene datos de pago y no se puede cobrar. Recházala."* (No payment data; it cannot be charged. Reject it.) | Reject it with **Rechazar transacción**. |
+| *"La pasarela rechazó el cobro y la transacción quedó como fallida."* (The gateway declined the charge and the transaction was marked as failed.) | It is no longer pending: check the reason in the details (see "How to find out why a transaction failed"). |
+| *"Esta transacción ya no está pendiente de confirmación."* (It is no longer awaiting confirmation.) | Someone on your team already confirmed or rejected it. Refresh the page to see its status. |
+| *"No se encontró la transacción."* (The transaction was not found.) | Refresh the page and look for it again. |
+
+If you are in the details and the status changed, the page reloads on its own after a few seconds to show the new status.
+<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-02 — aviso con el motivo por el que no se pudo confirmar una transacción -->
+
+> **Can it be undone?** Confirming charges the donor. If you make a mistake, you can refund it afterwards (see "How to refund a donation").
 
 ## How to resend the Pix key of a pending donation
 
@@ -86,8 +135,8 @@ Use it when a donor with a pending Pix lost the QR code or key and still wants t
    ![Detail of a pending Pix transaction with the Clave Pix panel and the Copiar clave and Enviar al donante buttons (donor data blurred)](img/como-reenviar-una-clave-pix-01.webp)
 
 3. **Check the key's status.** The panel can show:
-   - **The copy-and-paste key with its expiry date:** you can copy it with "Copiar clave" (Copy key) or send it with "Enviar al donante" (Send to donor).
-   - **Expired:** it can no longer be paid; copy and send are disabled.
+   - **The copy-and-paste key with its expiry date** (*"Válido hasta…"* — Valid until…): you can copy it with "Copiar clave" (Copy key) or send it with "Enviar al donante" (Send to donor). The date is always shown in São Paulo time, with the time zone (for example, GMT-3), not in your computer's time.
+   - **Vencida** (Expired): it can no longer be paid; copy and send are disabled. Create a new Pix for the donor with "Nueva transacción" (New transaction) in their profile (see "How to create a one-off Pix or boleto" in the People guide) or send them your donation page.
    - **No key stored:** there's nothing to resend. Create a new Pix from the person's profile (see the People guide) or send them the link to your donation page.
 
 4. **Send the key to the donor.** Click "Enviar al donante". The **Enviar un mensaje al donante** (Send a message to the donor) window opens with the subject and the key already written: you can send it by email or, if your organization has WhatsApp connected and an approved template, by WhatsApp.
@@ -144,9 +193,11 @@ You will get an Excel file. If you selected individual rows, it contains exactly
    - **Valor** (Amount): Mayor que / Igual que / Menor que (greater / equal / less than), compared on the amount converted to your organization's currency
    - **Campaña** (Campaign), **Widgets**
    - **CYC**: Con CYC / Sin CYC, to see donations where the donor covered the cost
+   - **Captador** (Fundraiser), to see the donations of an F2F fundraiser or those without one (**Sin captador** — No fundraiser). This filter only appears if your organization has fundraisers on its list. Inactive fundraisers are shown with "(Inactivo)".
+   - **Verification** (**Safe**, **To review**, **At risk**, **Not verified**), if your organization has Compliance. The list also shows the **Verification** column (see [Where you see the result in Transactions](../follow-up/compliance-guide.en.md#where-you-see-the-result-in-transactions)).
 4. **Clear whenever you want.** "Reset" removes all filters.
 
-The table and totals are recalculated. Filters are kept in the page address, so you can copy the link and share the same view with your team.
+The table and totals are recalculated, and each active filter is shown as a chip (for example, *Captador: …*). Filters are kept in the page address, so you can copy the link and share the same view with your team.
 
 > **Important:** if you tick both **Unicas** and **Cargos** in **Tipo**, only one-time donations are shown. To see both, leave **Tipo** empty.
 
@@ -160,6 +211,45 @@ The list has no reason column: the reason is in the transaction details.
 3. **Check the original response.** Under **Respuesta** > **Respuesta Gateway** (Gateway response) is the gateway's response, with the decline code or message it sent.
 
 The analysis is generated the first time you open the details and is then shown with the **Cacheado** (Cached) label. If the payment has no gateway response, there is no analysis.
+
+## How to resend a transaction to Salesforce
+
+Use it when a donation didn't reach Salesforce, for example because the integration had a credentials problem that you've already fixed.
+
+> **Important:** the "Reenviar a Salesforce" (Resend to Salesforce) button only appears if your organization has the Salesforce integration configured for donations and your user has permission for banking operations on transactions. If you don't see it, ask an administrator in your organization or your CSM.
+
+1. **Open the details.** In **Transacciones**, click the transaction's **ID** or choose **Detalles** (Details) in the three-dot menu.
+2. **Click "Reenviar a Salesforce".** It's in the row of action buttons in the details, next to "Reembolsar".
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-01 — detalle de una transacción con el botón Reenviar a Salesforce en la fila de acciones -->
+3. **Read the warning and confirm.** In **¿Reenviar a Salesforce?** (Resend to Salesforce?) you will see *"La transacción se enviará de nuevo a Salesforce. Si ya había llegado, se creará un segundo registro. ¿Deseas continuar?"* (The transaction will be sent to Salesforce again. If it already reached Salesforce, a second record will be created. Do you want to continue?). Click "Confirmar", or "Cancelar" (Cancel) if you're not sure.
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-02 — diálogo de confirmación ¿Reenviar a Salesforce? -->
+4. **Check the result.** If it went well you will see **Enviada a Salesforce** (Sent to Salesforce) — *"Salesforce aceptó la transacción."* (Salesforce accepted the transaction.) — and the number of the record created (*"Registro en Salesforce: …"* — Salesforce record). If not, you will see **No se pudo reenviar a Salesforce** (Could not resend to Salesforce) with the reason and, when Salesforce answers, its error code and the fields that failed (*"Campos: …"* — Fields).
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-03 — resultado No se pudo reenviar a Salesforce con el código de error y los campos -->
+
+> **Can it be undone?** No. If the transaction was already in Salesforce, resending creates a second record and you'll have to delete it in Salesforce. Before resending, look for it in Salesforce.
+
+**Most common reasons it isn't resent:**
+
+| Message | What to do |
+|---|---|
+| *"Salesforce tardó demasiado en responder…"* (Salesforce took too long to answer. Check in Salesforce whether the record was created before resending.) | Look for the transaction in Salesforce. Resend it only if it isn't there. |
+| *"A la integración con Salesforce le falta el usuario, la contraseña o el token de seguridad."* (missing username, password or security token) / *"Salesforce rechazó las credenciales de la integración…"* (credentials rejected) / *"No se puede leer la contraseña guardada de Salesforce…"* (stored password can't be read) | Update the Salesforce integration credentials and try again. |
+| *"Salesforce no aceptó la transacción."* (Salesforce did not accept the transaction.) | Check the error code and fields shown in the result: they usually point to missing data or a value Salesforce doesn't accept. |
+| *"El servicio que envía a Salesforce no está disponible…"* (The service is not available. Try again in a few minutes.) | Wait a few minutes and try again. |
+| *"Tu rol no permite reenviar transacciones."* (Your role does not allow resending transactions.) | Ask an administrator in your organization to do it. |
+| *"Esta organización no tiene la integración con Salesforce configurada para donaciones."* (No Salesforce integration configured for donations.) | Ask your CSM to check the integration. |
+| *"Esta transacción es de una pasarela retirada y no se puede reenviar."* (It belongs to a retired gateway.) | This transaction can't be resent. |
+
+## What you see in a transaction's details
+
+When you open a transaction (click the **ID** or **Detalles**) you see its data and, depending on the case:
+
+- **CYC card:** if the donor covered the transaction cost, a **CYC** card shows **Donación** (Donation), **Costo cubierto** (Cost covered) and **Total cobrado** (Total charged), in the transaction's currency.
+- **Clave Pix panel** (Pix key): on Pix transactions, the copy-and-paste key and its validity (see "How to resend the Pix key of a pending donation").
+- **Resultado de suscripción** and **Respuesta**: the AI explanation and the gateway's response (see "How to find out why a transaction failed").
+- **Donor verification card:** if your organization has Compliance, it shows the result of the donor's AML list check or the "Verify donor" button (see [How to verify the donor of a transaction](../follow-up/compliance-guide.en.md#how-to-verify-the-donor-of-a-transaction)).
+- **Action buttons:** depending on the status and your permissions, "Reembolsar", **Confirmar transacción** / **Rechazar transacción** and "Reenviar a Salesforce".
+<!-- captura pendiente: que-ves-en-el-detalle-de-una-transaccion-01 — detalle de una transacción con la tarjeta CYC (Donación, Costo cubierto, Total cobrado) -->
 
 ---
 
@@ -185,7 +275,7 @@ The subscription itself (the "parent" record, **Recurrente**) does not appear in
 | **Reembolsado** (Refunded) | The payment was returned to the donor |
 | "PRENOTIFICATION_OK" | Shown like this, as technical text, for pre-notified transactions |
 
-Transactions in **Fraude**, **Cancelada** or **Contracargo** (Fraud, Cancelled, Chargeback) do not appear in **Transacciones**. Fraud ones are in **Follow up > Radar - monitor de fraude**.
+Transactions in **Fraude**, **Cancelada** or **Contracargo** (Fraud, Cancelled, Chargeback) do not appear in **Transacciones**. Fraud ones are in **Follow up > Radar - monitor de fraude**. **Contracargo** (Chargeback) ones are shown with that status, in orange, in the **Transacciones** tab of the person's profile and in the search results.
 
 ## Frequently asked questions
 
@@ -196,10 +286,19 @@ No. From AFRUS the full transaction amount is always refunded.
 It only appears on **Exitoso** transactions whose gateway allows refunds from AFRUS.
 
 **Where can I see which fundraiser made an F2F donation?**
-In the **Captador** (Fundraiser) column of the Transacciones table. Scroll the table to the right to see it. More details in the Fundraisers (F2F) guide.
+In the **Captador** (Fundraiser) column of the Transacciones table. Use the scroll bar at the top of the table to reach it without scrolling down. The **Captador** column and filter only appear if your organization has fundraisers on its list. More details in the Fundraisers (F2F) guide.
 
 **Can I refund a Pix or a boleto?**
-Not from AFRUS. From the console, only approved card charges can be refunded.
+A Pix charged through **Pagar.me v5**, yes: the refund is first recorded as requested and the transaction changes to **Reembolsado** when the gateway confirms it. If a payment's gateway doesn't allow refunding it from AFRUS, you will see *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* and you'll have to do it directly at the gateway.
+
+**Why can't I confirm a pending transaction?**
+The message tells you the reason. If the transaction has no saved card or payment data, it can't be charged: reject it. See "How to confirm or reject a transaction awaiting confirmation".
+
+**Where do I see chargebacks?**
+In the **Transacciones** tab of the person's profile and in the search, with **Contracargo** (Chargeback) status. They don't appear in the **Transacciones** list.
+
+**Where do I export transactions marked as fraud?**
+In **Follow up > Radar - monitor de fraude**. See the Radar guide.
 
 **Does marking as fraud return the money?**
 No. It only changes the status in AFRUS. If you also need to return the payment, refund it before marking it as fraud.
@@ -211,4 +310,4 @@ In **Suscripciones**. In Transactions you see each charge (**Cargo**) they gener
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-21*

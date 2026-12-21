@@ -210,6 +210,8 @@ To create it:
 4. **Add a single step.** Choose **Enviar correo** (Send email), write your message and attach the file if you need it. It works best with a single step.
 5. **Turn on the workflow before you publish** your gifts.
 
+To see every trigger and who enters with each one, read [How to define who enters a workflow](../interacciones/flujos-de-trabajo-guide.en.md#how-to-define-who-enters-a-workflow) in the Workflows guide.
+
 > **Important:** if there is no active workflow, the delivery shows as **Con problema** (With a problem). AFRUS tries again several times over the following hours, so if you create it in time, the gift arrives.
 
 ## Which incentives require a workflow
@@ -307,4 +309,4 @@ Yes.
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-27*
+*Last updated: 2026-12-21*

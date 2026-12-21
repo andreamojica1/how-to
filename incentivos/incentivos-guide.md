@@ -208,6 +208,8 @@ Para crearlo:
 4. **Agrega un solo paso.** Elige **Enviar correo**, escribe tu mensaje y adjunta el archivo si lo necesitas. Con un solo paso funciona mejor.
 5. **Activa el flujo antes de publicar** tus regalos.
 
+Para conocer todos los disparadores y quién entra con cada uno, consulta [Cómo definir quién entra en un flujo](../interacciones/flujos-de-trabajo-guide.md#cómo-definir-quién-entra-en-un-flujo) en la guía de Flujos de trabajo.
+
 > **Importante:** si no hay un flujo activo, la entrega queda **Con problema**. AFRUS lo vuelve a intentar varias veces durante las siguientes horas, así que, si lo creas a tiempo, el regalo llega.
 
 ## Qué tipos de incentivos requieren un workflow
@@ -305,4 +307,4 @@ Sí.
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-27*
+*Última actualización: 2026-12-21*

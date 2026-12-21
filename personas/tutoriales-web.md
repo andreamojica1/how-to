@@ -14,7 +14,7 @@ Resumen: Aprende qué es Personas: la base de contactos de tu organización en A
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirve-personas, como-crear-una-persona, como-descargar-un-grupo-de-personas, como-filtrar-un-grupo-de-personas, como-ver-los-eventos-de-una-persona, como-activar-o-desactivar-el-opt-in, como-eliminar-una-persona, como-ver-las-transacciones-y-suscripciones-de-una-persona, recordatorios-y-notas-en-el-perfil-de-una-persona, donde-ver-los-campos-personalizados-de-una-persona, como-enviar-links-personalizados-a-una-persona, como-crear-una-transaccion-o-suscripcion-desde-el-perfil, como-crear-un-pix-o-boleto-puntual, como-enviar-un-correo-a-una-persona, como-aplicar-una-donacion-unica-a-una-suscripcion
+Relacionados: para-que-sirve-personas, como-crear-una-persona, como-descargar-un-grupo-de-personas, como-filtrar-un-grupo-de-personas, como-ver-los-eventos-de-una-persona, como-activar-o-desactivar-el-opt-in, como-eliminar-una-persona, como-ver-las-transacciones-y-suscripciones-de-una-persona, recordatorios-y-notas-en-el-perfil-de-una-persona, donde-ver-los-campos-personalizados-de-una-persona, como-enviar-links-personalizados-a-una-persona, como-crear-una-transaccion-o-suscripcion-desde-el-perfil, como-crear-un-pix-o-boleto-puntual, como-enviar-un-correo-a-una-persona, como-aplicar-una-donacion-unica-a-una-suscripcion, como-ver-el-historial-de-cambios-de-una-persona, que-datos-ves-en-el-perfil-de-una-persona
 --- CUERPO (HTML) ---
 <p><strong>Personas es la base de contactos de tu organización en AFRUS.</strong> Aquí está cada persona que se registró, donó o que tu equipo creó a mano, con sus datos, etiquetas, consentimientos de comunicación (opt-in), transacciones, suscripciones, notas, recordatorios y el historial de lo que ha hecho.</p>
 <h2>Qué verás en la pantalla</h2>
@@ -24,7 +24,7 @@ Relacionados: para-que-sirve-personas, como-crear-una-persona, como-descargar-un
 <li><strong>La tabla de personas:</strong> con <strong>ID</strong>, <strong>Nombre</strong>, <strong>Correo electrónico</strong>, <strong>Fecha</strong>, <strong>Tipo</strong>, <strong>Scoring</strong>, <strong>Total de transacciones ($)</strong>, <strong>Campaña</strong>, <strong>Widget de origen</strong>, <strong>UTM Campaign de origen</strong> y <strong>Tags</strong>.</li>
 </ul>
 <h2>El perfil de cada persona</h2>
-<p>Al hacer clic en el <strong>ID</strong> de una persona se abre su perfil, con las pestañas <strong>Contacto</strong>, <strong>Transacciones</strong>, <strong>Subscripciones</strong>, <strong>Recordatorios</strong>, <strong>Notas</strong> y <strong>Eventos</strong>.</p>
+<p>Al hacer clic en el <strong>ID</strong> de una persona se abre su perfil, con las pestañas <strong>Contacto</strong>, <strong>Transacciones</strong>, <strong>Subscripciones</strong>, <strong>Recordatorios</strong>, <strong>Notas</strong>, <strong>Eventos</strong> e <strong>Historial</strong>. En <strong>Contacto</strong> también ves el <strong>Estado del lead</strong> y los <strong>Métodos de pago</strong> guardados; en <strong>Historial</strong>, quién cambió cada dato y cuándo.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Qué significa el Tipo de una persona?</strong> Cada persona aparece como <strong>Lead</strong>, <strong>Activo</strong> o <strong>Recurrente</strong>. <strong>Lead</strong> es una persona que no tiene ninguna transacción; <strong>Activo</strong>, una persona que tiene al menos una transacción; y <strong>Recurrente</strong>, una persona que tiene una suscripción.</p>
 === FIN ===
@@ -105,6 +105,7 @@ Relacionados: que-es-personas, como-filtrar-un-grupo-de-personas, donde-ver-los-
 <p><strong>¿Qué personas se exportan?</strong> Si marcaste filas, solo esas. Si no marcaste nada o elegiste toda la base, las que cumplen los filtros, la búsqueda y las fechas. Las personas marcadas como spam no se exportan.</p>
 <p><strong>¿Se respeta el filtro "Solo contactables"?</strong> No. El archivo puede incluir personas no contactables aunque el filtro esté activo; revísalo antes de usarlo para un envío.</p>
 <p><strong>¿Salen los campos personalizados?</strong> Sí, como columnas, al exportar con <strong>Base de datos en tiempo real</strong>.</p>
+<p><strong>¿Cómo sé cuántas personas tengo seleccionadas?</strong> Con el contador verde junto a la paginación. Se queda en 0 hasta que marcas filas o seleccionas toda la base.</p>
 === FIN ===
 ```
 
@@ -132,6 +133,7 @@ Relacionados: que-es-personas, como-descargar-un-grupo-de-personas, como-elimina
 <p><strong>¿Por qué veo pocas personas al entrar?</strong> Al abrir la lista, el rango es el mes en curso. Al aplicar un filtro o búsqueda pasa a <strong>ALL</strong> (todas las fechas).</p>
 <p><strong>¿Por qué no coinciden los totales con Segmentos?</strong> "Solo contactables" deja fuera rebotes duros, bajas y correos deshabilitados.</p>
 <p><strong>¿Qué muestra el Widget de origen?</strong> La primera inscripción de la persona. Si filtras por otro widget y aparece, es porque también pertenece a ese.</p>
+<p><strong>¿El total incluye a las personas no contactables?</strong> Pasa el ratón por el icono de información junto a <em>"Total de personas que coinciden"</em>: te dice si el total las incluye, según tengas activo "Solo contactables".</p>
 === FIN ===
 ```
 
@@ -353,6 +355,7 @@ Relacionados: que-es-personas, como-ver-las-transacciones-y-suscripciones-de-una
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Por qué no aparece la opción Electrónica?</strong> Está disponible si la persona tiene una tarjeta guardada en una pasarela que permite cobros manuales, o si tu organización puede emitir Pix o boleto. Si no hay ninguna de las dos, queda desactivada; puedes usar <strong>Manual</strong> para un pago ya recibido.</p>
 <p><strong>¿Se guardan Modo enhanced y Modo de reintentos?</strong> No: por ahora la suscripción se crea sin ellos.</p>
+<p><strong>¿Por qué no veo una tarjeta guardada de la persona?</strong> Las tarjetas guardadas en AvalPay o CardNet se ven en <strong>Métodos de pago</strong> del perfil, pero no se ofrecen para cobrar desde aquí.</p>
 === FIN ===
 ```
 
@@ -388,6 +391,8 @@ Relacionados: que-es-personas, como-crear-una-transaccion-o-suscripcion-desde-el
 <p><strong>¿Lo uso para el mes atrasado de un donante mensual?</strong> No: crearía una donación aparte. Genera un boleto desde la suscripción o aplica la donación a la suscripción.</p>
 <p><strong>¿Por qué no se crea el cobro?</strong> El motivo aparece en rojo. El más común es que la persona no tiene CPF o CNPJ registrado.</p>
 <p><strong>¿Por qué no veo Pix ni boleto?</strong> Tu usuario necesita el permiso correspondiente y tu organización, una pasarela de Pix o boleto activa.</p>
+<p><strong>¿Puedo enviar el Pix por WhatsApp?</strong> Sí. Al pulsar "Enviar al donante" eliges el <strong>Canal</strong>: <strong>Email</strong> (AFRUS redacta el correo y añade la clave) o <strong>WhatsApp</strong>, si tu organización tiene WhatsApp Business conectado y una plantilla aprobada por Meta sin encabezado de imagen, video o documento. Con WhatsApp eliges la <strong>Plantilla</strong>, completas las variables ("Usar código Pix" pone la clave), revisas la <strong>Vista previa</strong> y envías.</p>
+<p><strong>¿En qué hora se muestra el vencimiento del Pix?</strong> Siempre en hora de São Paulo, con la zona indicada (por ejemplo, GMT-3).</p>
 === FIN ===
 ```
 
@@ -413,6 +418,7 @@ Relacionados: que-es-personas, como-ver-los-eventos-de-una-persona, como-enviar-
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Por qué no se envió?</strong> Solo se envía si la persona aceptó el canal y se le puede contactar: por ejemplo, no se envía si no tiene correo, si su correo rebotó o si pidió no recibir correos.</p>
 <p><strong>¿Dónde veo lo que se envió?</strong> En la pestaña <strong>Eventos</strong> del perfil.</p>
+<p><strong>¿Puedo enviarlo por WhatsApp?</strong> No. Desde el perfil, este mensaje se envía solo por correo. WhatsApp solo está disponible para enviar la clave de un Pix pendiente con "Enviar al donante", con una plantilla aprobada por Meta.</p>
 === FIN ===
 ```
 
@@ -441,6 +447,60 @@ Relacionados: que-es-personas, como-crear-un-pix-o-boleto-puntual, como-ver-las-
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo ver el historial de cambios de una persona
+Slug: como-ver-el-historial-de-cambios-de-una-persona
+Categoría: Personas
+Resumen: Aprende a ver en la pestaña Historial quién cambió cada dato de una persona, cuándo y qué valor tenía antes.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-personas, como-ver-los-eventos-de-una-persona, que-datos-ves-en-el-perfil-de-una-persona
+--- CUERPO (HTML) ---
+<p>La pestaña <strong>Historial</strong> del perfil muestra cada cambio en los datos de la persona: quién lo hizo, cuándo, y el valor anterior y el nuevo.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre el perfil.</strong> En <strong>Personas</strong>, haz clic en el <strong>ID</strong> de la persona.</li>
+<li><strong>Entra en la pestaña Historial.</strong> Es la última, después de <strong>Eventos</strong>. Verás la tabla <em>Historial de cambios</em>.</li>
+<li><strong>Lee cada fila.</strong> <strong>Fecha</strong>, <strong>Modificado por</strong> (el usuario, o <strong>Sistema</strong> si no lo hizo una persona de tu equipo), <strong>Campo</strong>, <strong>Antes</strong> y <strong>Después</strong>. Un valor vacío aparece como <strong>(vacío)</strong>; en las etiquetas verás <strong>Etiqueta añadida</strong> o <strong>Etiqueta eliminada</strong>.</li>
+<li><strong>Cambia de página o el número de filas.</strong> Puedes ver 10, 25, 50 o 100 cambios por página.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Puedo ver quién cambió el correo de una persona?</strong> Sí: busca la fila con el campo <strong>Correo electrónico</strong>.</p>
+<p><strong>¿Qué significa que no haya filas?</strong> Si ves <em>"Aún no hay cambios registrados"</em>, todavía no hay cambios en el historial de esa persona.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Qué datos ves en el perfil de una persona
+Slug: que-datos-ves-en-el-perfil-de-una-persona
+Categoría: Personas
+Resumen: Aprende qué muestra la pestaña Contacto: tratamiento, género, empresa, sitio web, estado del lead y métodos de pago.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-es-personas, como-ver-el-historial-de-cambios-de-una-persona, donde-ver-los-campos-personalizados-de-una-persona, como-crear-una-transaccion-o-suscripcion-desde-el-perfil
+--- CUERPO (HTML) ---
+<p>La pestaña <strong>Contacto</strong> del perfil reúne los datos de la persona.</p>
+<h2>Información Básica y Más información</h2>
+<ul>
+<li><strong>Tratamiento</strong> (<strong>Sr.</strong>, <strong>Sra.</strong> o <strong>Sres.</strong>) y <strong>Género</strong> (<strong>Masculino</strong> o <strong>Femenino</strong>), en <strong>Información Básica</strong>. Se eligen con "Editar".</li>
+<li><strong>Empresa</strong> y <strong>Sitio web</strong>, en <strong>Más información</strong>, con "-" si están vacíos.</li>
+<li><strong>Estado del lead</strong>, en <strong>Más información</strong>, en color. Pasa el ratón por encima para ver qué significa: por ejemplo, <strong>Donante</strong> (realizó al menos una donación), <strong>Recurrente</strong> (tiene una suscripción de donación recurrente activa) o <strong>Abandonado</strong> (inició una donación pero no la completó).</li>
+</ul>
+<h2>Métodos de pago</h2>
+<p>Cada tarjeta guardada aparece con el logo y el nombre de la marca y los últimos 4 dígitos. Ábrela para ver <strong>Número de tarjeta</strong>, <strong>Fecha de vencimiento</strong> y <strong>Pasarela de pago</strong>. Solo aparecen las tarjetas que la pasarela tiene guardadas y que se pueden volver a usar; si no hay, verás <em>"No hay métodos de pago registrados"</em>.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Es lo mismo Tipo que Estado del lead?</strong> No. <strong>Tipo</strong> (<strong>Lead</strong>, <strong>Activo</strong>, <strong>Recurrente</strong>) es la etiqueta del encabezado y el filtro de la lista; <strong>Estado del lead</strong> se ve en la pestaña <strong>Contacto</strong> y tiene más valores.</p>
+<p><strong>¿Puedo cobrar con cualquier tarjeta de Métodos de pago?</strong> No con las guardadas en AvalPay o CardNet: se ven aquí, pero no se ofrecen al cobrar desde el perfil.</p>
+<p><strong>¿Por qué no puedo guardar un correo nuevo?</strong> Si ves <em>"Este correo ya está en uso por otro contacto"</em>, ese correo ya pertenece a otra persona de tu base.</p>
+=== FIN ===
+```
+
 ## English
 
 ```text
@@ -453,7 +513,7 @@ Resumen: Learn what Personas is: your organization's contact database on AFRUS, 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-people-for, how-to-create-a-person, how-to-download-a-group-of-people, how-to-filter-a-group-of-people, how-to-see-a-persons-events, how-to-turn-opt-in-on-or-off, how-to-delete-a-person, how-to-see-a-persons-transactions-and-subscriptions, reminders-and-notes-in-a-persons-profile, where-to-see-a-persons-custom-fields, how-to-send-personalized-links-to-a-person, how-to-create-a-transaction-or-subscription-from-the-profile, how-to-create-a-one-off-pix-or-boleto, how-to-send-an-email-to-a-person, how-to-apply-a-one-off-donation-to-a-subscription
+Relacionados: what-is-people-for, how-to-create-a-person, how-to-download-a-group-of-people, how-to-filter-a-group-of-people, how-to-see-a-persons-events, how-to-turn-opt-in-on-or-off, how-to-delete-a-person, how-to-see-a-persons-transactions-and-subscriptions, reminders-and-notes-in-a-persons-profile, where-to-see-a-persons-custom-fields, how-to-send-personalized-links-to-a-person, how-to-create-a-transaction-or-subscription-from-the-profile, how-to-create-a-one-off-pix-or-boleto, how-to-send-an-email-to-a-person, how-to-apply-a-one-off-donation-to-a-subscription, how-to-see-a-persons-change-history, what-you-see-in-a-persons-profile
 --- CUERPO (HTML) ---
 <p>Labels are shown as they appear in the Spanish version of the console.</p>
 
@@ -465,7 +525,7 @@ Relacionados: what-is-people-for, how-to-create-a-person, how-to-download-a-grou
 <li><strong>The people table:</strong> with ID, name, email, date, type, scoring, total transactions, campaign, origin widget, origin UTM campaign and tags.</li>
 </ul>
 <h2>Each person's profile</h2>
-<p>Clicking a person's <strong>ID</strong> opens their profile, with the tabs <strong>Contacto</strong> (Contact), <strong>Transacciones</strong> (Transactions), <strong>Subscripciones</strong> (Subscriptions), <strong>Recordatorios</strong> (Reminders), <strong>Notas</strong> (Notes) and <strong>Eventos</strong> (Events).</p>
+<p>Clicking a person's <strong>ID</strong> opens their profile, with the tabs <strong>Contacto</strong> (Contact), <strong>Transacciones</strong> (Transactions), <strong>Subscripciones</strong> (Subscriptions), <strong>Recordatorios</strong> (Reminders), <strong>Notas</strong> (Notes), <strong>Eventos</strong> (Events) and <strong>Historial</strong> (History). In <strong>Contacto</strong> you also see the <strong>Estado del lead</strong> (Lead Status) and the saved <strong>Métodos de pago</strong> (Payment Methods); in <strong>Historial</strong>, who changed each detail and when.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>What does a person's Type mean?</strong> Each person appears as <strong>Lead</strong>, <strong>Activo</strong> (Active) or <strong>Recurrente</strong> (Recurring). <strong>Lead</strong> is a person with no transactions; <strong>Activo</strong>, a person with at least one transaction; and <strong>Recurrente</strong>, a person with a subscription.</p>
 === FIN ===
@@ -550,6 +610,7 @@ Relacionados: what-is-people, how-to-filter-a-group-of-people, where-to-see-a-pe
 <p><strong>Which people are exported?</strong> If you checked rows, only those. If you checked nothing or chose the whole database, those matching the filters, search and dates. People marked as spam are not exported.</p>
 <p><strong>Is the "Solo contactables" filter applied?</strong> No. The file may include non-contactable people even when the filter is on; review it before using it for a send.</p>
 <p><strong>Are custom fields included?</strong> Yes, as columns, when you export with <strong>Base de datos en tiempo real</strong>.</p>
+<p><strong>How do I know how many people I have selected?</strong> With the green counter next to the pagination. It stays at 0 until you check rows or select the whole database.</p>
 === FIN ===
 ```
 
@@ -579,6 +640,7 @@ Relacionados: what-is-people, how-to-download-a-group-of-people, how-to-delete-a
 <p><strong>Why do I see few people when I open the list?</strong> The initial range is the current month. When you apply a filter or search it changes to <strong>ALL</strong> (all dates).</p>
 <p><strong>Why don't totals match Segments?</strong> "Solo contactables" leaves out hard bounces, unsubscribes and disabled emails.</p>
 <p><strong>What does the origin widget show?</strong> The person's first sign-up. If you filter by another widget and they appear, they also belong to it.</p>
+<p><strong>Does the total include non-contactable people?</strong> Hover over the information icon next to <em>"Total de personas que coinciden"</em> (Total matching people): it tells you whether the total includes them, depending on whether "Solo contactables" (Contactable only) is on.</p>
 === FIN ===
 ```
 
@@ -816,6 +878,7 @@ Relacionados: what-is-people, how-to-see-a-persons-transactions-and-subscription
 <h2>Frequently asked questions</h2>
 <p><strong>Why is the Electrónica option missing?</strong> It is available if the person has a saved card in a gateway that allows manual charges, or if your organization can issue Pix or boleto. If neither applies, it is disabled; you can use <strong>Manual</strong> for a payment already received.</p>
 <p><strong>Are Modo enhanced and Modo de reintentos saved?</strong> No: for now the subscription is created without them.</p>
+<p><strong>Why don't I see one of the person's saved cards?</strong> Cards saved in AvalPay or CardNet are shown in the profile's <strong>Métodos de pago</strong> (Payment Methods), but they are not offered for charging here.</p>
 === FIN ===
 ```
 
@@ -851,6 +914,8 @@ Relacionados: what-is-people, how-to-create-a-transaction-or-subscription-from-t
 <p><strong>Should I use it for a monthly donor's overdue month?</strong> No: it would create a separate donation. Generate a boleto from the subscription or apply the donation to the subscription.</p>
 <p><strong>Why isn't the charge created?</strong> The reason appears in red. The most common is that the person has no registered CPF or CNPJ.</p>
 <p><strong>Why don't I see Pix or boleto?</strong> Your user needs the corresponding permission and your organization needs an active Pix or boleto gateway.</p>
+<p><strong>Can I send the Pix by WhatsApp?</strong> Yes. When you click "Enviar al donante" (Send to donor) you choose the <strong>Canal</strong> (Channel): <strong>Email</strong> (AFRUS writes the email and adds the key) or <strong>WhatsApp</strong>, if your organization has WhatsApp Business connected and a template approved by Meta without an image, video or document header. With WhatsApp you choose the <strong>Plantilla</strong> (Template), fill in the variables ("Usar código Pix" — Use Pix code — inserts the key), check the <strong>Vista previa</strong> (Preview) and send.</p>
+<p><strong>In which time zone is the Pix expiry shown?</strong> Always in São Paulo time, with the time zone (for example, GMT-3).</p>
 === FIN ===
 ```
 
@@ -876,6 +941,7 @@ Relacionados: what-is-people, how-to-see-a-persons-events, how-to-send-personali
 <h2>Frequently asked questions</h2>
 <p><strong>Why wasn't it sent?</strong> It's only sent if the person accepted the channel and can be contacted: for example, it isn't sent if they have no email, their email bounced or they asked not to receive emails.</p>
 <p><strong>Where do I see what was sent?</strong> In the profile's <strong>Eventos</strong> (Events) tab.</p>
+<p><strong>Can I send it by WhatsApp?</strong> No. From the profile, this message is sent by email only. WhatsApp is only available to send the key of a pending Pix with "Enviar al donante", with a template approved by Meta.</p>
 === FIN ===
 ```
 
@@ -904,6 +970,62 @@ Relacionados: what-is-people, how-to-create-a-one-off-pix-or-boleto, how-to-see-
 === FIN ===
 ```
 
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to see a person's change history
+Slug: how-to-see-a-persons-change-history
+Categoría: Personas
+Resumen: Learn how to see in the Historial tab who changed each of a person's details, when, and what the previous value was.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-people, how-to-see-a-persons-events, what-you-see-in-a-persons-profile
+--- CUERPO (HTML) ---
+<p><em>Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p>The profile's <strong>Historial</strong> (History) tab shows every change to the person's data: who made it, when, and the old and new value.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the profile.</strong> In <strong>Personas</strong>, click the person's <strong>ID</strong>.</li>
+<li><strong>Go to the Historial tab.</strong> It's the last one, after <strong>Eventos</strong>. You'll see the <em>Historial de cambios</em> (Change history) table.</li>
+<li><strong>Read each row.</strong> <strong>Fecha</strong> (Date), <strong>Modificado por</strong> (Changed by — the user, or <strong>Sistema</strong>, System, if it wasn't someone on your team), <strong>Campo</strong> (Field), <strong>Antes</strong> (Before) and <strong>Después</strong> (After). An empty value shows as <strong>(vacío)</strong> (empty); for tags you'll see <strong>Etiqueta añadida</strong> (Tag added) or <strong>Etiqueta eliminada</strong> (Tag removed).</li>
+<li><strong>Change page or number of rows.</strong> You can see 10, 25, 50 or 100 changes per page.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Can I see who changed a person's email?</strong> Yes: look for the row with the <strong>Correo electrónico</strong> (Email) field.</p>
+<p><strong>What does it mean if there are no rows?</strong> If you see <em>"Aún no hay cambios registrados"</em> (No changes recorded yet), there are no changes in that person's history yet.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: What you see in a person's profile
+Slug: what-you-see-in-a-persons-profile
+Categoría: Personas
+Resumen: Learn what the Contacto tab shows: salutation, gender, company, website, lead status and payment methods.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-is-people, how-to-see-a-persons-change-history, where-to-see-a-persons-custom-fields, how-to-create-a-transaction-or-subscription-from-the-profile
+--- CUERPO (HTML) ---
+<p><em>Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p>The profile's <strong>Contacto</strong> (Contact) tab gathers the person's data.</p>
+<h2>Información Básica and Más información</h2>
+<ul>
+<li><strong>Tratamiento</strong> (Salutation: <strong>Sr.</strong>, <strong>Sra.</strong> or <strong>Sres.</strong>) and <strong>Género</strong> (Gender: <strong>Masculino</strong> or <strong>Femenino</strong>), under <strong>Información Básica</strong> (Basic Information). You choose them with "Editar" (Edit).</li>
+<li><strong>Empresa</strong> (Company) and <strong>Sitio web</strong> (Website), under <strong>Más información</strong> (Additional Information), with "-" if empty.</li>
+<li><strong>Estado del lead</strong> (Lead Status), under <strong>Más información</strong>, in color. Hover over it to see what it means: for example, <strong>Donante</strong> (Donor — made at least one donation), <strong>Recurrente</strong> (Recurring — has an active recurring donation subscription) or <strong>Abandonado</strong> (Abandoned — started a donation but didn't complete it).</li>
+</ul>
+<h2>Métodos de pago (Payment Methods)</h2>
+<p>Each saved card appears with the brand's logo and name and the last 4 digits. Open it to see <strong>Número de tarjeta</strong> (Card Number), <strong>Fecha de vencimiento</strong> (Expiration Date) and <strong>Pasarela de pago</strong> (Payment Gateway). Only cards the gateway has stored and that can be reused appear; if there are none, you'll see <em>"No hay métodos de pago registrados"</em> (No registered payment methods).</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Is Tipo the same as Estado del lead?</strong> No. <strong>Tipo</strong> (Type: <strong>Lead</strong>, <strong>Activo</strong>, <strong>Recurrente</strong>) is the label in the header and the list filter; <strong>Estado del lead</strong> is shown in the <strong>Contacto</strong> tab and has more values.</p>
+<p><strong>Can I charge any card in Métodos de pago?</strong> Not the ones saved in AvalPay or CardNet: they show here, but they are not offered when charging from the profile.</p>
+<p><strong>Why can't I save a new email?</strong> If you see <em>"Este correo ya está en uso por otro contacto"</em> (This email is already used by another contact), that email already belongs to another person in your database.</p>
+=== FIN ===
+```
+
 ## Português
 
 ```text
@@ -916,7 +1038,7 @@ Resumen: Aprenda o que é Personas: a base de contatos da sua organização na A
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-serve-personas, como-criar-uma-pessoa, como-baixar-um-grupo-de-pessoas, como-filtrar-um-grupo-de-pessoas, como-ver-os-eventos-de-uma-pessoa, como-ativar-ou-desativar-o-opt-in, como-excluir-uma-pessoa, como-ver-as-transacoes-e-assinaturas-de-uma-pessoa, lembretes-e-notas-no-perfil-de-uma-pessoa, onde-ver-os-campos-personalizados-de-uma-pessoa, como-enviar-links-personalizados-para-uma-pessoa, como-criar-uma-transacao-ou-assinatura-pelo-perfil, como-criar-um-pix-ou-boleto-avulso, como-enviar-um-e-mail-para-uma-pessoa, como-aplicar-uma-doacao-unica-a-uma-assinatura
+Relacionados: para-que-serve-personas, como-criar-uma-pessoa, como-baixar-um-grupo-de-pessoas, como-filtrar-um-grupo-de-pessoas, como-ver-os-eventos-de-uma-pessoa, como-ativar-ou-desativar-o-opt-in, como-excluir-uma-pessoa, como-ver-as-transacoes-e-assinaturas-de-uma-pessoa, lembretes-e-notas-no-perfil-de-uma-pessoa, onde-ver-os-campos-personalizados-de-uma-pessoa, como-enviar-links-personalizados-para-uma-pessoa, como-criar-uma-transacao-ou-assinatura-pelo-perfil, como-criar-um-pix-ou-boleto-avulso, como-enviar-um-e-mail-para-uma-pessoa, como-aplicar-uma-doacao-unica-a-uma-assinatura, como-ver-o-historico-de-alteracoes-de-uma-pessoa, o-que-voce-ve-no-perfil-de-uma-pessoa
 --- CUERPO (HTML) ---
 <p>Os nomes de tela aparecem como na versão em espanhol do console.</p>
 
@@ -928,7 +1050,7 @@ Relacionados: para-que-serve-personas, como-criar-uma-pessoa, como-baixar-um-gru
 <li><strong>A tabela de pessoas:</strong> com ID, nome, e-mail, data, tipo, scoring, total de transações, campanha, widget de origem, UTM de origem e tags.</li>
 </ul>
 <h2>O perfil de cada pessoa</h2>
-<p>Ao clicar no <strong>ID</strong> de uma pessoa, abre-se o perfil dela, com as abas <strong>Contacto</strong> (Contato), <strong>Transacciones</strong> (Transações), <strong>Subscripciones</strong> (Assinaturas), <strong>Recordatorios</strong> (Lembretes), <strong>Notas</strong> e <strong>Eventos</strong>.</p>
+<p>Ao clicar no <strong>ID</strong> de uma pessoa, abre-se o perfil dela, com as abas <strong>Contacto</strong> (Contato), <strong>Transacciones</strong> (Transações), <strong>Subscripciones</strong> (Assinaturas), <strong>Recordatorios</strong> (Lembretes), <strong>Notas</strong>, <strong>Eventos</strong> e <strong>Historial</strong> (Histórico). Em <strong>Contacto</strong> você também vê o <strong>Estado del lead</strong> (Status do lead) e os <strong>Métodos de pago</strong> (Métodos de pagamento) salvos; em <strong>Historial</strong>, quem mudou cada dado e quando.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>O que significa o Tipo de uma pessoa?</strong> Cada pessoa aparece como <strong>Lead</strong>, <strong>Activo</strong> (Ativo) ou <strong>Recurrente</strong> (Recorrente). <strong>Lead</strong> é uma pessoa sem nenhuma transação; <strong>Activo</strong>, uma pessoa com pelo menos uma transação; e <strong>Recurrente</strong>, uma pessoa com uma assinatura.</p>
 === FIN ===
@@ -1013,6 +1135,7 @@ Relacionados: o-que-e-personas, como-filtrar-um-grupo-de-pessoas, onde-ver-os-ca
 <p><strong>Quais pessoas são exportadas?</strong> Se você marcou linhas, só elas. Se não marcou nada ou escolheu a base inteira, as que atendem aos filtros, à busca e às datas. Pessoas marcadas como spam não são exportadas.</p>
 <p><strong>O filtro "Solo contactables" é respeitado?</strong> Não. O arquivo pode incluir pessoas não contatáveis mesmo com o filtro ativo; revise-o antes de usá-lo em um envio.</p>
 <p><strong>Os campos personalizados saem?</strong> Sim, como colunas, ao exportar com <strong>Base de datos en tiempo real</strong>.</p>
+<p><strong>Como sei quantas pessoas selecionei?</strong> Pelo contador verde ao lado da paginação. Ele fica em 0 até você marcar linhas ou selecionar toda a base.</p>
 === FIN ===
 ```
 
@@ -1042,6 +1165,7 @@ Relacionados: o-que-e-personas, como-baixar-um-grupo-de-pessoas, como-excluir-um
 <p><strong>Por que vejo poucas pessoas ao entrar?</strong> O período inicial é o mês atual. Ao aplicar um filtro ou busca, ele passa para <strong>ALL</strong> (todas as datas).</p>
 <p><strong>Por que os totais não batem com Segmentos?</strong> "Solo contactables" deixa de fora hard bounces, descadastros e e-mails desativados.</p>
 <p><strong>O que mostra o widget de origem?</strong> O primeiro cadastro da pessoa. Se você filtrar por outro widget e ela aparecer, é porque também pertence a ele.</p>
+<p><strong>O total inclui as pessoas não contactáveis?</strong> Passe o mouse sobre o ícone de informação ao lado de <em>"Total de personas que coinciden"</em> (Total de pessoas correspondentes): ele diz se o total as inclui, conforme "Solo contactables" (Apenas contactáveis) esteja ativo.</p>
 === FIN ===
 ```
 
@@ -1279,6 +1403,7 @@ Relacionados: o-que-e-personas, como-ver-as-transacoes-e-assinaturas-de-uma-pess
 <h2>Perguntas frequentes</h2>
 <p><strong>Por que a opção Electrónica não aparece?</strong> Ela fica disponível se a pessoa tem um cartão salvo em um gateway que permite cobranças manuais, ou se sua organização pode emitir Pix ou boleto. Se nenhuma das duas se aplica, ela fica desativada; use <strong>Manual</strong> para um pagamento já recebido.</p>
 <p><strong>Modo enhanced e Modo de reintentos são salvos?</strong> Não: por enquanto a assinatura é criada sem eles.</p>
+<p><strong>Por que não vejo um cartão salvo da pessoa?</strong> Os cartões salvos na AvalPay ou na CardNet aparecem em <strong>Métodos de pago</strong> (Métodos de pagamento) do perfil, mas não são oferecidos para cobrar aqui.</p>
 === FIN ===
 ```
 
@@ -1314,6 +1439,8 @@ Relacionados: o-que-e-personas, como-criar-uma-transacao-ou-assinatura-pelo-perf
 <p><strong>Uso para o mês atrasado de um doador mensal?</strong> Não: criaria uma doação separada. Gere um boleto pela assinatura ou aplique a doação à assinatura.</p>
 <p><strong>Por que a cobrança não é criada?</strong> O motivo aparece em vermelho. O mais comum é a pessoa não ter CPF ou CNPJ cadastrado.</p>
 <p><strong>Por que não vejo Pix nem boleto?</strong> Seu usuário precisa da permissão correspondente e sua organização, de um gateway de Pix ou boleto ativo.</p>
+<p><strong>Posso enviar o Pix por WhatsApp?</strong> Sim. Ao clicar em "Enviar al donante" (Enviar ao doador) você escolhe o <strong>Canal</strong>: <strong>Email</strong> (a AFRUS escreve o e-mail e adiciona a chave) ou <strong>WhatsApp</strong>, se sua organização tem o WhatsApp Business conectado e um modelo aprovado pela Meta sem cabeçalho de imagem, vídeo ou documento. Com WhatsApp você escolhe a <strong>Plantilla</strong> (Modelo), preenche as variáveis ("Usar código Pix" coloca a chave), confere a <strong>Vista previa</strong> (Pré-visualização) e envia.</p>
+<p><strong>Em que horário aparece o vencimento do Pix?</strong> Sempre no horário de São Paulo, com o fuso indicado (por exemplo, GMT-3).</p>
 === FIN ===
 ```
 
@@ -1339,6 +1466,7 @@ Relacionados: o-que-e-personas, como-ver-os-eventos-de-uma-pessoa, como-enviar-l
 <h2>Perguntas frequentes</h2>
 <p><strong>Por que não foi enviado?</strong> Só é enviado se a pessoa aceitou o canal e pode ser contatada: por exemplo, não é enviado se ela não tem e-mail, se o e-mail voltou ou se pediu para não receber e-mails.</p>
 <p><strong>Onde vejo o que foi enviado?</strong> Na aba <strong>Eventos</strong> do perfil.</p>
+<p><strong>Posso enviar por WhatsApp?</strong> Não. Pelo perfil, esta mensagem é enviada só por e-mail. O WhatsApp só está disponível para enviar a chave de um Pix pendente com "Enviar al donante", com um modelo aprovado pela Meta.</p>
 === FIN ===
 ```
 
@@ -1364,5 +1492,61 @@ Relacionados: o-que-e-personas, como-criar-um-pix-ou-boleto-avulso, como-ver-as-
 <h2>Perguntas frequentes</h2>
 <p><strong>Quais doações podem ser aplicadas?</strong> Uma doação única aprovada e não reembolsada, da mesma pessoa e na mesma moeda, do mês atual ou dos dois anteriores.</p>
 <p><strong>Por que não há nada para escolher?</strong> Porque a pessoa não tem cobranças de assinatura não pagas no mês dessa doação.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como ver o histórico de alterações de uma pessoa
+Slug: como-ver-o-historico-de-alteracoes-de-uma-pessoa
+Categoría: Personas
+Resumen: Aprenda a ver na aba Historial quem mudou cada dado de uma pessoa, quando e qual era o valor anterior.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-personas, como-ver-os-eventos-de-uma-pessoa, o-que-voce-ve-no-perfil-de-uma-pessoa
+--- CUERPO (HTML) ---
+<p><em>Os nomes de tela aparecem como na versão em espanhol do console.</em></p>
+<p>A aba <strong>Historial</strong> (Histórico) do perfil mostra cada alteração nos dados da pessoa: quem fez, quando, e o valor anterior e o novo.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra o perfil.</strong> Em <strong>Personas</strong>, clique no <strong>ID</strong> da pessoa.</li>
+<li><strong>Entre na aba Historial.</strong> É a última, depois de <strong>Eventos</strong>. Você verá a tabela <em>Historial de cambios</em> (Histórico de alterações).</li>
+<li><strong>Leia cada linha.</strong> <strong>Fecha</strong> (Data), <strong>Modificado por</strong> (Alterado por — o usuário, ou <strong>Sistema</strong> se não foi alguém da sua equipe), <strong>Campo</strong>, <strong>Antes</strong> e <strong>Después</strong> (Depois). Um valor vazio aparece como <strong>(vacío)</strong> (vazio); nas tags você verá <strong>Etiqueta añadida</strong> (Tag adicionada) ou <strong>Etiqueta eliminada</strong> (Tag removida).</li>
+<li><strong>Mude de página ou o número de linhas.</strong> Você pode ver 10, 25, 50 ou 100 alterações por página.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>Posso ver quem mudou o e-mail de uma pessoa?</strong> Sim: procure a linha com o campo <strong>Correo electrónico</strong> (E-mail).</p>
+<p><strong>O que significa não haver linhas?</strong> Se você vir <em>"Aún no hay cambios registrados"</em> (Ainda não há alterações registradas), ainda não há alterações no histórico dessa pessoa.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: O que você vê no perfil de uma pessoa
+Slug: o-que-voce-ve-no-perfil-de-uma-pessoa
+Categoría: Personas
+Resumen: Aprenda o que a aba Contacto mostra: tratamento, gênero, empresa, site, status do lead e métodos de pagamento.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-e-personas, como-ver-o-historico-de-alteracoes-de-uma-pessoa, onde-ver-os-campos-personalizados-de-uma-pessoa, como-criar-uma-transacao-ou-assinatura-pelo-perfil
+--- CUERPO (HTML) ---
+<p><em>Os nomes de tela aparecem como na versão em espanhol do console.</em></p>
+<p>A aba <strong>Contacto</strong> (Contato) do perfil reúne os dados da pessoa.</p>
+<h2>Información Básica e Más información</h2>
+<ul>
+<li><strong>Tratamiento</strong> (Tratamento: <strong>Sr.</strong>, <strong>Sra.</strong> ou <strong>Sres.</strong>) e <strong>Género</strong> (Gênero: <strong>Masculino</strong> ou <strong>Femenino</strong>), em <strong>Información Básica</strong> (Informação Básica). Eles são escolhidos em "Editar".</li>
+<li><strong>Empresa</strong> e <strong>Sitio web</strong> (Site), em <strong>Más información</strong> (Mais informação), com "-" se estiverem vazios.</li>
+<li><strong>Estado del lead</strong> (Status do lead), em <strong>Más información</strong>, em cor. Passe o mouse por cima para ver o que significa: por exemplo, <strong>Donante</strong> (Doador — fez pelo menos uma doação), <strong>Recurrente</strong> (Recorrente — tem uma assinatura de doação recorrente ativa) ou <strong>Abandonado</strong> (começou uma doação, mas não a concluiu).</li>
+</ul>
+<h2>Métodos de pago (Métodos de pagamento)</h2>
+<p>Cada cartão salvo aparece com o logo e o nome da bandeira e os últimos 4 dígitos. Abra-o para ver <strong>Número de tarjeta</strong> (Número do cartão), <strong>Fecha de vencimiento</strong> (Data de validade) e <strong>Pasarela de pago</strong> (Gateway de pagamento). Só aparecem os cartões que o gateway tem salvos e que podem ser usados de novo; se não houver, você verá <em>"No hay métodos de pago registrados"</em> (Nenhum método de pagamento registrado).</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Tipo é o mesmo que Estado del lead?</strong> Não. <strong>Tipo</strong> (<strong>Lead</strong>, <strong>Activo</strong>, <strong>Recurrente</strong>) é a etiqueta do cabeçalho e o filtro da lista; <strong>Estado del lead</strong> aparece na aba <strong>Contacto</strong> e tem mais valores.</p>
+<p><strong>Posso cobrar com qualquer cartão de Métodos de pago?</strong> Não com os salvos na AvalPay ou na CardNet: eles aparecem aqui, mas não são oferecidos ao cobrar pelo perfil.</p>
+<p><strong>Por que não consigo salvar um e-mail novo?</strong> Se você vir <em>"Este correo ya está en uso por otro contacto"</em> (Este e-mail já está em uso por outro contato), esse e-mail já pertence a outra pessoa da sua base.</p>
 === FIN ===
 ```

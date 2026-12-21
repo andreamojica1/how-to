@@ -13,6 +13,20 @@ También disponible en [inglés](./procesos-en-ejecucion-guide.en.md) y [portugu
 - Qué es Procesos en ejecucion y para qué sirve
 - Qué información encuentro allí y cómo analizarla
 - Qué hacer si un proceso no termina
+- Qué tipos de proceso aparecen (incluida la verificación de donantes de Compliance) y dónde ver los Pix, boletos y remesas
+
+### [Guía de Pix y boletos Pagar.me](./pix-y-boletos-guide.md)
+
+También disponible en [inglés](./pix-y-boletos-guide.en.md) y [portugués](./pix-y-boletos-guide.pt.md).
+
+- Qué son los trackers **Pix**, **Boletos Pagar.me** y **Pix Automático** (solo organizaciones de Brasil)
+- Cómo seguir un proceso de cobro a un segmento
+- Cómo descargar el archivo y enviar los cobros
+- Cómo ver el detalle por persona: estados y motivos
+
+### Boletos Itaú
+
+**Trackers > Boletos Itaú** abre la misma pantalla que **Follow up > Boleto Itaú**. Está documentada en la [Guía de Boleto Itaú](../follow-up/boleto-itau-guide.md).
 
 ### [Guía de Logs de interacciones](./logs-de-interacciones-guide.md)
 
@@ -44,4 +58,4 @@ También disponible en [inglés](./monitor-de-interacciones-guide.en.md) y [port
 
 ---
 
-*Última actualización: 2026-10-26*
+*Última actualización: 2026-12-21*

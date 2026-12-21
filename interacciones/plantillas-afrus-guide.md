@@ -75,7 +75,8 @@ Mira la columna **Propietario**:
 
 - **En un Blast:** en el paso de contenido, entra a **Galería de plantillas** y haz clic en "Usar Plantilla". Después puedes ajustarla en el editor.
 - **En un autoresponder:** en el paso **Diseño**, elige **Galería de diseños**.
-- **En flujos de trabajo y landings:** también aparecen las plantillas del tipo que corresponde.
+- **En un flujo de trabajo:** en un paso **Enviar correo**, haz clic en "Editar correo" y entra a **Galería**. Te lo explicamos en [Cómo configurar un correo en un flujo](./flujos-de-trabajo-guide.md#cómo-configurar-un-correo-en-un-flujo).
+- **En landings:** también aparecen las plantillas del tipo que corresponde.
 
 En las galerías de correo aparecen las plantillas de tipo **Email**: las genéricas y las de tu organización.
 
@@ -98,4 +99,4 @@ No. Las plantillas de **Organización** son solo tuyas. Las **Genéricas** son l
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-27*
+*Última actualización: 2026-12-21*

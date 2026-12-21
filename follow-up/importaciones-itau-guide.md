@@ -49,7 +49,7 @@ Verás el diálogo **Importación en proceso**: *"El proceso de importación com
 
 ### Qué hace AFRUS con el archivo
 
-Por cada línea del archivo, AFRUS identifica a la persona del boleto. Si tiene CEP, tipo y número de documento, registra una **donación exitosa** por el valor del boleto, en reales (BRL), con método boleto, en la campaña y el widget elegidos. Si le faltan esos datos, la línea queda en **Error** y el boleto aparece como **Pagado - no registrado** en **Follow up > Boleto Itaú**.
+Por cada línea del archivo, AFRUS identifica a la persona del boleto. Si tiene CEP, tipo y número de documento, registra una **donación exitosa** por el valor del boleto, en reales (BRL), con método boleto, en la campaña y el widget elegidos. Si le faltan esos datos, la línea queda en **Error** y el boleto aparece en la etapa **Pagado, no registrado** en **Follow up > Boleto Itaú**, donde puedes corregir los datos y registrar la donación.
 
 La importación queda finalizada cuando todas las líneas terminaron de procesarse.
 
@@ -96,4 +96,4 @@ No. Solo aparecen campañas activas.
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-10-27*
+*Última actualización: 2026-12-21*

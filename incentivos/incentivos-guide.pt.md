@@ -210,6 +210,8 @@ Para criá-lo:
 4. **Adicione um único passo.** Escolha **Enviar correo** (Enviar e-mail), escreva sua mensagem e anexe o arquivo, se precisar. Com um único passo funciona melhor.
 5. **Ative o fluxo antes de publicar** seus presentes.
 
+Para conhecer todos os gatilhos e quem entra com cada um, consulte [Como definir quem entra em um fluxo](../interacciones/flujos-de-trabajo-guide.pt.md#como-definir-quem-entra-em-um-fluxo) no guia de Fluxos de trabalho.
+
 > **Importante:** se não houver um fluxo ativo, a entrega fica **Con problema** (Com problema). A AFRUS tenta de novo várias vezes nas horas seguintes; então, se você criar o fluxo a tempo, o presente chega.
 
 ## Quais incentivos exigem um workflow
@@ -307,4 +309,4 @@ Sim.
 
 > **[Voltar ao índice da seção](./README.md)** · **[Voltar ao índice geral](../README.md)**
 
-*Última atualização: 2026-10-27*
+*Última atualização: 2026-12-21*

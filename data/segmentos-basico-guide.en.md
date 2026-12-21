@@ -1,6 +1,6 @@
 # Basic segments guide
 
-With this guide you will be able to build groups of people from your database (for example, people who donated to a campaign or who have a certain tag), save them, and use them to send messages, tag people or download their data.
+With this guide you will be able to build groups of people from your database (for example, people who donated to a campaign or who have a certain tag), save them, and use them to send messages, tag people or download their data. If your organization is in Brazil, you will also be able to charge them by Pix or boleto.
 
 *Module: Data · Menu: **Data > Segmentos > Básico** (also in **Interacciones > Segmentos > Básico**) · Audience: fundraising, communications and data teams*
 
@@ -21,6 +21,7 @@ When you open it you will see the **Incluir** (Include) column with the criteria
 - **Knowing how many people meet a condition.** For example, how many people have a tag or came in through a form.
 - **Sending messages to a group.** You save the segment and choose it as the recipient of an email or WhatsApp Blast.
 - **Making changes to the whole group at once.** Tag people, turn on opt-in, or download the data of all those people without doing it one by one.
+- **Charging a whole group (organizations in Brazil only).** Generate a Pix or a Pagar.me boleto for each person, create monthly donations with Pix Automático or boleto, or prepare the bank remittance file (CNAB) for the bank.
 
 ---
 
@@ -88,6 +89,7 @@ Once you have your group, you can:
 - **Save it** to use later (see "How to create a segment").
 - **Send it a message.** When you create an email or WhatsApp Blast, in **Seleccionar segmento** (Select segment) choose the **Mis segmentos** tab and your segment. People are calculated at the moment of sending, with the most recent data.
 - **Use the "Acciones" menu** to tag, turn on opt-in, see the list, download it or delete those people. Each one is explained below.
+- **Charge them by Pix or boleto (organizations in Brazil only).** See "How to generate Pix or boleto for a segment" and "How to generate the bank remittance file (CNAB)".
 
 > **Keep in mind:** the "Acciones" menu is only active when the counter has at least one person.
 
@@ -118,6 +120,9 @@ More details in the [Tags guide](./tags-guide.en.md).
 All these actions are in the "Acciones" (Actions) menu on the segment screen, and they apply to **all** the people in the group.
 
 ![Acciones menu open with Asignar etiqueta, Opt-In, Previsualizar, Exportar and Eliminar](img/para-que-sirve-cada-accion-01.webp)
+<!-- captura desactualizada: en organizaciones de Brasil el menú muestra además "Archivo de remesa bancaria (CNAB)" y "Generar Pix o boleto Pagar.me"; en las demás sigue igual -->
+
+In organizations in Brazil, the menu also shows **Archivo de remesa bancaria (CNAB)** (Bank remittance file (CNAB)) and **Generar Pix o boleto Pagar.me** (Generate Pix or Pagar.me boleto). The second one only appears if your role has permission; see below.
 
 ### Asignar etiqueta (Assign tag)
 
@@ -169,9 +174,123 @@ All these actions are in the "Acciones" (Actions) menu on the segment screen, an
 
 **If you only want to delete the saved segment** (and not the people), go to **Mis segmentos** and use the trash icon on its row.
 
-### Generar Archivos de Remessa (Boleto Brasil)
+### Generar Pix o boleto Pagar.me (Generate Pix or Pagar.me boleto, Brazil only)
 
-**Only applies to organizations in Brazil that collect with boleto.** If your organization doesn't collect with boleto, you don't need this option.
+**Creates a charge for each person in the segment:** a Pix, a Pagar.me boleto or a monthly donation (with Pix Automático or with boleto). We explain it step by step in "How to generate Pix or boleto for a segment".
+
+### Archivo de remesa bancaria (CNAB) (Bank remittance file (CNAB), Brazil only)
+
+**Prepares the Itaú CNAB 400 file for you to upload to your bank.** This option used to be called "Generar Archivos de Remessa (Boleto Brasil)". We explain it in "How to generate the bank remittance file (CNAB)".
+
+## How to generate Pix or boleto for a segment
+
+With this action you create, all at once, a charge for each person in the segment. When it finishes you download a file with the details of each charge.
+
+> **Important:** this option is **only for organizations in Brazil**. Your role must also have the permission that allows refunding transactions, and your organization needs an active gateway for the method you choose. If you don't see the option in the "Acciones" menu, ask your organization's administrator or your CSM for help.
+
+**Before you start:**
+
+- **One-off Pix:** an active Pix gateway.
+- **One-off boleto:** an active Pagar.me boleto gateway.
+- **Monthly recurring with Pix (Pix Automático):** an active Infopago gateway.
+- **Monthly recurring with boleto:** a Pagar.me v5 gateway. To create monthly donations, your role also needs the subscriptions permission.
+- **This action is only in Basic segments.** It doesn't appear in **Data > Segmentos > Avanzado**.
+
+**Part 1 — Build the segment and open the charge**
+
+1. **Build and check the segment.** In **Data > Segmentos > Básico**, choose the criteria and check the **Personas seleccionadas** counter. You can save it first: if you don't, the process will show as *"Segmento sin guardar"* (Unsaved segment).
+
+2. **Open the charge.** Click "Acciones" and choose "Generar Pix o boleto Pagar.me" (Generate Pix or Pagar.me boleto). The **Generar cobros Pix o boleto Pagar.me** (Generate Pix charges or Pagar.me boletos) window opens.
+   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-01 — menú Acciones abierto en una organización de Brasil, con Archivo de remesa bancaria (CNAB) y Generar Pix o boleto Pagar.me -->
+
+**Part 2 — Choose how to charge**
+
+3. **Choose the charge method.** In **Método de cobro** (Charge method), choose **Pix** (each person gets a Pix copy-and-paste code) or **Boleto Pagar.me** (Pagar.me boleto: Pagar.me issues one boleto per person, with its digitable line and its PDF).
+
+4. **Choose the charge type.** In **Tipo de cobro** (Charge type), choose:
+   - **Única** (One-off): a single charge per person.
+   - **Recurrente mensual** (Monthly recurring): a donation charged every month. With **Pix**, it is **Pix Automático**: the person pays the first month when scanning the QR and authorizes the monthly debit in their bank; the QR is valid for 72 hours. With **Boleto Pagar.me**, the first boleto is issued tomorrow morning, then one per month.
+   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-02 — ventana Generar cobros Pix o boleto Pagar.me con Pix y Única elegidos -->
+   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-03 — misma ventana con Pix y Recurrente mensual elegidos, con el texto de Pix Automático (QR de 72 horas) -->
+
+5. **Review the summary.** The window shows who will be charged and who won't, so there are no surprises (see "Who gets the charge and who is skipped"). It updates every time you change the method, the type, the gateway or the amount.
+   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-04 — resumen con En el segmento, Recibirán un Pix, omitidos, Con monto propio, Usan monto por defecto y Total si todos pagan -->
+
+**Part 3 — Fill in the details and confirm**
+
+6. **Choose the gateway (if asked).** The **Pasarela Pix** (Pix gateway) or **Pasarela de boleto** (Boleto gateway) field only appears if your organization has more than one gateway for that method.
+
+7. **Enter the default amount.** In **Monto para quien no tenga uno propio (BRL)** (Amount for those without their own (BRL)), enter the amount that people without their own amount will pay. The minimum is R$ 2.99. This way each person pays what corresponds to them (see "Each person pays their own amount").
+
+8. **Choose the validity or due date.** Depending on what you chose:
+   - **One-off Pix:** in **Vigencia del Pix** (Pix validity), choose **1 día** (1 day), **3 días** (3 days) or **7 días (máximo)** (7 days (maximum)). The default is 1 day.
+   - **One-off boleto:** in **Vence en (días)** (Due in (days)), enter between 1 and 30 days. The default is 3.
+   - **Monthly recurring boleto:** in **Día de cobro** (Charge day), you can choose a day of the month from 1 to 28. If you leave it empty, the standard day is used.
+   - **Pix Automático:** nothing to choose; the QR is valid for 72 hours.
+
+9. **Choose the campaign and the form.** Pick an option in **Campaña** (Campaign; only active ones appear) and in **Formulario** (Form; only the active ones of that campaign). Both are required. If the campaign has only one form, it is chosen automatically.
+
+10. **Add a description (optional).** In **Descripción (opcional)** (Description (optional)) you can write up to 255 characters.
+
+11. **Confirm.** Check the final line with the gateway and the **Total si todos pagan** (Total if everyone pays), and click "Generar N Pix" (Generate N Pix), "Generar N boletos" (Generate N boletos) or "Crear N suscripciones" (Create N subscriptions), where N is the number of people who will get the charge. The button turns on when the gateway, campaign, form and a valid amount are filled in, and at least one person can get the charge.
+
+When it finishes you will see *"Los Pix se están generando"* (The Pix are being generated), *"Los boletos se están generando"* (The boletos are being generated) or *"Las suscripciones se están creando"* (The subscriptions are being created), with the process number and the **En cola** (Queued) status. *"Puedes cerrar esta ventana: el proceso sigue en segundo plano."* (You can close this window: the process keeps running in the background.)
+<!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-05 — ventana Los Pix se están generando con Proceso # · En cola y los botones Cerrar y Ver procesos -->
+
+**Part 4 — Follow the process and send the charges**
+
+12. **Open the tracking.** Click "Ver procesos" (View processes). Depending on the charge, **Trackers > Pix**, **Trackers > Boletos Pagar.me** (Pagar.me boletos) or **Trackers > Pix Automático** opens. There you see the status of each process and, when it finishes, you download the CSV or Excel file with each person's charge. We explain it in the [Pix and boletos guide (Trackers)](../trackers/pix-y-boletos-guide.en.md).
+
+13. **Send the charges to your donors.** The Pix file has each person's Pix copy-and-paste code, and the Pix Automático file has the QR. Send them with your own tools (for example, an email or a WhatsApp message). The boletos file has the digitable line and the PDF of each boleto.
+
+> **Pending confirmation:** whether AFRUS itself sends each person the Pagar.me boleto or the notice of the monthly boleto charge, and where to follow a boleto subscription created from a segment (that window doesn't show "Ver procesos").
+
+> **Can it be undone?** The process screen has no button to stop it or to void the charges already created. Check the segment and the summary carefully before confirming.
+
+### Who gets the charge and who is skipped
+
+The summary in the window shows:
+
+| Summary item | What it means |
+|---|---|
+| **En el segmento** (In the segment) | How many people the segment has |
+| **Recibirán un Pix** (Will get a Pix) | How many people will get the charge |
+| **Se omiten por datos faltantes** (Skipped: missing data) | People missing data: for boleto, **Sin documento, email o dirección** (Missing document, email or address); for Pix Automático, **Sin CPF/CNPJ o nombre** (No CPF/CNPJ or name) |
+| **Con Pix vigente** / **Con boleto vigente** (With a valid Pix / boleto) | People who already have an unexpired Pix or boleto: no new one is created for them |
+| **Omitidos: ya tienen suscripción activa** (Skipped: already subscribed) | In **Recurrente mensual**: people who already donate every month |
+| **Omitidos: ya pagaron un Pix este mes** (Skipped: already paid a Pix this month) | In Pix Automático: people who already paid a Pix this month |
+| **Con monto propio** / **Usan monto por defecto** (With their own amount / Use the default amount) | How many will pay their own amount and how many the amount you entered in the window |
+| **Omitidos: monto inválido** (Skipped: invalid amount) | People whose own amount is not valid or is below the minimum |
+| **Total si todos pagan** (Total if everyone pays) | What you would receive (in BRL) if everyone pays |
+
+> **Keep in mind:** if the segment has more people than the maximum per process, you will see *"El segmento tiene {total} personas y el máximo por proceso es {max}. Divide el segmento para continuar."* (The segment has {total} people and the limit per process is {max}. Split the segment to continue.) And if some people are still waiting for their Pix from another process, you will see *"Algunas personas de este segmento aún esperan su Pix en otro proceso. Espera a que termine."* (Some people of this segment are still waiting for their Pix in another process. Wait for it to finish.)
+
+### Each person pays their own amount
+
+Each person can have **their own charge amount**. If they have one, they are charged that amount; if not, they are charged the **Monto para quien no tenga uno propio (BRL)** you enter in the window. This applies to Pix, Pagar.me boleto, Pix Automático and the bank remittance file (CNAB) generated from a segment.
+
+- **Where it comes from:** it is loaded when you import people, in the **Monto de cobro** (Charge amount) field (see the [Imports guide](./importaciones-guide.en.md)).
+- **Where you see it:** in the person's profile, on the contact tab, **Monto a cobrar** (Charge amount) appears (only if the person has one).
+- **In the tracking:** the process's **Monto** (Amount) column says **Por donante** (Per donor) and, below it, the default amount.
+
+## How to generate the bank remittance file (CNAB)
+
+With this action you prepare the Itaú CNAB 400 file with the people in the segment, to upload it to your bank. **It is not the Pagar.me boleto:** the bank issues the boletos when it processes the file.
+
+> **Important:** this option is **only for organizations in Brazil**. It is in **Data > Segmentos > Básico** and in **Data > Segmentos > Avanzado**.
+
+1. **Open the option.** With your segment built, click "Acciones" and choose "Archivo de remesa bancaria (CNAB)" (Bank remittance file (CNAB)). The **Archivo de remesa bancaria (CNAB)** window opens.
+   <!-- captura pendiente: como-generar-el-archivo-de-remesa-cnab-01 — ventana Archivo de remesa bancaria (CNAB) con su subtítulo, el monto y la Fecha de vencimiento -->
+
+2. **Enter the default amount.** In **Monto para quien no tenga uno propio (BRL)** (Amount for those without their own (BRL)), enter the amount for people without their own amount. The minimum is R$ 2.99. Each person with their own amount pays theirs.
+
+3. **Choose the due date.** In **Fecha de vencimiento** (Expiration date), choose a date after today. By default it is three months from today.
+
+4. **Create the file.** Click "Crear archivo de remessa" (Create remessa file). You will see *"El archivo de Remessa se está generando. En unos minutos podrás descargar el archivo."* (The Remessa file is being generated. In a few minutes you will be able to download the file.)
+
+5. **Download the file.** Click "Ver procesos": **Follow up > Boleto Itaú** opens, where you download the file and follow its boletos. We explain it in the [Boleto Itaú guide](../follow-up/boleto-itau-guide.en.md).
+
+> **Keep in mind:** if you generate the remittance from **Personas** (People), with selected people, the window asks for a single **Monto (BRL)** (Amount (BRL)) for everyone.
 
 ---
 
@@ -182,6 +301,7 @@ All these actions are in the "Acciones" (Actions) menu on the segment screen, an
 | **Mis Segmentos** columns | ID, **Nombre** (Name), **Descripción** (Description), **Creado en** (Created on), **Actualizado en** (Updated on) |
 | Actions for each saved segment | "Usar" (Use), edit (pencil), copy and delete (trash icon) |
 | Rows per page in **Mis Segmentos** | 10, 25, 50 or 100 |
+| Statuses of a Pix or boleto process (Brazil only) | **En cola** (Queued), **Generando** (Generating), **Completado** (Completed), **Completado con errores** (Completed with errors) and **Fallido** (Failed) |
 
 ## Frequencies and timing
 
@@ -192,6 +312,7 @@ All these actions are in the "Acciones" (Actions) menu on the segment screen, an
 | Advanced segments counter | Once a day |
 | Segment export | Uses data updated once a day |
 | Tagging, export and deletion | In the background; progress shows in "Ver procesos" |
+| Pix or boleto charges (Brazil only) | In the background; the tracking in **Trackers** refreshes every 10 seconds |
 
 ## Known limitations
 
@@ -200,6 +321,7 @@ All these actions are in the "Acciones" (Actions) menu on the segment screen, an
 - **Confusing notice when sending.** The **Mis segmentos** tab of a send says *"Estos segmentos se actualizan cada 24 horas"* (These segments update every 24 hours), but people are actually calculated at the moment of sending.
 - **If saving fails,** the error message may appear in the green success notice. Check that the segment is in **Mis segmentos**.
 - **Copies have the same name.** When you copy a segment, the copy has the same name as the original: rename it with the pencil.
+- **"Generar Pix o boleto Pagar.me" is only in Basic.** Advanced only has the bank remittance file (CNAB).
 
 ## Frequently asked questions
 
@@ -215,8 +337,17 @@ Not directly. Open it with "Usar", adjust the criteria and save it: a new segmen
 **What's the difference between deleting a segment and the "Eliminar" action?**
 The trash icon in **Mis segmentos** deletes only the saved segment. The "Eliminar" action in the "Acciones" menu deletes the people from your database.
 
+**Why don't I see "Generar Pix o boleto Pagar.me"?**
+There are three possible reasons: your organization is not in Brazil, your role doesn't have the permission that allows refunding transactions, or you are in Advanced segments (the option is only in Basic).
+
+**Does AFRUS send the Pix to each donor?**
+No. You download the file from **Trackers > Pix** (or **Trackers > Pix Automático** for the QR) and send it with your own tools.
+
+**What's the difference between the Pagar.me boleto and the CNAB remittance?**
+With the Pagar.me boleto, Pagar.me issues one boleto per person and you download it with its digitable line and its PDF. With the CNAB remittance, AFRUS prepares a file for you to upload to Itaú, and the bank issues the boletos when it processes it.
+
 ---
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-21*

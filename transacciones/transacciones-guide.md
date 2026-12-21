@@ -1,6 +1,6 @@
 # Guía de Transacciones
 
-Después de leer esta guía sabrás qué es el módulo Transacciones, para qué sirve y cómo agradecer con IA, reembolsar, marcar fraude, descargar, filtrar y revisar por qué falló un pago.
+Después de leer esta guía sabrás qué es el módulo Transacciones, para qué sirve y cómo agradecer con IA, reembolsar, confirmar pagos pendientes, marcar fraude, descargar, filtrar, revisar por qué falló un pago y reenviar una transacción a Salesforce.
 
 *Módulo: Transacciones · Menú: **Transacciones** · Audiencia: equipos de recaudación, atención al donante y finanzas*
 
@@ -19,11 +19,13 @@ Las suscripciones en sí (el compromiso de donar cada mes) no están aquí: se v
 - **Limpiar el fraude.** Marca pagos fraudulentos para sacarlos de la lista y de tu base.
 - **Exportar a Excel.** Descarga un grupo de transacciones: las que elijas o todas las que coinciden con tus filtros.
 - **Agradecer con IA.** Envía al donante un correo de agradecimiento redactado con IA.
+- **Mantener Salesforce al día.** Reenvía a Salesforce una transacción que no llegó, si tu organización tiene esa integración.
 
 ## Antes de empezar
 
 - **La lista muestra por defecto el mes en curso** (**MTD**). Cambia el periodo en la barra de fechas si buscas pagos más antiguos.
 - **La lista se actualiza al abrir la pantalla o cambiar un filtro.** No se refresca sola mientras está abierta.
+- **La tabla tiene dos barras de desplazamiento horizontal**, una arriba y otra abajo, que se mueven juntas. Usa la de arriba para llegar a las columnas de la derecha sin bajar hasta el final de la página.
 
 ---
 
@@ -56,21 +58,68 @@ Al terminar verás *Mensaje enviado* / *"El agradecimiento se ha enviado correct
 - que su pasarela permita reembolsos desde AFRUS (si no, la opción **Reembolsar** no aparece);
 - que tu usuario tenga permiso para hacer operaciones bancarias con transacciones. Si no lo tiene, el reembolso falla: pide a un administrador de tu organización que lo haga.
 
-1. **Abre el menú de la fila.** En **Transacciones**, busca la donación, abre el menú de tres puntos al inicio de la fila y elige **Reembolsar**. La misma opción está en el menú de la pestaña **Transacciones** del perfil de la persona y en el **Historico** de una suscripción.
+1. **Abre el menú de la fila.** En **Transacciones**, busca la donación, abre el menú de tres puntos al inicio de la fila y elige **Reembolsar**. La misma opción está en el detalle de la transacción (botón "Reembolsar"), en el menú de la pestaña **Transacciones** del perfil de la persona y en el **Historico** de una suscripción.
    ![Menú de tres puntos de una transacción exitosa con la opción Reembolsar](img/como-reembolsar-una-donacion-01.webp)
-2. **Confirma.** En el diálogo **Reembolsar Cargo** (*"Estas seguro que deseas reembolsar este cargo?"*), pulsa "Confirmar". Si te arrepientes, pulsa "Cerrar".
+2. **Confirma.** En el diálogo **Reembolsar Cargo** (*"Estas seguro que deseas reembolsar este cargo?"*), pulsa "Confirmar". Si te arrepientes, pulsa "Cerrar". Desde el detalle de una donación única el diálogo se llama **Reembolsar transacción**.
 
-Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Reembolsado**. Si la donación tenía un certificado de donación vigente, se anula. Si la pasarela rechaza el reembolso, verás *"Error al reembolsar el cargo."* y la transacción no cambia.
+Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Reembolsado**. Si la donación tenía un certificado de donación vigente, se anula.
 
-> **Importante:** siempre se reembolsa el monto completo. Desde esta pantalla no se pueden hacer reembolsos parciales. Tampoco se pueden reembolsar pagos con **Pix** ni con **boleto** (medios de pago de Brasil): esos se reembolsan fuera de AFRUS.
+**Reembolsos de Pix.** Un Pix cobrado con **Pagar.me v5** también se puede reembolsar desde AFRUS. En ese caso la pasarela necesita un tiempo para devolver el dinero, y verás *"Reembolso solicitado. La pasarela lo está procesando; la transacción se marcará como reembolsada cuando lo confirme."* La transacción pasa a **Reembolsado** cuando la pasarela lo confirma.
+
+> **Importante:** reembolsa los Pix desde el **detalle de la transacción** (clic en el **ID**). Si lo haces desde el menú de la lista, por ahora el aviso dice *"Reembolsado con éxito."* aunque la pasarela todavía esté procesando la devolución. El reembolso se procesa igual; solo cambia el mensaje.
+<!-- captura pendiente: como-reembolsar-una-donacion-02 — aviso "Reembolso solicitado…" en el detalle de una transacción Pix de Pagar.me v5 -->
+
+**Si el reembolso no se hace**, el aviso te dice por qué:
+
+| Mensaje | Qué hacer |
+|---|---|
+| *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* | Haz el reembolso directamente en la pasarela. |
+| *"Esta pasarela todavía no permite reembolsos desde Afrus."* | Haz el reembolso directamente en la pasarela. |
+| *"Esta transacción ya fue reembolsada."* / *"No queda importe por reembolsar: esta transacción ya tiene un reembolso en proceso o completado."* | No hace falta hacer nada: el reembolso ya existe o está en proceso. |
+| *"Ya hay un reembolso en curso para esta transacción. Inténtalo de nuevo en unos minutos."* | Espera unos minutos y revisa el estado antes de volver a intentarlo. |
+| *"No pudimos confirmar el reembolso. Revisa el estado de la transacción en unos minutos antes de intentarlo de nuevo."* | Espera unos minutos y revisa si la transacción ya está en **Reembolsado**. |
+| *"La pasarela rechazó el reembolso. Revisa el motivo en la pasarela (por ejemplo, saldo insuficiente) e inténtalo de nuevo."* | Revisa tu cuenta en la pasarela, resuelve el motivo y vuelve a intentarlo. |
+| *"No tienes permiso para reembolsar transacciones."* | Pide a un administrador de tu organización que haga el reembolso. |
+| *"AvalPay solo permite reembolsos dentro de las 24 horas posteriores al cobro."* | Ya pasó el plazo de AvalPay: gestiona la devolución directamente con AvalPay. |
+| *"AvalPay solo permite reembolsar desde Afrus los cobros con tarjeta."* / *"Los pagos PSE no se pueden reembolsar desde Afrus…"* | Gestiona la devolución con el banco o con AvalPay. |
+
+> **Importante:** siempre se reembolsa el monto completo. Desde esta pantalla no se pueden hacer reembolsos parciales.
 
 > **¿Se puede deshacer?** No. El dinero se devuelve en la pasarela y no hay opción para revertir el reembolso.
 
 > **Ten en cuenta:**
 > - **Cuánto tarda el dinero en llegar al donante:** depende del banco. Algunos hacen la devolución en 3 días y otros pueden tardar hasta 30 días hábiles.
 > - **Plazo para reembolsar:** desde AFRUS puedes hacer reembolsos hasta 24 horas después del cobro. Si ya pasó ese tiempo, escribe a tu proveedor de la pasarela de pagos. Si usas la pasarela de pagos de AFRUS, escribe a soportepagos@afrus.ai y el equipo de AFRUS hará la devolución.
+>
+> **Pendiente de confirmar:** si el plazo de 24 horas aplica a todas las pasarelas. La consola solo muestra ese límite para AvalPay.
 > - **Si falla:** espera unos minutos y revisa el estado de la transacción antes de volver a intentarlo. Volver a intentarlo sobre el mismo cobro nunca lo reembolsa dos veces.
 > - **Suscripciones:** reembolsar un **Cargo** no cancela la suscripción. Si quieres detener los cobros futuros, cancela la suscripción directamente en **Suscripciones**.
+
+## Cómo confirmar o rechazar una transacción pendiente de confirmación
+
+Algunas transacciones quedan en **Pendiente de confirmación**: tu equipo decide si se cobran o no.
+
+1. **Busca la transacción.** En **Transacciones**, busca las que tienen el estado **Pendiente de confirmación**. Puedes usar el filtro **Estados**.
+2. **Elige la acción.** Abre el menú de tres puntos al inicio de la fila y elige **Confirmar transacción** o **Rechazar transacción**. Las mismas opciones están en el detalle de la transacción.
+<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-01 — menú de tres puntos de una transacción Pendiente de confirmación con Confirmar transacción y Rechazar transacción -->
+3. **Confirma.** El diálogo muestra el ID de la transacción (*"Estás a punto de confirmar la transacción con ID…"*). Revisa que sea la correcta y acepta.
+
+Al terminar verás *"Transacción confirmada con éxito."* o *"Transacción rechazada con éxito."*.
+
+**Si no se puede confirmar**, el aviso te dice por qué:
+
+| Mensaje | Qué hacer |
+|---|---|
+| *"Esta transacción no tiene una tarjeta guardada y no se puede cobrar. Recházala."* | Recházala con **Rechazar transacción**. |
+| *"Esta transacción no tiene datos de pago y no se puede cobrar. Recházala."* | Recházala con **Rechazar transacción**. |
+| *"La pasarela rechazó el cobro y la transacción quedó como fallida."* | La transacción ya no está pendiente: revisa el motivo en el detalle (ver "Cómo saber la razón del fallo de una transacción"). |
+| *"Esta transacción ya no está pendiente de confirmación."* | Otra persona de tu equipo ya la confirmó o la rechazó. Actualiza la página para ver su estado. |
+| *"No se encontró la transacción."* | Actualiza la página y vuelve a buscarla. |
+
+Si estás en el detalle y el estado cambió, la página se recarga sola a los pocos segundos para mostrar el estado nuevo.
+<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-02 — aviso con el motivo por el que no se pudo confirmar una transacción -->
+
+> **¿Se puede deshacer?** Confirmar hace el cobro al donante. Si te equivocas, puedes reembolsarlo después (ver "Cómo reembolsar una donación").
 
 ## Cómo reenviar la clave Pix de una donación pendiente
 
@@ -84,8 +133,8 @@ Al terminar verás *"Reembolsado con éxito."* y la transacción pasará a **Ree
    ![Detalle de una transacción Pix pendiente con el panel Clave Pix y los botones Copiar clave y Enviar al donante (datos del donante difuminados)](img/como-reenviar-una-clave-pix-01.webp)
 
 3. **Revisa el estado de la clave.** El panel puede mostrar:
-   - **La clave copia y pega con su fecha de validez:** puedes copiarla con "Copiar clave" o enviarla con "Enviar al donante".
-   - **Vencida:** ya no se puede pagar; copiar y enviar quedan desactivados.
+   - **La clave copia y pega con su fecha de validez** (*"Válido hasta…"*): puedes copiarla con "Copiar clave" o enviarla con "Enviar al donante". La fecha se muestra siempre en hora de São Paulo, con la zona indicada (por ejemplo, GMT-3), no en la hora de tu computadora.
+   - **Vencida:** ya no se puede pagar; copiar y enviar quedan desactivados. Crea un Pix nuevo para el donante con "Nueva transacción" en su perfil (ver "Cómo crear un Pix o un boleto puntual" en la guía de Personas) o envíale tu página de donación.
    - **Sin clave guardada:** no hay nada que reenviar. Crea un Pix nuevo desde el perfil de la persona (ver la guía de Personas) o envíale el enlace de tu página de donación.
 
 4. **Envía la clave al donante.** Pulsa "Enviar al donante". Se abre la ventana **Enviar un mensaje al donante** con el asunto y la clave ya escritos: puedes enviarla por correo o, si tu organización tiene WhatsApp conectado y una plantilla aprobada, por WhatsApp.
@@ -142,9 +191,11 @@ Al terminar tendrás un archivo de Excel. Si seleccionaste filas sueltas, trae e
    - **Valor** (Mayor que / Igual que / Menor que), que compara el monto convertido a la moneda de tu organización
    - **Campaña**, **Widgets**
    - **CYC** (Con CYC / Sin CYC), para ver donaciones en las que el donante cubrió el costo
+   - **Captador**, para ver las donaciones de un captador F2F o las que no tienen captador (**Sin captador**). Este filtro solo aparece si tu organización tiene captadores en su lista. Los captadores inactivos aparecen con "(Inactivo)".
+   - **Verificación** (**Sin riesgo**, **Por revisar**, **Con riesgo**, **No verificado**), si tu organización tiene Compliance. La lista también muestra la columna **Verificación** (ver [Dónde ves el resultado en Transacciones](../follow-up/compliance-guide.md#dónde-ves-el-resultado-en-transacciones)).
 4. **Limpia cuando quieras.** "Reset" quita todos los filtros.
 
-Al terminar, la tabla y los totales se recalculan. Los filtros quedan en la dirección de la página, así que puedes copiar el enlace y compartir la misma vista con tu equipo.
+Al terminar, la tabla y los totales se recalculan, y cada filtro activo se muestra como una etiqueta (por ejemplo, *Captador: …*). Los filtros quedan en la dirección de la página, así que puedes copiar el enlace y compartir la misma vista con tu equipo.
 
 > **Importante:** si marcas a la vez **Unicas** y **Cargos** en **Tipo**, solo se muestran las únicas. Para ver ambas, deja **Tipo** sin seleccionar.
 
@@ -158,6 +209,45 @@ La lista no tiene una columna de motivo: la razón se ve en el detalle de la tra
 3. **Consulta la respuesta original.** En **Respuesta** > **Respuesta Gateway** está la respuesta de la pasarela, con el código o mensaje de rechazo que envió.
 
 El análisis se genera la primera vez que abres el detalle y después se muestra con la etiqueta **Cacheado**. Si el pago no tiene respuesta de la pasarela, no hay análisis.
+
+## Cómo reenviar una transacción a Salesforce
+
+Úsalo cuando una donación no llegó a Salesforce, por ejemplo porque la integración tuvo un problema de credenciales que ya resolviste.
+
+> **Importante:** el botón "Reenviar a Salesforce" solo aparece si tu organización tiene la integración con Salesforce configurada para donaciones y tu usuario tiene permiso para hacer operaciones bancarias con transacciones. Si no lo ves, pide ayuda a un administrador de tu organización o a tu CSM.
+
+1. **Abre el detalle.** En **Transacciones**, haz clic en el **ID** de la transacción o elige **Detalles** en el menú de tres puntos.
+2. **Pulsa "Reenviar a Salesforce".** Está en la fila de botones de acciones del detalle, junto a "Reembolsar".
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-01 — detalle de una transacción con el botón Reenviar a Salesforce en la fila de acciones -->
+3. **Lee el aviso y confirma.** En **¿Reenviar a Salesforce?** verás *"La transacción se enviará de nuevo a Salesforce. Si ya había llegado, se creará un segundo registro. ¿Deseas continuar?"*. Pulsa "Confirmar", o "Cancelar" si no estás seguro.
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-02 — diálogo de confirmación ¿Reenviar a Salesforce? -->
+4. **Revisa el resultado.** Si todo salió bien verás **Enviada a Salesforce** (*"Salesforce aceptó la transacción."*) y el número del registro creado (*"Registro en Salesforce: …"*). Si no, verás **No se pudo reenviar a Salesforce** con el motivo y, cuando Salesforce responde, su código de error y los campos que fallaron (*"Campos: …"*).
+<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-03 — resultado No se pudo reenviar a Salesforce con el código de error y los campos -->
+
+> **¿Se puede deshacer?** No. Si la transacción ya estaba en Salesforce, el reenvío crea un segundo registro y tendrás que borrarlo en Salesforce. Antes de reenviar, búscala en Salesforce.
+
+**Motivos más frecuentes si no se reenvía:**
+
+| Mensaje | Qué hacer |
+|---|---|
+| *"Salesforce tardó demasiado en responder. Revisa en Salesforce si el registro se creó antes de reenviar."* | Busca la transacción en Salesforce. Reenvíala solo si no está. |
+| *"A la integración con Salesforce le falta el usuario, la contraseña o el token de seguridad."* / *"Salesforce rechazó las credenciales de la integración…"* / *"No se puede leer la contraseña guardada de Salesforce…"* | Actualiza las credenciales de la integración con Salesforce y vuelve a intentarlo. |
+| *"Salesforce no aceptó la transacción."* | Revisa el código de error y los campos que muestra el resultado: suelen indicar un dato que falta o que Salesforce no acepta. |
+| *"El servicio que envía a Salesforce no está disponible. Inténtalo de nuevo en unos minutos."* | Espera unos minutos y vuelve a intentarlo. |
+| *"Tu rol no permite reenviar transacciones."* | Pide a un administrador de tu organización que lo haga. |
+| *"Esta organización no tiene la integración con Salesforce configurada para donaciones."* | Pide a tu CSM que revise la integración. |
+| *"Esta transacción es de una pasarela retirada y no se puede reenviar."* | Esta transacción no se puede reenviar. |
+
+## Qué ves en el detalle de una transacción
+
+Al abrir una transacción (clic en el **ID** o **Detalles**) ves sus datos y, según el caso:
+
+- **Tarjeta CYC:** si el donante cubrió el costo de la transacción, una tarjeta **CYC** muestra **Donación**, **Costo cubierto** y **Total cobrado**, en la moneda de la transacción.
+- **Panel Clave Pix:** en las transacciones con Pix, la clave copia y pega y su vigencia (ver "Cómo reenviar la clave Pix de una donación pendiente").
+- **Resultado de suscripción** y **Respuesta:** la explicación con IA y la respuesta de la pasarela (ver "Cómo saber la razón del fallo de una transacción").
+- **Tarjeta Verificación del donante:** si tu organización tiene Compliance, muestra el resultado de la revisión del donante en listas AML o el botón "Verificar donante" (ver [Cómo verificar al donante de una transacción](../follow-up/compliance-guide.md#cómo-verificar-al-donante-de-una-transacción)).
+- **Botones de acciones:** según el estado y tus permisos, "Reembolsar", **Confirmar transacción** / **Rechazar transacción** y "Reenviar a Salesforce".
+<!-- captura pendiente: que-ves-en-el-detalle-de-una-transaccion-01 — detalle de una transacción con la tarjeta CYC (Donación, Costo cubierto, Total cobrado) -->
 
 ---
 
@@ -183,7 +273,7 @@ La suscripción en sí (el registro "madre", **Recurrente**) no aparece en esta 
 | **Reembolsado** | El pago se devolvió al donante |
 | "PRENOTIFICATION_OK" | Se muestra así, con texto técnico, para transacciones prenotificadas |
 
-Las transacciones en **Fraude**, **Cancelada** o **Contracargo** no aparecen en **Transacciones**. Las de fraude se ven en **Follow up > Radar - monitor de fraude**.
+Las transacciones en **Fraude**, **Cancelada** o **Contracargo** no aparecen en **Transacciones**. Las de fraude se ven en **Follow up > Radar - monitor de fraude**. Las de **Contracargo** se ven con ese estado, en color naranja, en la pestaña **Transacciones** del perfil de la persona y en los resultados del buscador.
 
 ## Preguntas frecuentes
 
@@ -194,10 +284,19 @@ No. Desde AFRUS siempre se reembolsa el monto completo de la transacción.
 Aparece solo en transacciones **Exitoso** cuya pasarela permite reembolsos desde AFRUS.
 
 **¿Dónde veo qué captador hizo una donación F2F?**
-En la columna **Captador** de la tabla de Transacciones. Desplaza la tabla hacia la derecha para verla. Más detalles en la guía de Captadores (F2F).
+En la columna **Captador** de la tabla de Transacciones. Usa la barra de desplazamiento de arriba de la tabla para llegar a ella sin bajar. La columna y el filtro **Captador** solo aparecen si tu organización tiene captadores en su lista. Más detalles en la guía de Captadores (F2F).
 
 **¿Puedo reembolsar un Pix o un boleto?**
-No desde AFRUS. Desde la consola solo se reembolsan cobros con tarjeta aprobados.
+Un Pix cobrado con **Pagar.me v5**, sí: el reembolso queda primero como solicitado y la transacción pasa a **Reembolsado** cuando la pasarela lo confirma. Si la pasarela de un pago no permite reembolsarlo desde AFRUS, verás *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* y tendrás que hacerlo directamente en la pasarela.
+
+**¿Por qué no puedo confirmar una transacción pendiente?**
+El aviso te dice el motivo. Si la transacción no tiene tarjeta guardada ni datos de pago, no se puede cobrar: recházala. Ver "Cómo confirmar o rechazar una transacción pendiente de confirmación".
+
+**¿Dónde veo los contracargos?**
+En la pestaña **Transacciones** del perfil de la persona y en el buscador, con el estado **Contracargo**. No aparecen en la lista de **Transacciones**.
+
+**¿Dónde exporto las transacciones marcadas como fraude?**
+En **Follow up > Radar - monitor de fraude**. Consulta la guía del Radar.
 
 **¿Marcar como fraude devuelve el dinero?**
 No. Solo cambia el estado en AFRUS. Si además necesitas devolver el pago, reembólsalo antes de marcarlo como fraude.
@@ -209,4 +308,4 @@ En **Suscripciones**. En Transacciones ves cada cobro (**Cargo**) que generan.
 
 > **[Volver al índice de la sección](./README.md)** · **[Volver al índice general](../README.md)**
 
-*Última actualización: 2026-12-02*
+*Última actualización: 2026-12-21*

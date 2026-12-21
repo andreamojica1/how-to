@@ -1,8 +1,8 @@
 # Campaigns guide
 
-After reading this guide you will know what a campaign is in AFRUS, what it is for, how to link widgets and a thank-you page to it, how to show its progress and donors on your website, and how to measure its return with costs, Analytics and KPI Merge Tags.
+After reading this guide you will know what a campaign is in AFRUS, what it is for, how to link widgets and a thank-you page to it, how to show its progress and donors on your website, and how to measure its return with costs (in each campaign or all together in **Fundraising > Costos**), Analytics and KPI Merge Tags.
 
-*Module: Campaigns · Menu: **Fundraising > Campañas** · Audience: fundraising, digital marketing and leadership teams*
+*Module: Campaigns · Menu: **Fundraising > Campañas** and **Fundraising > Costos** · Audience: fundraising, digital marketing and leadership teams*
 
 > **About the labels in this guide:** buttons, fields and menus are written exactly as they appear in the Spanish version of the console, with an English explanation where it helps.
 
@@ -20,6 +20,7 @@ You find your campaigns in **Fundraising > Campañas**. From the list you can cr
 - **Measuring your widgets' conversion.** The **Tasa de conversión** (Conversion rate) compares donations and registrations with the number of times the campaign's widgets were shown.
 - **Using a shared thank-you page** for every campaign widget that uses it.
 - **Measuring return.** You record the campaign's costs and see ROI, cost per transaction, cost per recurring donor, Lifetime Value and more in the Analytics dashboard.
+- **Seeing all your costs together.** In **Fundraising > Costos** (Costs) you review, filter and record the costs of all your campaigns in one place, without opening each campaign.
 - **Showing your campaign on your website.** The **Crowdfunding widget** shows progress towards the goal; the **Componente donantes** (Donors component) shows the list of people who donated.
 - **Telling your impact in numbers.** With **KPI Merge Tags** you insert calculated figures (for example, "meals donated") into automated emails or landings.
 
@@ -45,7 +46,7 @@ When you link a widget, its donations and registrations are associated with the 
 
 3. **Save the widget changes.**
 
-When you finish, the widget appears in the **Widgets de la campaña** (Campaign widgets) table in the campaign detail, and its donations and registrations are associated with the campaign.
+When you finish, the widget appears in the **Widgets de la campaña** (Campaign widgets) table in the campaign detail, and its donations and registrations are associated with the campaign. In that table, each widget's **ID** is a link: click it to open that widget's dashboard.
 
 - **With a single campaign**, the donor sees nothing different on the form.
 - **With more than one campaign**, the donor sees an **Elige tu campaña** (Choose your campaign) drop-down in the form, with the first campaign preselected. This lets them choose which initiative their donation goes to.
@@ -93,7 +94,7 @@ You can track three goal types, in **Tipo de componente** (Component type):
 
 And two ways to set the goal, in **Tipo de meta** (Goal type):
 
-- **Fija** (Fixed): you type the goal, choose the currency (fundraising only) and the end **Fecha** (date) and **Hora** (time).
+- **Fija** (Fixed): you type the goal, choose the currency (fundraising only) and the end **Fecha** (date) and **Hora** (time). The currency you choose is saved in that version and shows again when you open it.
 - **Dinámica** (Dynamic): it uses the campaign's **Meta de recaudación**; it doesn't ask for a goal, currency, date or time.
 
 **How to set it up:**
@@ -102,10 +103,12 @@ And two ways to set the goal, in **Tipo de meta** (Goal type):
    ![Crowdfunding widget configurator with Tipo de componente, Tipo de meta and the Copiar código de inserción button](img/que-es-el-crowdfunding-widget-01.webp)
 2. **Set the goal.** In the **Configuración** (Settings) tab, choose **Tipo de componente** and **Tipo de meta**, and fill in the details it asks for.
 3. **Adjust the design.** In the **Estilos** (Styles) tab, choose **Tipografía** (Font: Roboto, Arial, Open Sans or Times New Roman), **Tamaño de tipografía** (Font size, 12 to 20) and **Color primario** (Primary color), to match your website.
-4. **Save.** Click "Guardar" (Save). Each save creates a new version, which you can choose in **Versiones** (Versions).
+4. **Save.** Click "Guardar" (Save). You will see *"Configuración guardada"* (Configuration saved); if something fails, you will see *"No se pudo guardar la configuración"* (The configuration could not be saved) and you can try again. Each save creates a new version, which you can choose in **Versiones** (Versions).
 5. **Copy the code.** Click "Copiar código de inserción" (Copy embed code) and paste it into your site's HTML.
 
 > **Important:** font, size, color and language are inside the code you copy. If you change something and save, copy and paste the code again so your website uses the new version.
+
+> **Keep in mind:** the goal, date and time you type in the Crowdfunding widget belong to the block only: they don't change the campaign's **Meta de recaudación** (fundraising goal).
 
 ## What the Donors component is
 
@@ -115,9 +118,10 @@ And two ways to set the goal, in **Tipo de meta** (Goal type):
 
 1. **Open the configurator.** In **Fundraising > Campañas**, open the row's three-dot menu and choose **Componente donantes**.
    ![Donors component configurator with the title, font, color and preview](img/que-es-el-componente-donantes-01.webp)
-2. **Customize it.** Set **Título** (Title), **Tipografía** (Font), **Color primario** (Primary color), the **Light** or **Dark** theme and the **Activo** / **Inactivo** (Active / Inactive) switch. The preview uses sample names, not your real donors.
-3. **Save.** Click "Guardar" (or "Actualizar" — Update — if it already existed).
-4. **Copy the embed code** and paste it into your website.
+   <!-- captura desactualizada: la pantalla ahora está traducida (tema Claro/Oscuro en español, Light/Dark en inglés) -->
+2. **Customize it.** In **Configuración** (Settings), set **Título** (Title), **Tipografía** (Typography), **Color primario** (Primary color), the **Claro** or **Oscuro** (Light or Dark) theme and the **Activo** / **Inactivo** (Active / Inactive) switch. The preview uses sample names, not your real donors.
+3. **Save.** Click "Guardar" (Save), or "Actualizar" (Update) if it already existed. You will see *"Configuración guardada exitosamente"* (Settings saved successfully) or *"Configuración actualizada exitosamente"* (Settings updated successfully). If you see *"Error al guardar la configuración. Intenta nuevamente."* (Error saving the settings. Try again.), click the button again.
+4. **Copy the code.** Click "Copiar código de inserción" (Copy embed code) and paste it into your website.
 
 > **Important:** title, theme and **Activo** / **Inactivo** apply without touching your website. Font and color are inside the code: if you change them, copy and paste the code again. If you set it to **Inactivo**, the block stops showing.
 
@@ -151,6 +155,42 @@ When you finish, the cost appears in **Lista de costos** (Cost list — columns 
 > **Keep in mind:** the value is saved without decimals (for example, 150.75 becomes 150). Record rounded amounts. Costs are always recorded in your organization's currency.
 
 > **Can it be undone?** You can edit a cost. Deleting it asks for confirmation and cannot be undone.
+
+> **Tip:** to see or record the costs of several campaigns at once, use **Fundraising > Costos** (next section).
+
+## How to record and review the costs of all your campaigns
+
+**Fundraising > Costos** (Costs) brings together in one list the costs of every campaign in your organization, with filters and totals. From here you can also add, edit and delete costs without opening each campaign.
+
+**Before you start:** to see this section, your role needs the same permission as for viewing campaigns.
+
+**Part 1 — Review your costs**
+
+1. **Open the section.** Go to **Fundraising > Costos**. You will see the **Costos** (Costs) title, two total cards and the **Lista de costos** (Cost list) table.
+   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01 — pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la tabla Lista de costos -->
+2. **Choose the period.** Use the date bar: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** or **PERSONALIZADO** (Custom). By default it is set to **ALL**, which shows every cost with no date limit.
+3. **Filter the list.** Use the **Campaña** (Campaign), **Widget** and **Tipo** (Type) filters (the first two have a search box). Click "Reset" to clear the filters. This way you quickly find how much you spent on a campaign, a widget or a type of cost.
+4. **Read the totals.** The cards recalculate with the period and filters you chose, always in your organization's currency:
+   - **Total:** the sum of the costs in the period and filters.
+   - **Gasto promedio por campaña** (Average spend per campaign): the total divided by the number of campaigns that have costs in those filters.
+5. **Check the detail.** The table shows **Campaña**, **Widget**, **Valor** (Value), **Tipo**, **Fecha** (Date — the expense date), **Nota** (Note) and the actions. You can sort by **Valor**, **Tipo** and **Fecha** (newest first when it opens) and choose 10, 25 or 50 rows per page. Click the campaign name to open its detail, or the widget name to open its dashboard.
+
+> **Important:** you will also see costs from campaigns you have deleted, marked with the **Eliminada** (Deleted) label. Those campaigns cannot be opened.
+
+**Part 2 — Add, edit or delete a cost**
+
+6. **Click "Agregar costo" (Add cost).**
+   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06 — formulario de nuevo costo con el campo Campaña al inicio -->
+7. **Choose the campaign.** In **Campaña** (required), select the cost's campaign. Once chosen, the **Widget** field lists only that campaign's widgets; if you change the campaign and the chosen widget doesn't belong to it, it is cleared.
+8. **Fill in the details.** They are the same as in the campaign's **Costos** tab: **Costo** (Cost, greater than 0), **Tipo** (**Publicidad (working media)** or **Costos de apoyo y producción**), **Fecha de gasto** (Expense date), **Widget** (optional) and **Nota** (optional).
+9. **Click "Agregar" (Add)** (or "Guardar" if you are editing). If it can't be saved, the form stays open with what you typed and you will see *"No se pudo guardar el costo"* (The cost could not be saved) or the reason.
+10. **Edit or delete a cost.** Use the row's icons. To delete, confirm with "Eliminar" (Delete) in the message *"¿Estás seguro de que deseas eliminar este costo? Esta acción no se puede deshacer."* (Are you sure you want to delete this cost? This action cannot be undone.)
+
+When you finish, the cost appears in **Lista de costos** and adds to the cards. If the list is empty, you will see *"No se encontraron costos"* (No costs found): add a cost or adjust the filters.
+
+> **Keep in mind:** as in the campaign, the value is saved without decimals and in your organization's currency.
+
+> **Can it be undone?** You can edit a cost at any time. Deleting it cannot be undone.
 
 ## Campaign Analytics: what data you get, how to turn it on and how to analyze it
 
@@ -258,6 +298,12 @@ It marks your organization's default campaign (there can only be one). Transacti
 **Why don't I see my campaign when linking it in the widget?**
 Because it is inactive. The widget editor only lists active campaigns: turn on **Campaña activa** in the campaign detail.
 
+**Can I see the costs of all my campaigns together?**
+Yes. Go to **Fundraising > Costos**: you will see every cost in your organization in one list, with filters by campaign, widget, type and dates.
+
+**Does the Crowdfunding widget change my campaign's goal?**
+No. The goal and date you set in the Crowdfunding widget belong to the block only. The campaign's **Meta de recaudación** is edited in the campaign.
+
 **Can a campaign have a different currency?**
 No. The goal and costs are always recorded in your organization's currency.
 
@@ -268,4 +314,4 @@ For now, its use is only confirmed in landings. For automated emails, use a Tran
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-10-28*
+*Last updated: 2026-12-21*

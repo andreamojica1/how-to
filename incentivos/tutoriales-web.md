@@ -208,7 +208,7 @@ Resumen: Aprende por qué necesitas un flujo de trabajo para entregar los regalo
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-incentivos, que-incentivos-requieren-un-workflow, como-configurar-un-incentivo-para-un-tercero, como-hacer-seguimiento-a-los-incentivos-donados
+Relacionados: que-son-los-incentivos, que-incentivos-requieren-un-workflow, como-configurar-un-incentivo-para-un-tercero, como-hacer-seguimiento-a-los-incentivos-donados, como-definir-quien-entra-en-un-flujo
 --- CUERPO (HTML) ---
 <p><strong>El flujo de trabajo (workflow) es el que envía los regalos digitales y las tarjetas para otra persona.</strong> Sin él, esos regalos no llegan.</p>
 <p>Se crea una sola vez y funciona solo: cada vez que se confirma una donación con regalo, AFRUS envía el correo. Puedes adjuntar, por ejemplo, un certificado en PDF.</p>
@@ -536,7 +536,7 @@ Resumen: Learn why you need a workflow to deliver digital gifts and cards for so
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-incentives, which-incentives-require-a-workflow, how-to-set-up-an-incentive-for-a-third-party, how-to-track-donated-incentives
+Relacionados: what-are-incentives, which-incentives-require-a-workflow, how-to-set-up-an-incentive-for-a-third-party, how-to-track-donated-incentives, how-to-define-who-enters-a-workflow
 --- CUERPO (HTML) ---
 <p><strong>The workflow is what sends digital gifts and cards for someone else.</strong> Without it, those gifts don't arrive.</p>
 <p>You create it once and it works on its own: every time a donation with a gift is confirmed, AFRUS sends the email. You can attach, for example, a PDF certificate.</p>
@@ -858,7 +858,7 @@ Resumen: Aprenda para que serve o fluxo de trabalho de entrega e como criá-lo p
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-incentivos, quais-incentivos-exigem-um-workflow, como-configurar-um-incentivo-para-um-terceiro, como-acompanhar-os-incentivos-doados
+Relacionados: o-que-sao-os-incentivos, quais-incentivos-exigem-um-workflow, como-configurar-um-incentivo-para-um-terceiro, como-acompanhar-os-incentivos-doados, como-definir-quem-entra-em-um-fluxo
 --- CUERPO (HTML) ---
 <p><strong>O fluxo de trabalho (workflow) é o que envia os presentes digitais e os cartões para outra pessoa.</strong> Sem ele, esses presentes não chegam.</p>
 <p>Ele é criado uma vez só e funciona sozinho: sempre que uma doação com presente é confirmada, a AFRUS envia o e-mail. Você pode anexar, por exemplo, um certificado em PDF.</p>

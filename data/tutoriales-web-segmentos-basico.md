@@ -14,7 +14,7 @@ Resumen: Aprende qué es un segmento básico en AFRUS: un grupo de personas de t
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirven-los-segmentos-basicos, como-se-segmenta, que-tipos-de-segmentos-hay, que-puedo-hacer-despues-de-segmentar, como-crear-un-segmento, como-cambiar-un-segmento-guardado, como-crear-una-etiqueta, para-que-sirve-cada-accion-de-segmentos, que-son-los-tags
+Relacionados: para-que-sirven-los-segmentos-basicos, como-se-segmenta, que-tipos-de-segmentos-hay, que-puedo-hacer-despues-de-segmentar, como-crear-un-segmento, como-cambiar-un-segmento-guardado, como-crear-una-etiqueta, para-que-sirve-cada-accion-de-segmentos, como-generar-pix-o-boleto-para-un-segmento, como-generar-el-archivo-de-remesa-cnab, que-son-los-tags
 --- CUERPO (HTML) ---
 <p><strong>Un segmento es un grupo de personas de tu base que cumplen ciertos criterios.</strong> Por ejemplo: todas las personas que tienen la etiqueta "Voluntarios", o todas las que llegaron por la campaña de Navidad.</p>
 <p>En <strong>Data &gt; Segmentos &gt; Básico</strong> eliges esos criterios con unos pocos clics y ves al instante cuántas personas cumplen. Los datos se actualizan en tiempo real, así que siempre trabajas con la información más reciente.</p>
@@ -104,6 +104,7 @@ Relacionados: que-son-los-segmentos-basicos, como-se-segmenta, que-tipos-de-segm
 <li><strong>Guardarlo</strong> con "Guardar segmento" para usarlo después.</li>
 <li><strong>Enviarle un mensaje.</strong> Al crear un Blast de correo o de WhatsApp, en <strong>Seleccionar segmento</strong> elige la pestaña <strong>Mis segmentos</strong> y tu segmento. Las personas se calculan en el momento del envío.</li>
 <li><strong>Usar el menú "Acciones"</strong> para etiquetar, activar el opt-in, ver la lista, descargarla o eliminar a esas personas.</li>
+<li><strong>Cobrarles por Pix o boleto (solo organizaciones en Brasil)</strong> con "Generar Pix o boleto Pagar.me" o "Archivo de remesa bancaria (CNAB)".</li>
 </ul>
 <p><em>El menú "Acciones" se activa solo cuando el contador tiene al menos una persona.</em></p>
 === FIN ===
@@ -194,7 +195,7 @@ Resumen: Aprende qué hacen las acciones de un segmento: asignar etiqueta, opt-i
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-los-segmentos-basicos, que-puedo-hacer-despues-de-segmentar, como-crear-un-segmento, como-crear-una-etiqueta
+Relacionados: que-son-los-segmentos-basicos, que-puedo-hacer-despues-de-segmentar, como-generar-pix-o-boleto-para-un-segmento, como-generar-el-archivo-de-remesa-cnab
 --- CUERPO (HTML) ---
 <p>Todas estas acciones están en el menú <strong>Acciones</strong> del segmento y se aplican a <strong>todas</strong> las personas del grupo.</p>
 <ul>
@@ -203,9 +204,80 @@ Relacionados: que-son-los-segmentos-basicos, que-puedo-hacer-despues-de-segmenta
 <li><strong>Previsualizar:</strong> abre la lista de esas personas en <strong>Personas</strong>, en otra pestaña. No cambia nada.</li>
 <li><strong>Exportar:</strong> descarga los datos de las personas. El archivo aparece en <strong>Data &gt; Descargas</strong>. Usa datos que se actualizan una vez al día, así que las personas que entraron hoy pueden no salir.</li>
 <li><strong>Eliminar:</strong> borra de tu base a <strong>todas las personas</strong> del segmento, no solo el segmento. Usa "Previsualizar" antes. Para borrar solo el segmento guardado, usa la papelera en <strong>Mis segmentos</strong>.</li>
+<li><strong>Generar Pix o boleto Pagar.me (solo Brasil):</strong> crea un Pix, un boleto Pagar.me o una donación mensual (Pix Automático o boleto) para cada persona del segmento. Solo aparece si tu rol tiene el permiso que permite reembolsar transacciones.</li>
+<li><strong>Archivo de remesa bancaria (CNAB) (solo Brasil):</strong> prepara el archivo CNAB 400 de Itaú para que lo subas a tu banco. Antes se llamaba "Generar Archivos de Remessa (Boleto Brasil)".</li>
 </ul>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Se puede deshacer "Eliminar"?</strong> No lo hagas pensando que podrás recuperar a esas personas. A veces la ventana de confirmación no pide escribir la frase de seguridad, así que revisa bien antes de confirmar.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo generar Pix o boleto para un segmento
+Slug: como-generar-pix-o-boleto-para-un-segmento
+Categoría: Data
+Resumen: Aprende a crear un Pix, un boleto Pagar.me o una donación mensual con Pix Automático para cada persona de un segmento (solo Brasil).
+Tiempo de lectura: 3 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-son-los-segmentos-basicos, para-que-sirve-cada-accion-de-segmentos, como-generar-el-archivo-de-remesa-cnab, como-descargar-los-pix-de-un-segmento
+--- CUERPO (HTML) ---
+<p>Con "Generar Pix o boleto Pagar.me" creas, de una sola vez, un cobro para cada persona de un segmento: un Pix, un boleto Pagar.me o una donación mensual. Al terminar descargas un archivo con el detalle de cada cobro.</p>
+<h2>Antes de empezar</h2>
+<ul>
+<li>Esta opción es <strong>solo para organizaciones en Brasil</strong>, y tu rol debe tener el permiso que permite reembolsar transacciones. Si no la ves, pide ayuda a la persona administradora de tu organización o a tu CSM.</li>
+<li>Necesitas una pasarela activa: Pix para el Pix único, Pagar.me para el boleto, Infopago para el Pix Automático y Pagar.me v5 para el boleto mensual. Para crear donaciones mensuales, tu rol también necesita el permiso de suscripciones.</li>
+<li>La opción solo está en <strong>Data &gt; Segmentos &gt; Básico</strong>.</li>
+</ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Arma el segmento.</strong> En <strong>Data &gt; Segmentos &gt; Básico</strong>, elige los criterios y revisa el contador <strong>Personas seleccionadas</strong>.</li>
+<li><strong>Abre el cobro.</strong> Pulsa "Acciones" y elige "Generar Pix o boleto Pagar.me".</li>
+<li><strong>Elige el método.</strong> En <strong>Método de cobro</strong>, elige <strong>Pix</strong> o <strong>Boleto Pagar.me</strong>.</li>
+<li><strong>Elige el tipo.</strong> En <strong>Tipo de cobro</strong>, elige <strong>Única</strong> o <strong>Recurrente mensual</strong>. Con Pix, el recurrente es Pix Automático: la persona paga el primer mes al escanear el QR y autoriza el débito mensual en su banco; el QR vale 72 horas. Con boleto, el primero se emite mañana por la mañana y luego uno por mes.</li>
+<li><strong>Revisa el resumen.</strong> Ves cuántas personas recibirán el cobro, a quiénes se omite y por qué (datos faltantes, un Pix o boleto vigente, una suscripción activa) y el <strong>Total si todos pagan</strong>.</li>
+<li><strong>Escribe el monto por defecto.</strong> En <strong>Monto para quien no tenga uno propio (BRL)</strong> (mínimo R$ 2,99). Quien tenga su propio monto, cargado al importar, paga el suyo.</li>
+<li><strong>Elige la vigencia o el vencimiento.</strong> Pix único: <strong>Vigencia del Pix</strong> de 1, 3 o 7 días. Boleto único: <strong>Vence en (días)</strong>, de 1 a 30. Boleto mensual: <strong>Día de cobro</strong> opcional, de 1 a 28.</li>
+<li><strong>Elige la campaña y el formulario.</strong> Los dos son obligatorios. Si quieres, agrega una <strong>Descripción (opcional)</strong>.</li>
+<li><strong>Confirma.</strong> Pulsa "Generar N Pix", "Generar N boletos" o "Crear N suscripciones". El proceso sigue en segundo plano.</li>
+<li><strong>Descarga y envía.</strong> Pulsa "Ver procesos" para ir a <strong>Trackers &gt; Pix</strong>, <strong>Trackers &gt; Boletos Pagar.me</strong> o <strong>Trackers &gt; Pix Automático</strong>. Cuando termine, descarga el archivo en CSV o Excel y envía a cada persona su cobro con tus propias herramientas.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿AFRUS le envía el Pix a cada donante?</strong> No. Descargas el archivo con el código Pix (o el QR del Pix Automático) y lo envías tú.</p>
+<p><strong>¿Se puede deshacer?</strong> En la pantalla del proceso no hay un botón para detenerlo ni para anular los cobros ya creados. Revisa bien el resumen antes de confirmar.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo generar el archivo de remesa bancaria (CNAB)
+Slug: como-generar-el-archivo-de-remesa-cnab
+Categoría: Data
+Resumen: Aprende a preparar desde un segmento el archivo CNAB 400 de Itaú para que tu banco emita los boletos (solo Brasil).
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: que-son-los-segmentos-basicos, para-que-sirve-cada-accion-de-segmentos, como-generar-pix-o-boleto-para-un-segmento, que-es-boleto-itau
+--- CUERPO (HTML) ---
+<p>El <strong>Archivo de remesa bancaria (CNAB)</strong> es el archivo CNAB 400 de Itaú con las personas de tu segmento, listo para subirlo a tu banco. No es el boleto Pagar.me: el banco emite los boletos cuando procesa el archivo. Antes esta opción se llamaba "Generar Archivos de Remessa (Boleto Brasil)".</p>
+<h2>Antes de empezar</h2>
+<ul>
+<li>Esta opción es <strong>solo para organizaciones en Brasil</strong>.</li>
+<li>Está en <strong>Data &gt; Segmentos &gt; Básico</strong> y en <strong>Data &gt; Segmentos &gt; Avanzado</strong>.</li>
+</ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la opción.</strong> Con tu segmento armado, pulsa "Acciones" y elige "Archivo de remesa bancaria (CNAB)".</li>
+<li><strong>Escribe el monto por defecto.</strong> En <strong>Monto para quien no tenga uno propio (BRL)</strong> (mínimo R$ 2,99). Cada persona con monto propio paga el suyo.</li>
+<li><strong>Elige la fecha de vencimiento.</strong> En <strong>Fecha de vencimiento</strong>, una fecha posterior a hoy. Por defecto viene en tres meses.</li>
+<li><strong>Crea el archivo.</strong> Pulsa "Crear archivo de remessa". En unos minutos estará listo.</li>
+<li><strong>Descárgalo.</strong> Pulsa "Ver procesos": se abre <strong>Follow up &gt; Boleto Itaú</strong>, donde descargas el archivo y sigues sus boletos.</li>
+</ol>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Y si genero la remesa desde Personas?</strong> Desde <strong>Personas</strong>, con personas seleccionadas, la ventana pide un <strong>Monto (BRL)</strong> igual para todas.</p>
 === FIN ===
 ```
 
@@ -221,7 +293,7 @@ Resumen: Learn what a basic segment is in AFRUS: a group of people in your datab
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-basic-segments-for, how-segmentation-works, what-types-of-segments-there-are, what-to-do-after-segmenting, how-to-create-a-segment, how-to-change-a-saved-segment, how-to-create-a-tag, what-each-segment-action-is-for, what-are-tags
+Relacionados: what-are-basic-segments-for, how-segmentation-works, what-types-of-segments-there-are, what-to-do-after-segmenting, how-to-create-a-segment, how-to-change-a-saved-segment, how-to-create-a-tag, what-each-segment-action-is-for, how-to-generate-pix-or-boleto-for-a-segment, how-to-generate-the-cnab-remittance-file, what-are-tags
 --- CUERPO (HTML) ---
 <p><strong>A segment is a group of people in your database who meet certain criteria.</strong> For example: everyone who has the "Voluntarios" tag, or everyone who came in through the Christmas campaign.</p>
 <p>In <strong>Data &gt; Segmentos &gt; Básico</strong> you choose those criteria in a few clicks and instantly see how many people meet them. The data updates in real time. Labels are shown as they appear in the Spanish version of the console.</p>
@@ -311,6 +383,7 @@ Relacionados: what-are-basic-segments, how-segmentation-works, what-types-of-seg
 <li><strong>Save it</strong> with "Guardar segmento" (Save segment) to use later.</li>
 <li><strong>Send it a message.</strong> When you create an email or WhatsApp Blast, in <strong>Seleccionar segmento</strong> (Select segment) choose the <strong>Mis segmentos</strong> tab and your segment. People are calculated at the moment of sending.</li>
 <li><strong>Use the "Acciones" (Actions) menu</strong> to tag, turn on opt-in, see the list, download it or delete those people.</li>
+<li><strong>Charge them by Pix or boleto (organizations in Brazil only)</strong> with "Generar Pix o boleto Pagar.me" (Generate Pix or Pagar.me boleto) or "Archivo de remesa bancaria (CNAB)" (Bank remittance file (CNAB)).</li>
 </ul>
 <p><em>The "Acciones" menu is only active when the counter has at least one person.</em></p>
 === FIN ===
@@ -401,7 +474,7 @@ Resumen: Learn what a segment's actions do: assign tag, opt-in, preview, export 
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-basic-segments, what-to-do-after-segmenting, how-to-create-a-segment, how-to-create-a-tag
+Relacionados: what-are-basic-segments, what-to-do-after-segmenting, how-to-generate-pix-or-boleto-for-a-segment, how-to-generate-the-cnab-remittance-file
 --- CUERPO (HTML) ---
 <p>All these actions are in the segment's <strong>Acciones</strong> (Actions) menu and apply to <strong>all</strong> the people in the group.</p>
 <ul>
@@ -410,9 +483,80 @@ Relacionados: what-are-basic-segments, what-to-do-after-segmenting, how-to-creat
 <li><strong>Previsualizar</strong> (Preview): opens the list of those people in <strong>Personas</strong>, in another tab. It doesn't change anything.</li>
 <li><strong>Exportar</strong> (Export): downloads the people's data. The file appears in <strong>Data &gt; Descargas</strong> (Downloads). It uses data updated once a day, so people who came in today may not appear.</li>
 <li><strong>Eliminar</strong> (Delete): deletes <strong>all the people</strong> in the segment from your database, not just the segment. Use "Previsualizar" first. To delete only the saved segment, use the trash icon in <strong>Mis segmentos</strong>.</li>
+<li><strong>Generar Pix o boleto Pagar.me</strong> (Generate Pix or Pagar.me boleto, Brazil only): creates a Pix, a Pagar.me boleto or a monthly donation (Pix Automático or boleto) for each person in the segment. It only appears if your role has the permission that allows refunding transactions.</li>
+<li><strong>Archivo de remesa bancaria (CNAB)</strong> (Bank remittance file (CNAB), Brazil only): prepares the Itaú CNAB 400 file for you to upload to your bank. It used to be called "Generar Archivos de Remessa (Boleto Brasil)".</li>
 </ul>
 <h2>Frequently asked questions</h2>
 <p><strong>Can "Eliminar" be undone?</strong> Don't do it thinking you'll be able to recover those people. Sometimes the confirmation window doesn't ask you to type the safety phrase, so check carefully before confirming.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to generate Pix or boleto for a segment
+Slug: how-to-generate-pix-or-boleto-for-a-segment
+Categoría: Data
+Resumen: Learn how to create a Pix, a Pagar.me boleto or a Pix Automático monthly donation for each person in a segment (Brazil only).
+Tiempo de lectura: 3 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-are-basic-segments, what-each-segment-action-is-for, how-to-generate-the-cnab-remittance-file, how-to-download-a-segments-pix
+--- CUERPO (HTML) ---
+<p>With "Generar Pix o boleto Pagar.me" (Generate Pix or Pagar.me boleto) you create, all at once, a charge for each person in a segment: a Pix, a Pagar.me boleto or a monthly donation. When it finishes you download a file with the details of each charge.</p>
+<h2>Before you start</h2>
+<ul>
+<li>This option is <strong>only for organizations in Brazil</strong>, and your role must have the permission that allows refunding transactions. If you don't see it, ask your organization's administrator or your CSM for help.</li>
+<li>You need an active gateway: Pix for a one-off Pix, Pagar.me for boleto, Infopago for Pix Automático and Pagar.me v5 for the monthly boleto. To create monthly donations, your role also needs the subscriptions permission.</li>
+<li>The option is only in <strong>Data &gt; Segmentos &gt; Básico</strong>.</li>
+</ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Build the segment.</strong> In <strong>Data &gt; Segmentos &gt; Básico</strong>, choose the criteria and check the <strong>Personas seleccionadas</strong> (Selected people) counter.</li>
+<li><strong>Open the charge.</strong> Click "Acciones" (Actions) and choose "Generar Pix o boleto Pagar.me".</li>
+<li><strong>Choose the method.</strong> In <strong>Método de cobro</strong> (Charge method), choose <strong>Pix</strong> or <strong>Boleto Pagar.me</strong> (Pagar.me boleto).</li>
+<li><strong>Choose the type.</strong> In <strong>Tipo de cobro</strong> (Charge type), choose <strong>Única</strong> (One-off) or <strong>Recurrente mensual</strong> (Monthly recurring). With Pix, recurring means Pix Automático: the person pays the first month when scanning the QR and authorizes the monthly debit in their bank; the QR is valid for 72 hours. With boleto, the first one is issued tomorrow morning, then one per month.</li>
+<li><strong>Review the summary.</strong> You see how many people will get the charge, who is skipped and why (missing data, a valid Pix or boleto, an active subscription) and the <strong>Total si todos pagan</strong> (Total if everyone pays).</li>
+<li><strong>Enter the default amount.</strong> In <strong>Monto para quien no tenga uno propio (BRL)</strong> (Amount for those without their own (BRL)); minimum R$ 2.99. People with their own amount, loaded when importing, pay theirs.</li>
+<li><strong>Choose the validity or due date.</strong> One-off Pix: <strong>Vigencia del Pix</strong> (Pix validity) of 1, 3 or 7 days. One-off boleto: <strong>Vence en (días)</strong> (Due in (days)), 1 to 30. Monthly boleto: optional <strong>Día de cobro</strong> (Charge day), 1 to 28.</li>
+<li><strong>Choose the campaign and the form.</strong> Both are required. If you want, add a <strong>Descripción (opcional)</strong> (Description (optional)).</li>
+<li><strong>Confirm.</strong> Click "Generar N Pix" (Generate N Pix), "Generar N boletos" (Generate N boletos) or "Crear N suscripciones" (Create N subscriptions). The process keeps running in the background.</li>
+<li><strong>Download and send.</strong> Click "Ver procesos" (View processes) to go to <strong>Trackers &gt; Pix</strong>, <strong>Trackers &gt; Boletos Pagar.me</strong> or <strong>Trackers &gt; Pix Automático</strong>. When it finishes, download the CSV or Excel file and send each person their charge with your own tools.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>Does AFRUS send the Pix to each donor?</strong> No. You download the file with the Pix code (or the Pix Automático QR) and send it yourself.</p>
+<p><strong>Can it be undone?</strong> The process screen has no button to stop it or to void the charges already created. Check the summary carefully before confirming.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to generate the bank remittance file (CNAB)
+Slug: how-to-generate-the-cnab-remittance-file
+Categoría: Data
+Resumen: Learn how to prepare, from a segment, the Itaú CNAB 400 file so your bank issues the boletos (Brazil only).
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: what-are-basic-segments, what-each-segment-action-is-for, how-to-generate-pix-or-boleto-for-a-segment, what-is-boleto-itau
+--- CUERPO (HTML) ---
+<p>The <strong>Archivo de remesa bancaria (CNAB)</strong> (Bank remittance file (CNAB)) is the Itaú CNAB 400 file with the people in your segment, ready to upload to your bank. It is not the Pagar.me boleto: the bank issues the boletos when it processes the file. This option used to be called "Generar Archivos de Remessa (Boleto Brasil)".</p>
+<h2>Before you start</h2>
+<ul>
+<li>This option is <strong>only for organizations in Brazil</strong>.</li>
+<li>It is in <strong>Data &gt; Segmentos &gt; Básico</strong> and in <strong>Data &gt; Segmentos &gt; Avanzado</strong>.</li>
+</ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the option.</strong> With your segment built, click "Acciones" (Actions) and choose "Archivo de remesa bancaria (CNAB)".</li>
+<li><strong>Enter the default amount.</strong> In <strong>Monto para quien no tenga uno propio (BRL)</strong> (Amount for those without their own (BRL)); minimum R$ 2.99. Each person with their own amount pays theirs.</li>
+<li><strong>Choose the due date.</strong> In <strong>Fecha de vencimiento</strong> (Expiration date), a date after today. By default it is three months away.</li>
+<li><strong>Create the file.</strong> Click "Crear archivo de remessa" (Create remessa file). It will be ready in a few minutes.</li>
+<li><strong>Download it.</strong> Click "Ver procesos" (View processes): <strong>Follow up &gt; Boleto Itaú</strong> opens, where you download the file and follow its boletos.</li>
+</ol>
+<h2>Frequently asked questions</h2>
+<p><strong>What if I generate the remittance from Personas?</strong> From <strong>Personas</strong> (People), with selected people, the window asks for a single <strong>Monto (BRL)</strong> (Amount (BRL)) for everyone.</p>
 === FIN ===
 ```
 
@@ -428,7 +572,7 @@ Resumen: Aprenda o que é um segmento básico na AFRUS: um grupo de pessoas da s
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-servem-os-segmentos-basicos, como-segmentar, que-tipos-de-segmentos-existem, o-que-fazer-depois-de-segmentar, como-criar-um-segmento, como-alterar-um-segmento-salvo, como-criar-uma-etiqueta, para-que-serve-cada-acao-dos-segmentos, o-que-sao-as-tags
+Relacionados: para-que-servem-os-segmentos-basicos, como-segmentar, que-tipos-de-segmentos-existem, o-que-fazer-depois-de-segmentar, como-criar-um-segmento, como-alterar-um-segmento-salvo, como-criar-uma-etiqueta, para-que-serve-cada-acao-dos-segmentos, como-gerar-pix-ou-boleto-para-um-segmento, como-gerar-o-arquivo-de-remessa-cnab, o-que-sao-as-tags
 --- CUERPO (HTML) ---
 <p><strong>Um segmento é um grupo de pessoas da sua base que cumprem determinados critérios.</strong> Por exemplo: todas as pessoas que têm a etiqueta "Voluntarios", ou todas que chegaram pela campanha de Natal.</p>
 <p>Em <strong>Data &gt; Segmentos &gt; Básico</strong> você escolhe esses critérios com poucos cliques e vê na hora quantas pessoas cumprem. Os dados são atualizados em tempo real. Os nomes de tela aparecem como na versão em espanhol do console.</p>
@@ -518,6 +662,7 @@ Relacionados: o-que-sao-os-segmentos-basicos, como-segmentar, que-tipos-de-segme
 <li><strong>Salvá-lo</strong> com "Guardar segmento" (Salvar segmento) para usar depois.</li>
 <li><strong>Enviar uma mensagem para ele.</strong> Ao criar um Blast de e-mail ou de WhatsApp, em <strong>Seleccionar segmento</strong> (Selecionar segmento) escolha a aba <strong>Mis segmentos</strong> e o seu segmento. As pessoas são calculadas no momento do envio.</li>
 <li><strong>Usar o menu "Acciones" (Ações)</strong> para etiquetar, ativar o opt-in, ver a lista, baixá-la ou excluir essas pessoas.</li>
+<li><strong>Cobrá-las por Pix ou boleto (só organizações no Brasil)</strong> com "Generar Pix o boleto Pagar.me" (Gerar Pix ou boleto Pagar.me) ou "Archivo de remesa bancaria (CNAB)" (Arquivo de remessa bancária (CNAB)).</li>
 </ul>
 <p><em>O menu "Acciones" só fica ativo quando o contador tem pelo menos uma pessoa.</em></p>
 === FIN ===
@@ -608,7 +753,7 @@ Resumen: Aprenda o que fazem as ações de um segmento: atribuir etiqueta, opt-i
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-os-segmentos-basicos, o-que-fazer-depois-de-segmentar, como-criar-um-segmento, como-criar-uma-etiqueta
+Relacionados: o-que-sao-os-segmentos-basicos, o-que-fazer-depois-de-segmentar, como-gerar-pix-ou-boleto-para-um-segmento, como-gerar-o-arquivo-de-remessa-cnab
 --- CUERPO (HTML) ---
 <p>Todas essas ações estão no menu <strong>Acciones</strong> (Ações) do segmento e se aplicam a <strong>todas</strong> as pessoas do grupo.</p>
 <ul>
@@ -617,8 +762,79 @@ Relacionados: o-que-sao-os-segmentos-basicos, o-que-fazer-depois-de-segmentar, c
 <li><strong>Previsualizar</strong> (Pré-visualizar): abre a lista dessas pessoas em <strong>Personas</strong>, em outra aba. Não muda nada.</li>
 <li><strong>Exportar</strong>: baixa os dados das pessoas. O arquivo aparece em <strong>Data &gt; Descargas</strong> (Downloads). Usa dados atualizados uma vez por dia, então as pessoas que entraram hoje podem não aparecer.</li>
 <li><strong>Eliminar</strong> (Excluir): exclui da sua base <strong>todas as pessoas</strong> do segmento, não só o segmento. Use "Previsualizar" antes. Para apagar só o segmento salvo, use a lixeira em <strong>Mis segmentos</strong>.</li>
+<li><strong>Generar Pix o boleto Pagar.me</strong> (Gerar Pix ou boleto Pagar.me, só Brasil): cria um Pix, um boleto Pagar.me ou uma doação mensal (Pix Automático ou boleto) para cada pessoa do segmento. Só aparece se o seu perfil tiver a permissão que permite reembolsar transações.</li>
+<li><strong>Archivo de remesa bancaria (CNAB)</strong> (Arquivo de remessa bancária (CNAB), só Brasil): prepara o arquivo CNAB 400 do Itaú para você enviar ao seu banco. Antes se chamava "Generar Archivos de Remessa (Boleto Brasil)".</li>
 </ul>
 <h2>Perguntas frequentes</h2>
 <p><strong>Dá para desfazer "Eliminar"?</strong> Não faça isso pensando que vai poder recuperar essas pessoas. Às vezes a janela de confirmação não pede para digitar a frase de segurança, então revise bem antes de confirmar.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como gerar Pix ou boleto para um segmento
+Slug: como-gerar-pix-ou-boleto-para-um-segmento
+Categoría: Data
+Resumen: Aprenda a criar um Pix, um boleto Pagar.me ou uma doação mensal com Pix Automático para cada pessoa de um segmento (só Brasil).
+Tiempo de lectura: 3 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-sao-os-segmentos-basicos, para-que-serve-cada-acao-dos-segmentos, como-gerar-o-arquivo-de-remessa-cnab, como-baixar-os-pix-de-um-segmento
+--- CUERPO (HTML) ---
+<p>Com "Generar Pix o boleto Pagar.me" (Gerar Pix ou boleto Pagar.me) você cria, de uma vez só, uma cobrança para cada pessoa de um segmento: um Pix, um boleto Pagar.me ou uma doação mensal. Ao terminar, você baixa um arquivo com o detalhe de cada cobrança.</p>
+<h2>Antes de começar</h2>
+<ul>
+<li>Esta opção é <strong>só para organizações no Brasil</strong>, e o seu perfil precisa ter a permissão que permite reembolsar transações. Se você não a vê, peça ajuda à pessoa administradora da sua organização ou ao seu CSM.</li>
+<li>Você precisa de um gateway ativo: Pix para o Pix único, Pagar.me para o boleto, Infopago para o Pix Automático e Pagar.me v5 para o boleto mensal. Para criar doações mensais, o seu perfil também precisa da permissão de assinaturas.</li>
+<li>A opção só está em <strong>Data &gt; Segmentos &gt; Básico</strong>.</li>
+</ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Monte o segmento.</strong> Em <strong>Data &gt; Segmentos &gt; Básico</strong>, escolha os critérios e confira o contador <strong>Personas seleccionadas</strong> (Pessoas selecionadas).</li>
+<li><strong>Abra a cobrança.</strong> Clique em "Acciones" (Ações) e escolha "Generar Pix o boleto Pagar.me".</li>
+<li><strong>Escolha o método.</strong> Em <strong>Método de cobro</strong> (Método de cobrança), escolha <strong>Pix</strong> ou <strong>Boleto Pagar.me</strong>.</li>
+<li><strong>Escolha o tipo.</strong> Em <strong>Tipo de cobro</strong> (Tipo de cobrança), escolha <strong>Única</strong> ou <strong>Recurrente mensual</strong> (Recorrente mensal). Com Pix, o recorrente é o Pix Automático: a pessoa paga o primeiro mês ao escanear o QR e autoriza o débito mensal no seu banco; o QR vale 72 horas. Com boleto, o primeiro é emitido amanhã de manhã e depois um por mês.</li>
+<li><strong>Revise o resumo.</strong> Você vê quantas pessoas vão receber a cobrança, quem é ignorado e por quê (dados faltando, um Pix ou boleto vigente, uma assinatura ativa) e o <strong>Total si todos pagan</strong> (Total se todos pagarem).</li>
+<li><strong>Digite o valor padrão.</strong> Em <strong>Monto para quien no tenga uno propio (BRL)</strong> (Valor para quem não tiver um próprio (BRL)); mínimo R$ 2,99. Quem tiver o próprio valor, carregado ao importar, paga o seu.</li>
+<li><strong>Escolha a validade ou o vencimento.</strong> Pix único: <strong>Vigencia del Pix</strong> (Validade do Pix) de 1, 3 ou 7 dias. Boleto único: <strong>Vence en (días)</strong> (Vence em (dias)), de 1 a 30. Boleto mensal: <strong>Día de cobro</strong> (Dia de cobrança) opcional, de 1 a 28.</li>
+<li><strong>Escolha a campanha e o formulário.</strong> Os dois são obrigatórios. Se quiser, adicione uma <strong>Descripción (opcional)</strong> (Descrição (opcional)).</li>
+<li><strong>Confirme.</strong> Clique em "Generar N Pix" (Gerar N Pix), "Generar N boletos" (Gerar N boletos) ou "Crear N suscripciones" (Criar N assinaturas). O processo continua em segundo plano.</li>
+<li><strong>Baixe e envie.</strong> Clique em "Ver procesos" (Ver processos) para ir a <strong>Trackers &gt; Pix</strong>, <strong>Trackers &gt; Boletos Pagar.me</strong> ou <strong>Trackers &gt; Pix Automático</strong>. Quando terminar, baixe o arquivo em CSV ou Excel e envie a cada pessoa a sua cobrança com as suas próprias ferramentas.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>A AFRUS envia o Pix a cada doador?</strong> Não. Você baixa o arquivo com o código Pix (ou o QR do Pix Automático) e o envia você mesmo.</p>
+<p><strong>Dá para desfazer?</strong> Na tela do processo não há um botão para pará-lo nem para anular as cobranças já criadas. Revise bem o resumo antes de confirmar.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt-BR
+Título: Como gerar o arquivo de remessa bancária (CNAB)
+Slug: como-gerar-o-arquivo-de-remessa-cnab
+Categoría: Data
+Resumen: Aprenda a preparar, a partir de um segmento, o arquivo CNAB 400 do Itaú para o seu banco emitir os boletos (só Brasil).
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: pendiente
+Relacionados: o-que-sao-os-segmentos-basicos, para-que-serve-cada-acao-dos-segmentos, como-gerar-pix-ou-boleto-para-um-segmento, o-que-e-o-boleto-itau
+--- CUERPO (HTML) ---
+<p>O <strong>Archivo de remesa bancaria (CNAB)</strong> (Arquivo de remessa bancária (CNAB)) é o arquivo CNAB 400 do Itaú com as pessoas do seu segmento, pronto para enviar ao seu banco. Não é o boleto Pagar.me: o banco emite os boletos quando processa o arquivo. Antes esta opção se chamava "Generar Archivos de Remessa (Boleto Brasil)".</p>
+<h2>Antes de começar</h2>
+<ul>
+<li>Esta opção é <strong>só para organizações no Brasil</strong>.</li>
+<li>Ela está em <strong>Data &gt; Segmentos &gt; Básico</strong> e em <strong>Data &gt; Segmentos &gt; Avanzado</strong>.</li>
+</ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a opção.</strong> Com o segmento montado, clique em "Acciones" (Ações) e escolha "Archivo de remesa bancaria (CNAB)".</li>
+<li><strong>Digite o valor padrão.</strong> Em <strong>Monto para quien no tenga uno propio (BRL)</strong> (Valor para quem não tiver um próprio (BRL)); mínimo R$ 2,99. Cada pessoa com valor próprio paga o seu.</li>
+<li><strong>Escolha a data de vencimento.</strong> Em <strong>Fecha de vencimiento</strong> (Data de vencimento), uma data posterior a hoje. Por padrão, vem com três meses.</li>
+<li><strong>Crie o arquivo.</strong> Clique em "Crear archivo de remessa" (Criar arquivo de remessa). Em alguns minutos ele estará pronto.</li>
+<li><strong>Baixe-o.</strong> Clique em "Ver procesos" (Ver processos): abre <strong>Follow up &gt; Boleto Itaú</strong>, onde você baixa o arquivo e acompanha os boletos.</li>
+</ol>
+<h2>Perguntas frequentes</h2>
+<p><strong>E se eu gerar a remessa a partir de Personas?</strong> Em <strong>Personas</strong> (Pessoas), com pessoas selecionadas, a janela pede um <strong>Monto (BRL)</strong> (Valor (BRL)) igual para todas.</p>
 === FIN ===
 ```

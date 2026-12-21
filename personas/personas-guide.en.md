@@ -1,6 +1,6 @@
 # People (Personas) guide
 
-After reading this guide you will know what Personas is, what it does for you, and how to create, filter, download, manage and delete your contacts, plus how to use everything in each person's profile.
+After reading this guide you will know what Personas is, what it does for you, and how to create, filter, download, manage and delete your contacts, plus how to use everything in each person's profile, including the change history of their data.
 
 *Module: Personas (People) · Menu: **Personas** · Audience: fundraising, donor care and communications teams*
 
@@ -10,14 +10,15 @@ After reading this guide you will know what Personas is, what it does for you, a
 
 ## What Personas is
 
-**Personas is your organization's contact database on AFRUS.** It holds everyone who registered, donated or was created by hand by your team, with their details, tags, communication consents (opt-in), transactions, subscriptions, notes, reminders and the history of what they have done.
+**Personas is your organization's contact database on AFRUS.** It holds everyone who registered, donated or was created by hand by your team, with their details, tags, communication consents (opt-in), saved payment methods, transactions, subscriptions, notes, reminders, the history of what they have done and the change history of their profile.
 
-When you open it you will see the **Indicadores globales** (Global indicators: **Total de personas**, **Activos**, **Suscriptores** and **Monto total** — total people, active, subscribers and total amount), a search box, a date bar, the "Crear persona" (Create person), "Acciones" (Actions) and "Ver procesos" (View processes) buttons, and the people table. Clicking a person's **ID** opens their profile, with the tabs **Contacto** (Contact), **Transacciones** (Transactions), **Subscripciones** (Subscriptions), **Recordatorios** (Reminders), **Notas** (Notes) and **Eventos** (Events).
+When you open it you will see the **Indicadores globales** (Global indicators: **Total de personas**, **Activos**, **Suscriptores** and **Monto total** — total people, active, subscribers and total amount), a search box, a date bar, the "Crear persona" (Create person), "Acciones" (Actions) and "Ver procesos" (View processes) buttons, and the people table. Clicking a person's **ID** opens their profile, with the tabs **Contacto** (Contact), **Transacciones** (Transactions), **Subscripciones** (Subscriptions), **Recordatorios** (Reminders), **Notas** (Notes), **Eventos** (Events) and **Historial** (History).
 
 ## What it is for
 
 - **Find your contacts.** Search and filter by tag, type, scoring, campaign, widget, UTM, whether they are contactable, and dates.
 - **Know each person.** See their full profile and the history of everything they have done.
+- **Know who changed what.** Check in **Historial** (History) every change to the person's data, with the date, who made it, and the old and new value.
 - **Record and charge donations.** Record manual donations, charge a saved card or create subscriptions from their profile.
 - **Respect their preferences.** Manage communication consent (opt-in) per channel.
 - **Contact them directly.** Send them a personalized payment link or an email.
@@ -28,6 +29,7 @@ When you open it you will see the **Indicadores globales** (Global indicators: *
 ## Before you start
 
 - **Permissions.** To delete people, your user needs permission to edit people.
+- **Donación Segura (Secure Donation) accounts.** If your account has the **Donación Segura** role, in Personas you can view the list and profiles and export, but you can't create, edit or delete people, change tags, notes, reminders or opt-in, send them messages, or create transactions, subscriptions, payment links or refunds. Those options don't appear on screen. The other menu sections show *"Disponible en la versión completa"* (Available in the full version): to use them, click "Escríbenos" (Contact us) or talk to your CSM.
 
 ---
 
@@ -38,7 +40,7 @@ When you open it you will see the **Indicadores globales** (Global indicators: *
 1. **Open the form.** In **Personas**, click "Crear persona" (Create person).
    ![Crear Persona form with Información Básica, Más información, Etiquetas and Opt In](img/como-crear-una-persona-01.webp)
 
-2. **Fill in the details.** **Correo electrónico** (email) is required and must be a valid format; **Nombre** (first name) and **Apellido** (last name) only accept letters. You can also fill in **Número de teléfono** (phone), **Tipo de documento** (ID type), **Documento** (ID number), **Campaña** (campaign), **Widget**, date of birth, country, state, city, postal code, time zone, address, company and **Etiquetas** (tags). The more you fill in, the better you can segment later.
+2. **Fill in the details.** **Correo electrónico** (email) is required and must be a valid format; **Nombre** (first name) and **Apellido** (last name) only accept letters. You can also fill in **Número de teléfono** (phone), **Tipo de documento** (ID type), **Documento** (ID number), **Campaña** (campaign), **Widget**, date of birth, country, state, city, postal code, time zone, address, company and **Etiquetas** (tags). The more you fill in, the better you can segment later. **Tratamiento** (Salutation), **Género** (Gender) and **Sitio web** (Website) are not in this form: fill them in afterwards with "Editar" (Edit) in the profile's **Contacto** tab.
 
 3. **Fill in the custom fields.** The **Información Personalizada** (Custom information) section shows your organization's own fields.
 
@@ -61,7 +63,7 @@ When you finish you will see *"Lead creado con éxito"* (Lead created successful
 
 4. **Review or clear filters.** Each active filter appears as a tag you can remove with the X. To clear everything, click "Restablecer" (Reset).
 
-When you finish, the table and the text *"Total de personas que coinciden: N."* (Total matching people: N.) update.
+When you finish, the table and the text *"Total de personas que coinciden: N."* (Total matching people: N.) update. Hover over the information icon next to that text to see whether the total includes non-contactable people or not.
 
 > **Important:** when you open the list, the date range is **the current month**. As soon as you apply a filter or a search, the range changes to **ALL** (all dates).
 
@@ -72,7 +74,7 @@ When you finish, the table and the text *"Total de personas que coinciden: N."* 
 
 1. **Filter the list.** Apply the filters, search and dates you need.
 
-2. **Choose which rows to export (optional).** Check the rows you want. If you check the whole page, the link **Seleccionar las N personas de la base.** (Select all N people in the database) appears.
+2. **Choose which rows to export (optional).** Check the rows you want. If you check the whole page, the link **Seleccionar las N personas de la base.** (Select all N people in the database) appears. The green counter next to the pagination shows how many people you have selected: it stays at 0 until you check rows or select the whole database.
 
 3. **Open the export.** Click "Acciones" (Actions) and choose "Exportar" (Export).
    ![Descargas window with Fuente de datos and Tipo de archivo](img/como-descargar-un-grupo-de-personas-03.webp)
@@ -102,6 +104,24 @@ When you finish you will see *"El proceso de exportacion ha comenzado, ten en cu
 4. **Open an event.** Click it to see its detail: **ID del evento** (event ID), **Monto** (amount), **Score** and, for messages, the template, sender and recipient, among other data.
 
 5. **Refresh the list if needed.** The button showing the last-update time reloads the events.
+
+Emails from a workflow appear with the **Sequence** label, the workflow's name and the step; emails from old sequences appear as **Legacy sequence** (see [Where to see a workflow's sends in the person's profile](../interacciones/flujos-de-trabajo-guide.en.md#where-to-see-a-workflows-sends-in-the-persons-profile)).
+
+## How to see what changed in a person's profile
+
+Use it when you want to know who changed a person's data (for example, their email or phone), when, and what the previous value was.
+
+1. **Open the profile.** In **Personas**, click the person's **ID**.
+2. **Go to the Historial tab.** **Historial** (History) is the last tab, after **Eventos**. You'll see the *Historial de cambios* (Change history) table.
+<!-- captura pendiente: como-ver-el-historial-de-cambios-de-una-persona-01 — pestaña Historial del perfil con la tabla Historial de cambios y varias filas (datos difuminados) -->
+3. **Read each row.** Each change shows:
+   - **Fecha** (Date): the day and time of the change.
+   - **Modificado por** (Changed by): the user who made the change, or **Sistema** (System) if it wasn't made by someone on your team.
+   - **Campo** (Field): the data that changed (for example, **Correo electrónico** — email, **Teléfono** — phone, **Tratamiento** — salutation, **Empresa** — company, **Campos personalizados** — custom fields, **Estado del correo** — email status, or **Etiquetas** — tags).
+   - **Antes** (Before) and **Después** (After): the old and the new value. An empty value shows as **(vacío)** (empty), and yes/no data as **Sí** or **No**. For tags you'll see **Etiqueta añadida** (Tag added) or **Etiqueta eliminada** (Tag removed).
+4. **Change page or number of rows.** With the controls below the table you can see 10, 25, 50 or 100 changes per page (25 by default).
+
+If there are no changes yet, you'll see *"Aún no hay cambios registrados"* (No changes recorded yet). This way your team can check a changed detail without having to ask who touched it.
 
 ## How to turn opt-in on or off
 
@@ -171,6 +191,20 @@ You will see *"El recordatorio se ha creado correctamente"* (Reminder created su
 
 You will see *"La nota se ha creado correctamente"* (Note created successfully). *"Lista de notas"* (Note list) shows **Responsable** (who created it), **Fecha**, **Categoría** and **Nota**; you can filter by category, update and delete notes.
 
+## What you see in the Contacto tab
+
+The **Contacto** (Contact) tab gathers the person's data. Besides the usual details, you'll see:
+
+- **In Información Básica** (Basic Information): **Tratamiento** (Salutation: **Sr.**, **Sra.** or **Sres.** — Mr, Mrs, Sirs) and **Género** (Gender: **Masculino** or **Femenino** — Male, Female). You choose them with "Editar" (Edit).
+- **In Más información** (Additional Information): **Empresa** (Company) and **Sitio web** (Website), with "-" if empty, and **Estado del lead** (Lead Status), which shows the person's status in color. Hover over it to see what it means (see "Data and statuses").
+- **Métodos de pago** (Payment Methods): each saved card of the person appears as a panel with the brand's logo and name and the last 4 digits. Open it to see **Número de tarjeta** (Card Number), **Fecha de vencimiento** (Expiration Date) and **Pasarela de pago** (Payment Gateway). If the brand isn't recognized, you'll see **No especificado** (Not specified). Only cards the gateway has stored and that can be reused appear; if there are none, you'll see *"No hay métodos de pago registrados"* (No registered payment methods).
+<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-01 — pestaña Contacto con Información Básica (Tratamiento, Género) y Más información (Empresa, Sitio web, Estado del lead con su explicación al pasar el ratón) -->
+<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-02 — tarjeta Métodos de pago con un panel abierto (Número de tarjeta, Fecha de vencimiento, Pasarela de pago) -->
+
+If your organization has Compliance, you'll see the **Compliance** card in the profile header and, in this tab, the **Donor verification** card with the "Verify donor" button (see [How to verify a person from their profile](../follow-up/compliance-guide.en.md#how-to-verify-a-person-from-their-profile)).
+
+If, when saving changes in "Editar", you see *"Este correo ya está en uso por otro contacto"* (This email is already used by another contact), that email already belongs to another person in your database: look for them in the list before continuing.
+
 ## Where to see custom field information
 
 - **In the profile:** **Contacto** tab, **Más información** (More information) card, **Información Personalizada** (Custom information) section. Each field appears with its value, or "-" if empty. The section only appears if the person has any custom field.
@@ -212,7 +246,7 @@ When you finish you will see *"¡Link de pago creado con éxito!"* (Payment link
    - **Manual** (*"Pagos en efectivo, consignación, billetera o cheque"*: cash, deposit, wallet or check): records a payment you already received outside AFRUS.
 
 3. **Fill in the details.**
-   - For **Electrónica**: **Método de pago** (payment method — the most recently used card appears first, marked **Usado recientemente**, recently used), **Monto** (amount), **Moneda** (currency), **Campaña** and **Widget**.
+   - For **Electrónica**: **Método de pago** (payment method — the most recently used card appears first, marked **Usado recientemente**, recently used), **Monto** (amount), **Moneda** (currency), **Campaña** and **Widget**. Cards saved in AvalPay or CardNet appear in the profile's **Métodos de pago**, but they are not offered here for charging.
    - For **Manual**: **Método de pago** (**Efectivo** — cash, **Cheque** — check, **Transferencia** — transfer, or **Billetera digital** — digital wallet), **Monto**, **Moneda**, **Referencia (Opcional)** (reference, optional), **Fecha de transacción** (transaction date), **Fecha de registro en afrus** (date recorded in AFRUS), **Campaña** and **Widget**. If the widget is a product widget, you choose products and quantities and the amount is calculated automatically.
    - The **Widget** is chosen after the **Campaña**.
 
@@ -226,7 +260,7 @@ You will see *"La transacción se ha creado correctamente"* (Transaction created
 
 1. **Open the window.** In the profile, click "Nueva suscripción" (New subscription); the *"Nueva subscripcion"* window opens.
 
-2. **Choose the payment method and amount.** In **Metodo de pago** choose a saved card of the person or another configured method, and type the **Monto** (required, greater than 0).
+2. **Choose the payment method and amount.** In **Metodo de pago** choose a saved card of the person or another configured method, and type the **Monto** (required, greater than 0). Cards saved in AvalPay or CardNet are not offered here.
 
 3. **Choose the charge day, if shown.** If the card uses AFRUS's recurring engine, choose **Fecha automática (recomendada)** (automatic date, recommended), **Fecha de creación de la suscripción** (subscription creation date) or **Fecha de cobro** (charge date: a day from 1 to 28).
 
@@ -262,13 +296,13 @@ Use it when a person wants to make a one-off donation with Pix or boleto (Brazil
    ![Método de pago list with a saved card, Pix and Boleto Bancario](img/como-crear-un-pix-o-boleto-puntual-04.webp)
 
 5. **Fill in the details.** **Monto** (Amount), **Campaña** (Campaign) and **Widget** are required; the currency is BRL.
-   - **If you chose Pix:** if your organization has two Pix gateways, choose one in **Pasarela de Pix** (Pix gateway); with only one, it's used directly. In **Expira en** (Expires in) you can leave **Predeterminado de la organización** (Organization default) or choose another period. Click "Generar Pix" (Generate Pix).
+   - **If you chose Pix:** if your organization has two Pix gateways, choose one in **Pasarela de Pix** (Pix gateway); with only one, it's used directly. In **Expira en** (Expires in) you can leave **Predeterminado de la organización** (Organization default) or choose **1 hora**, **6 horas**, **24 horas**, **3 días** or **7 días** (1 hour, 6 hours, 24 hours, 3 days, 7 days); the expiry is shown in São Paulo time. Click "Generar Pix" (Generate Pix).
    ![Pix form with Pasarela de Pix, Expira en and the Generar Pix button](img/como-crear-un-pix-o-boleto-puntual-05.webp)
    - **If you chose boleto:** check the **Vencimiento** (Due date; by default, today + 3 days) and click "Generar boleto y enviar" (Generate boleto and send).
    ![Boleto bancario form with Vencimiento and the Generar boleto y enviar button](img/como-crear-un-pix-o-boleto-puntual-06.webp)
 
 When you finish:
-- **Pix:** you'll see the copy-and-paste Pix key with its expiry date, and you can copy it or send it to the donor. The donation appears as a pending Pix in the person's **Transacciones** and is marked as paid on its own when the gateway confirms the payment.
+- **Pix:** you'll see the copy-and-paste Pix key with its expiry date, and you can copy it with "Copiar clave" (Copy key) or send it with "Enviar al donante" (Send to donor). When sending, you choose the **Canal** (Channel): **Email** (AFRUS writes the email in the donor's language and adds the key) or **WhatsApp**, if your organization has WhatsApp Business connected and at least one template approved by Meta without an image, video or document header. With WhatsApp you choose the **Plantilla** (Template), fill in each variable (the "Usar código Pix" — Use Pix code — button inserts the key), check the **Vista previa** (Preview) and send. The donation appears as a pending Pix in the person's **Transacciones** and is marked as paid on its own when the gateway confirms the payment.
 - **Boleto:** the person receives the boleto by email through the **Boleto: envío del boleto** autoresponder. You'll see the digitable line, the PDF and the option to resend the email.
 
 > **Can it be undone?** Not from AFRUS. If it isn't paid, the Pix expires at the end of its period and the boleto is cancelled 3 days after the due date.
@@ -289,6 +323,8 @@ When you finish:
 3. **Send.** Click "Enviar" (Send). The window tells you whether the email was queued, not sent (with the reason) or failed.
 
 When you finish, each send is recorded in the person's **Eventos** (Events) tab.
+
+> **Keep in mind:** from the profile, this message is sent by email only. WhatsApp is only available to send the key of a pending Pix with "Enviar al donante", using a template approved by Meta (see "How to create a one-off Pix or boleto from a person's profile" and, in the Transactions guide, "How to resend the Pix key of a pending donation").
 
 > **Keep in mind:** the message is only sent if the person accepted the channel and can be contacted. Common reasons it isn't sent: no email, their email bounced, or they asked not to receive emails. If the window says the send couldn't be confirmed, check **Eventos** before sending it again.
 
@@ -315,10 +351,27 @@ When you finish, the one-off donation becomes that month's charge. That month's 
 | Data | Values |
 |---|---|
 | **Tipo** (Type) | **Lead**, **Activo** (Active), **Recurrente** (Recurring) |
+| **Estado del lead** (Lead Status) | **Lead**, **Donante** (Donor), **Recurrente** (Recurring), **Abandonado** (Abandoned), **Comprador** (Buyer), **Inactivo** (Dropped), **Permanente** (Permanent), **Bloqueado** (Locked), **Anónimo** (Anonymous), **Fraude** (Fraud), **Rechazado** (Rejected) |
 | Email status | **No verificado** (Not verified), **Verificado** (Verified), **Soft Bounce**, **Hard Bounce**, **Opt Out**, **Deshabilitado** (Disabled) |
 | List columns | **ID**, **Nombre**, **Correo electrónico**, **Fecha**, **Tipo**, **Scoring**, **Total de transacciones ($)**, **Campaña**, **Widget de origen**, **UTM Campaign de origen**, **Tags** |
 
 > **What each type means:** **Lead** is a person with no transactions; **Activo** (Active) is a person with at least one transaction; and **Recurrente** (Recurring) is a person with a subscription.
+
+**Tipo** and **Estado del lead** are different data: **Tipo** is the label in the profile header and the list filter; **Estado del lead** is shown under **Más información** in the **Contacto** tab. When you hover over the status, AFRUS explains what it means:
+
+| Estado del lead | What it means |
+|---|---|
+| **Lead** | Registered but hasn't made any donation yet |
+| **Donante** (Donor) | Made at least one donation |
+| **Recurrente** (Recurring) | Has an active recurring donation subscription |
+| **Abandonado** (Abandoned) | Started a donation but didn't complete it |
+| **Comprador** (Buyer) | Completed a purchase |
+| **Inactivo** (Dropped) | Is no longer active or interacting |
+| **Permanente** (Permanent) | Long-standing donor with sustained activity |
+| **Bloqueado** (Locked) | The account was locked |
+| **Anónimo** (Anonymous) | Donated anonymously without identifying data |
+| **Fraude** (Fraud) | Flagged for fraudulent activity |
+| **Rechazado** (Rejected) | The registration or donation was rejected |
 
 If the email bounced, the profile shows *"Tiene Hard Bounce"* or *"Tiene Soft Bounce"*. If the person was marked as spam, the profile shows *"Esta persona fue marcada como spam y está oculta de listas, segmentos, exportaciones y envíos."* (This person was marked as spam and is hidden from lists, segments, exports and sends.) with the "No es spam" (Not spam) button.
 
@@ -349,6 +402,18 @@ Pix and boleto only apply to organizations in Brazil. Also, your user needs perm
 **Where can I see what was sent to a person?**
 In the **Eventos** (Events) tab of their profile.
 
+**Can I see who changed a person's email?**
+Yes. In the profile's **Historial** (History) tab you'll see the date, who made the change, and the old and new email.
+
+**Can I send a WhatsApp to a person from their profile?**
+Only to send them the key of a pending Pix, with "Enviar al donante" and a template approved by Meta. "Mensaje por email" only sends emails.
+
+**Why can't I create or edit people?**
+If your account has the **Donación Segura** (Secure Donation) role, in Personas you can only view and export. If you need more, talk to your CSM. Otherwise, ask your organization's administrator to check your user's permissions.
+
+**Why don't I see one of the person's cards when charging from "Nueva transacción"?**
+Cards saved in AvalPay or CardNet are shown in **Métodos de pago**, but they can't be used to charge from the profile.
+
 **Can I recover a person I deleted?**
 No. Deleting is permanent and includes their events, transactions and subscriptions.
 
@@ -356,4 +421,4 @@ No. Deleting is permanent and includes their events, transactions and subscripti
 
 > **[Back to section index](./README.md)** · **[Back to main index](../README.md)**
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-21*
