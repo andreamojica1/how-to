@@ -119,8 +119,7 @@ More details in the [Tags guide](./tags-guide.en.md).
 
 All these actions are in the "Acciones" (Actions) menu on the segment screen, and they apply to **all** the people in the group.
 
-![Acciones menu open with Asignar etiqueta, Opt-In, Previsualizar, Exportar and Eliminar](img/para-que-sirve-cada-accion-01.webp)
-<!-- captura desactualizada: en organizaciones de Brasil el menú muestra además "Archivo de remesa bancaria (CNAB)" y "Generar Pix o boleto Pagar.me"; en las demás sigue igual -->
+![Acciones menu open in a Brazilian organization, with Asignar etiqueta, Opt-In, Archivo de remesa bancaria (CNAB), Generar Pix o boleto Pagar.me, Previsualizar, Exportar and Eliminar](img/para-que-sirve-cada-accion-01.webp)
 
 In organizations in Brazil, the menu also shows **Archivo de remesa bancaria (CNAB)** (Bank remittance file (CNAB)) and **Generar Pix o boleto Pagar.me** (Generate Pix or Pagar.me boleto). The second one only appears if your role has permission; see below.
 
@@ -201,7 +200,7 @@ With this action you create, all at once, a charge for each person in the segmen
 1. **Build and check the segment.** In **Data > Segmentos > Básico**, choose the criteria and check the **Personas seleccionadas** counter. You can save it first: if you don't, the process will show as *"Segmento sin guardar"* (Unsaved segment).
 
 2. **Open the charge.** Click "Acciones" and choose "Generar Pix o boleto Pagar.me" (Generate Pix or Pagar.me boleto). The **Generar cobros Pix o boleto Pagar.me** (Generate Pix charges or Pagar.me boletos) window opens.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-01 — menú Acciones abierto en una organización de Brasil, con Archivo de remesa bancaria (CNAB) y Generar Pix o boleto Pagar.me -->
+   ![Segment Acciones menu with the Generar Pix o boleto Pagar.me option highlighted](img/como-generar-pix-o-boleto-para-un-segmento-01.webp)
 
 **Part 2 — Choose how to charge**
 
@@ -210,11 +209,11 @@ With this action you create, all at once, a charge for each person in the segmen
 4. **Choose the charge type.** In **Tipo de cobro** (Charge type), choose:
    - **Única** (One-off): a single charge per person.
    - **Recurrente mensual** (Monthly recurring): a donation charged every month. With **Pix**, it is **Pix Automático**: the person pays the first month when scanning the QR and authorizes the monthly debit in their bank; the QR is valid for 72 hours. With **Boleto Pagar.me**, the first boleto is issued tomorrow morning, then one per month.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-02 — ventana Generar cobros Pix o boleto Pagar.me con Pix y Única elegidos -->
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-03 — misma ventana con Pix y Recurrente mensual elegidos, con el texto de Pix Automático (QR de 72 horas) -->
+   ![Generar cobros Pix o boleto Pagar.me window with Pix and Única selected, Pasarela Pix and Vigencia del Pix](img/como-generar-pix-o-boleto-para-un-segmento-02.webp)
+   ![Window with Pix and Recurrente mensual selected: the Pix Automático text, the summary cards and the QR valid for 72 hours](img/como-generar-pix-o-boleto-para-un-segmento-03.webp)
 
 5. **Review the summary.** The window shows who will be charged and who won't, so there are no surprises (see "Who gets the charge and who is skipped"). It updates every time you change the method, the type, the gateway or the amount.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-04 — resumen con En el segmento, Recibirán un Pix, omitidos, Con monto propio, Usan monto por defecto y Total si todos pagan -->
+   ![Full summary with Campaña, Formulario, Descripción (opcional), the line with the gateway and Total si todos pagan, and the Crear N suscripciones button](img/como-generar-pix-o-boleto-para-un-segmento-04.webp)
 
 **Part 3 — Fill in the details and confirm**
 
@@ -280,7 +279,7 @@ With this action you prepare the Itaú CNAB 400 file with the people in the segm
 > **Important:** this option is **only for organizations in Brazil**. It is in **Data > Segmentos > Básico** and in **Data > Segmentos > Avanzado**.
 
 1. **Open the option.** With your segment built, click "Acciones" and choose "Archivo de remesa bancaria (CNAB)" (Bank remittance file (CNAB)). The **Archivo de remesa bancaria (CNAB)** window opens.
-   <!-- captura pendiente: como-generar-el-archivo-de-remesa-cnab-01 — ventana Archivo de remesa bancaria (CNAB) con su subtítulo, el monto y la Fecha de vencimiento -->
+   ![Archivo de remesa bancaria (CNAB) window with Monto para quien no tenga uno propio (BRL), Fecha de vencimiento and Crear archivo de remessa](img/como-generar-el-archivo-de-remesa-cnab-01.webp)
 
 2. **Enter the default amount.** In **Monto para quien no tenga uno propio (BRL)** (Amount for those without their own (BRL)), enter the amount for people without their own amount. The minimum is R$ 2.99. Each person with their own amount pays theirs.
 

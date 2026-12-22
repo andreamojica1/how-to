@@ -55,14 +55,14 @@ El recorrido completo tiene cuatro momentos:
 
 2. **Elige el segmento.** Selecciona el segmento de personas y abre **Acciones** > **Archivo de remesa bancaria (CNAB)**. También puedes hacerlo desde **Personas**: selecciona las personas y usa la misma opción en **Acciones**. El paso a paso del archivo está en [Cómo generar el archivo de remesa bancaria (CNAB)](../data/segmentos-basico-guide.md#cómo-generar-el-archivo-de-remesa-bancaria-cnab).
 
-   <!-- captura pendiente: boleto-itau-02 — menú Acciones de Segmentos con la opción Archivo de remesa bancaria (CNAB) (Data > Segmentos > Básico) -->
+   ![Menú Acciones de Segmentos con Asignar etiqueta, Opt-In, Archivo de remesa bancaria (CNAB), Generar Pix o boleto Pagar.me, Previsualizar, Exportar y Eliminar](img/boleto-itau-02.webp)
 
 3. **Define monto y vencimiento.** En el diálogo **Archivo de remesa bancaria (CNAB)**:
    - **Desde Segmentos**, completa **Monto para quien no tenga uno propio (BRL)**: cada persona paga su propio monto si lo tiene, y este monto se cobra a quien no tenga (mínimo R$ 2,99).
    - **Desde Personas**, completa **Monto (BRL)** (mínimo 2.99 BRL): es el mismo para todos los boletos del lote.
    - En ambos casos, elige la **Fecha de vencimiento** (debe ser posterior a hoy; por defecto, dentro de 3 meses).
 
-   <!-- captura pendiente: boleto-itau-03 — diálogo Archivo de remesa bancaria (CNAB) abierto desde Segmentos, con Monto para quien no tenga uno propio (BRL) y Fecha de vencimiento -->
+   ![Ventana Archivo de remesa bancaria (CNAB) con Monto para quien no tenga uno propio (BRL), Fecha de vencimiento y Crear archivo de remessa](img/boleto-itau-03.webp)
 
 4. **Crea el archivo.** Pulsa "Crear archivo de remessa".
 

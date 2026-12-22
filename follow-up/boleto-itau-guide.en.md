@@ -57,14 +57,14 @@ The full journey has four moments:
 
 2. **Choose the segment.** Select the segment and open **Acciones** (Actions) > **Archivo de remesa bancaria (CNAB)** (Bank remittance file (CNAB)). You can also do it from **Personas** (People): select the people and use the same option in **Acciones**. The file's step by step is in [How to generate the bank remittance file (CNAB)](../data/segmentos-basico-guide.en.md#how-to-generate-the-bank-remittance-file-cnab).
 
-   <!-- captura pendiente: boleto-itau-02 — menú Acciones de Segmentos con la opción Archivo de remesa bancaria (CNAB) (Data > Segmentos > Básico) -->
+   ![Segmentos Acciones menu with Asignar etiqueta, Opt-In, Archivo de remesa bancaria (CNAB), Generar Pix o boleto Pagar.me, Previsualizar, Exportar and Eliminar](img/boleto-itau-02.webp)
 
 3. **Set amount and due date.** In the **Archivo de remesa bancaria (CNAB)** dialog:
    - **From Segmentos**, fill in **Monto para quien no tenga uno propio (BRL)** (Amount for those without their own (BRL)): each person pays their own amount if they have one, and this amount is charged to those who don't (minimum R$ 2.99).
    - **From Personas**, fill in **Monto (BRL)** (Amount (BRL)) (minimum 2.99 BRL): it is the same for every boleto in the batch.
    - In both cases, choose the **Fecha de vencimiento** (Expiration date) (must be after today; by default, 3 months from now).
 
-   <!-- captura pendiente: boleto-itau-03 — diálogo Archivo de remesa bancaria (CNAB) abierto desde Segmentos, con Monto para quien no tenga uno propio (BRL) y Fecha de vencimiento -->
+   ![Archivo de remesa bancaria (CNAB) window with Monto para quien no tenga uno propio (BRL), Fecha de vencimiento and Crear archivo de remessa](img/boleto-itau-03.webp)
 
 4. **Create the file.** Click "Crear archivo de remessa" (Create remessa file).
 

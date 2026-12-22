@@ -117,8 +117,7 @@ Más detalles en la [Guía de Tags](./tags-guide.md).
 
 Todas estas acciones están en el menú "Acciones" de la pantalla del segmento y se aplican a **todas** las personas del grupo.
 
-![Menú Acciones abierto con Asignar etiqueta, Opt-In, Previsualizar, Exportar y Eliminar](img/para-que-sirve-cada-accion-01.webp)
-<!-- captura desactualizada: en organizaciones de Brasil el menú muestra además "Archivo de remesa bancaria (CNAB)" y "Generar Pix o boleto Pagar.me"; en las demás sigue igual -->
+![Menú Acciones abierto en una organización de Brasil, con Asignar etiqueta, Opt-In, Archivo de remesa bancaria (CNAB), Generar Pix o boleto Pagar.me, Previsualizar, Exportar y Eliminar](img/para-que-sirve-cada-accion-01.webp)
 
 En organizaciones de Brasil, el menú muestra además **Archivo de remesa bancaria (CNAB)** y **Generar Pix o boleto Pagar.me** (esta última solo si tu rol tiene permiso; ver más abajo).
 
@@ -199,7 +198,7 @@ Con esta acción creas, de una sola vez, un cobro para cada persona del segmento
 1. **Arma y revisa el segmento.** En **Data > Segmentos > Básico**, elige los criterios y revisa el contador **Personas seleccionadas**. Puedes guardarlo antes: si no lo haces, el proceso aparecerá como *"Segmento sin guardar"*.
 
 2. **Abre el cobro.** Pulsa "Acciones" y elige "Generar Pix o boleto Pagar.me". Se abre la ventana **Generar cobros Pix o boleto Pagar.me**.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-01 — menú Acciones abierto en una organización de Brasil, con Archivo de remesa bancaria (CNAB) y Generar Pix o boleto Pagar.me -->
+   ![Menú Acciones de un segmento con la opción Generar Pix o boleto Pagar.me resaltada](img/como-generar-pix-o-boleto-para-un-segmento-01.webp)
 
 **Parte 2 — Elige cómo cobrar**
 
@@ -208,11 +207,11 @@ Con esta acción creas, de una sola vez, un cobro para cada persona del segmento
 4. **Elige el tipo de cobro.** En **Tipo de cobro**, elige:
    - **Única:** un solo cobro por persona.
    - **Recurrente mensual:** una donación que se cobra cada mes. Con **Pix**, es **Pix Automático**: la persona paga el primer mes al escanear el QR y autoriza el débito mensual en su banco; el QR vale 72 horas. Con **Boleto Pagar.me**, el primer boleto se emite mañana por la mañana y luego uno por mes.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-02 — ventana Generar cobros Pix o boleto Pagar.me con Pix y Única elegidos -->
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-03 — misma ventana con Pix y Recurrente mensual elegidos, con el texto de Pix Automático (QR de 72 horas) -->
+   ![Ventana Generar cobros Pix o boleto Pagar.me con Pix y Única elegidos, Pasarela Pix y Vigencia del Pix](img/como-generar-pix-o-boleto-para-un-segmento-02.webp)
+   ![Ventana con Pix y Recurrente mensual elegidos: el texto de Pix Automático, las tarjetas del resumen y el QR que vale 72 horas](img/como-generar-pix-o-boleto-para-un-segmento-03.webp)
 
 5. **Revisa el resumen.** La ventana te muestra a quién se va a cobrar y a quién no, para que no haya sorpresas (ver "Quién recibe el cobro y quién se omite"). Se actualiza cada vez que cambias el método, el tipo, la pasarela o el monto.
-   <!-- captura pendiente: como-generar-pix-o-boleto-para-un-segmento-04 — resumen con En el segmento, Recibirán un Pix, omitidos, Con monto propio, Usan monto por defecto y Total si todos pagan -->
+   ![Resumen completo con Campaña, Formulario, Descripción (opcional), la línea con la pasarela y el Total si todos pagan, y el botón Crear N suscripciones](img/como-generar-pix-o-boleto-para-un-segmento-04.webp)
 
 **Parte 3 — Completa los datos y confirma**
 
@@ -278,7 +277,7 @@ Con esta acción preparas el archivo CNAB 400 de Itaú con las personas del segm
 > **Importante:** esta opción es **solo para organizaciones en Brasil**. Está en **Data > Segmentos > Básico** y en **Data > Segmentos > Avanzado**.
 
 1. **Abre la opción.** Con tu segmento armado, pulsa "Acciones" y elige "Archivo de remesa bancaria (CNAB)". Se abre la ventana **Archivo de remesa bancaria (CNAB)**.
-   <!-- captura pendiente: como-generar-el-archivo-de-remesa-cnab-01 — ventana Archivo de remesa bancaria (CNAB) con su subtítulo, el monto y la Fecha de vencimiento -->
+   ![Ventana Archivo de remesa bancaria (CNAB) con Monto para quien no tenga uno propio (BRL), Fecha de vencimiento y Crear archivo de remessa](img/como-generar-el-archivo-de-remesa-cnab-01.webp)
 
 2. **Escribe el monto por defecto.** En **Monto para quien no tenga uno propio (BRL)**, escribe el monto para quien no tenga un monto propio. El mínimo es R$ 2,99. Cada persona con monto propio paga el suyo.
 
