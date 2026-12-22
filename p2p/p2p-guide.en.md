@@ -102,7 +102,6 @@ There are two different forms: the sign-up form, filled in by someone who wants 
 
 1. **Open the dashboard.** Go to **Fundraising > Recaudadores peer to peer** (Fundraising > Peer to peer fundraisers).
    ![Peer to Peer dashboard with the summary cards and the Fundraisings table](img/como-gestionar-recaudadores-p2p-01.webp)
-   <!-- captura desactualizada: la Meta ahora usa la moneda de la organización y las fechas siguen el idioma del usuario -->
 2. **Read the cards.** **Solicitudes pendientes** (Pending requests) counts pages awaiting approval; **Total Campañas** (Total Campaigns), all pages in the list in any status; **Total de recaudadores** (Total Fundraisers), how many different people have pages.
 3. **Check the Recaudaciones (Fundraisings) table.** It is sorted newest first. You can sort it by **ID**, **Campaña** (Campaign) and **Meta** (Goal).
 
@@ -153,7 +152,7 @@ Each fundraiser page has its own options: what you change on one does not affect
 
 1. **Open the fundraiser's details.** In **Fundraising > Recaudadores peer to peer** (Fundraising > Peer to peer fundraisers), open the row's three-dot menu and choose "Ver detalle" (View detail) (or click the **ID**).
 2. **Find the Opciones de la página (Page options) card.** It is below the **Total recaudado** (Total raised) block and above **Origen de contacto** (Contact origin). It appears in every page status.
-   <!-- captura pendiente: como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02 — tarjeta Page options con los dos interruptores, en el detalle de un recaudador -->
+   ![Page options card with its two switches in a fundraiser's detail](img/como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02.webp)
 3. **Decide whether the goal is shown.** The **Mostrar la meta y la barra de meta** (Show the goal and the goal bar) switch is on by default. If you turn it off, the fundraiser's page shows only the amount raised: useful when the goal is low or the fundraiser prefers not to show it.
 4. **Decide whether it accepts messages.** The **Aceptar mensajes de los simpatizantes** (Accept messages from supporters) switch is off by default. If you turn it on, supporters can leave a short message for the fundraiser on their page. See the next section to read them.
 

@@ -198,8 +198,8 @@ The **Contacto** (Contact) tab gathers the person's data. Besides the usual deta
 - **In Información Básica** (Basic Information): **Tratamiento** (Salutation: **Sr.**, **Sra.** or **Sres.** — Mr, Mrs, Sirs) and **Género** (Gender: **Masculino** or **Femenino** — Male, Female). You choose them with "Editar" (Edit).
 - **In Más información** (Additional Information): **Empresa** (Company) and **Sitio web** (Website), with "-" if empty, and **Estado del lead** (Lead Status), which shows the person's status in color. Hover over it to see what it means (see "Data and statuses").
 - **Métodos de pago** (Payment Methods): each saved card of the person appears as a panel with the brand's logo and name and the last 4 digits. Open it to see **Número de tarjeta** (Card Number), **Fecha de vencimiento** (Expiration Date) and **Pasarela de pago** (Payment Gateway). If the brand isn't recognized, you'll see **No especificado** (Not specified). Only cards the gateway has stored and that can be reused appear; if there are none, you'll see *"No hay métodos de pago registrados"* (No registered payment methods).
-<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-01 — pestaña Contacto con Información Básica (Tratamiento, Género) y Más información (Empresa, Sitio web, Estado del lead con su explicación al pasar el ratón) -->
-<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-02 — tarjeta Métodos de pago con un panel abierto (Número de tarjeta, Fecha de vencimiento, Pasarela de pago) -->
+![Contact tab with Title and Gender in Basic information and the Lead status explanation on hover](img/que-datos-ves-en-la-pestana-contacto-01.webp)
+![Payment methods card with one panel open: Card number, Expiration date and Payment gateway](img/que-datos-ves-en-la-pestana-contacto-02.webp)
 
 If your organization has Compliance, you'll see the **Compliance** card in the profile header and, in this tab, the **Donor verification** card with the "Verify donor" button (see [How to verify a person from their profile](../follow-up/compliance-guide.en.md#how-to-verify-a-person-from-their-profile)).
 

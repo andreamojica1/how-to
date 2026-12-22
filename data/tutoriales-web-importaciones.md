@@ -16,8 +16,8 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: para-que-sirven-las-importaciones, como-importar-un-archivo, como-importar-suscripciones-y-cargos, que-tener-en-cuenta-al-importar, resultados-de-una-importacion, como-ver-el-historial-de-importaciones, como-deshacer-una-importacion
 --- CUERPO (HTML) ---
-<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si al entrar a <strong>Data &gt; Importaciones</strong> ves el botón "Importar" en lugar de "Nueva importación", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
-<p><strong>Importar es subir a AFRUS muchos datos a la vez desde un archivo</strong>, en lugar de cargarlos uno por uno. Lo haces en <strong>Data &gt; Importaciones</strong>.</p>
+<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si tu organización la tiene, <strong>Data &gt; Importaciones</strong> se despliega en <strong>Clásico</strong> (la versión anterior) y <strong>Avanzado</strong> (la versión nueva, con la insignia "Nuevo"). Si Importaciones no se despliega y ves el botón "Importar", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
+<p><strong>Importar es subir a AFRUS muchos datos a la vez desde un archivo</strong>, en lugar de cargarlos uno por uno. Lo haces en <strong>Data &gt; Importaciones &gt; Avanzado</strong> (la versión nueva) o en <strong>Data &gt; Importaciones &gt; Clásico</strong> (la versión anterior).</p>
 <p>Con la versión nueva puedes importar cuatro tipos de datos:</p>
 <ul>
 <li><strong>Personas:</strong> crea o actualiza donantes y contactos.</li>
@@ -65,7 +65,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: que-son-las-importaciones, que-tener-en-cuenta-al-importar, resultados-de-una-importacion, como-importar-suscripciones-y-cargos
 --- CUERPO (HTML) ---
-<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si al entrar a <strong>Data &gt; Importaciones</strong> ves el botón "Importar" en lugar de "Nueva importación", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
+<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si tu organización la tiene, <strong>Data &gt; Importaciones</strong> se despliega en <strong>Clásico</strong> (la versión anterior) y <strong>Avanzado</strong> (la versión nueva, con la insignia "Nuevo"). Si Importaciones no se despliega y ves el botón "Importar", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
 <h2>Antes de empezar</h2>
 <ul>
 <li>Tu rol necesita permiso para importar.</li>
@@ -74,7 +74,7 @@ Relacionados: que-son-las-importaciones, que-tener-en-cuenta-al-importar, result
 </ul>
 <h2>Paso a paso</h2>
 <ol>
-<li><strong>Abre Importaciones.</strong> Ve a <strong>Data &gt; Importaciones</strong> y pulsa "Nueva importación".</li>
+<li><strong>Abre Importaciones.</strong> Ve a <strong>Data &gt; Importaciones &gt; Avanzado</strong> y pulsa "Nueva importación".</li>
 <li><strong>Elige el tipo.</strong> <strong>Personas</strong> o <strong>Transacciones únicas</strong>. Si quieres, pulsa "Descargar plantilla". Luego "Siguiente".</li>
 <li><strong>Sube el archivo.</strong> Arrástralo o pulsa "elige un archivo". Hasta que valides, no se sube nada.</li>
 <li><strong>Relaciona las columnas.</strong> Revisa el <strong>Campo de Afrus</strong> que AFRUS propuso para cada columna y completa los obligatorios: email o documento (y, para transacciones, monto, fecha, moneda, estado y método de pago, en una columna o como valor por defecto).</li>
@@ -84,7 +84,7 @@ Relacionados: que-son-las-importaciones, que-tener-en-cuenta-al-importar, result
 <li><strong>Revisa el resultado</strong> y, si hace falta, pulsa "Descargar reporte".</li>
 </ol>
 <h2>Si tu organización usa la versión anterior</h2>
-<p>Pulsa "Importar", elige <strong>Leads</strong> o <strong>Transacciones</strong>, sube el archivo, une cada columna con su campo, completa los datos de las donaciones y pulsa "Enviar". En esa versión no hay botón para deshacer, y si importas donaciones dos veces quedan repetidas.</p>
+<p>Ve a <strong>Data &gt; Importaciones &gt; Clásico</strong> (o a <strong>Data &gt; Importaciones</strong>, si tu menú no muestra Clásico y Avanzado). Pulsa "Importar", elige <strong>Leads</strong> o <strong>Transacciones</strong>, sube el archivo, une cada columna con su campo, completa los datos de las donaciones y pulsa "Enviar". En esa versión no hay botón para deshacer, y si importas donaciones dos veces quedan repetidas.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Se puede deshacer?</strong> En la versión nueva, sí: hasta 7 días después de terminada, desde el detalle de la importación.</p>
 === FIN ===
@@ -102,7 +102,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: que-son-las-importaciones, como-importar-un-archivo, resultados-de-una-importacion
 --- CUERPO (HTML) ---
-<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si al entrar a <strong>Data &gt; Importaciones</strong> ves el botón "Importar" en lugar de "Nueva importación", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
+<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si tu organización la tiene, <strong>Data &gt; Importaciones</strong> se despliega en <strong>Clásico</strong> (la versión anterior) y <strong>Avanzado</strong> (la versión nueva, con la insignia "Nuevo"). Si Importaciones no se despliega y ves el botón "Importar", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
 <h2>Sobre el archivo</h2>
 <ul>
 <li><strong>.xlsx o .csv,</strong> de hasta 20 MB. AFRUS solo lee la primera hoja del Excel.</li>
@@ -135,7 +135,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: que-son-las-importaciones, como-importar-un-archivo, como-ver-el-historial-de-importaciones, como-deshacer-una-importacion
 --- CUERPO (HTML) ---
-<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si al entrar a <strong>Data &gt; Importaciones</strong> ves el botón "Importar" en lugar de "Nueva importación", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
+<p><em>Disponible para algunas organizaciones: la versión nueva de Importaciones se activa organización por organización. Si tu organización la tiene, <strong>Data &gt; Importaciones</strong> se despliega en <strong>Clásico</strong> (la versión anterior) y <strong>Avanzado</strong> (la versión nueva, con la insignia "Nuevo"). Si Importaciones no se despliega y ves el botón "Importar", tu organización usa la versión anterior; si quieres la nueva, pide la activación a tu CSM.</em></p>
 <h2>Estados de una importación</h2>
 <ul>
 <li><strong>Borrador</strong>, <strong>Validando</strong> y <strong>Validada:</strong> todavía no se escribió nada.</li>
@@ -174,7 +174,7 @@ Relacionados: que-son-las-importaciones, como-importar-un-archivo, que-tener-en-
 </ul>
 <h2>Paso a paso</h2>
 <ol>
-<li><strong>Abre el asistente.</strong> En <strong>Data &gt; Importaciones</strong>, pulsa "Nueva importación" y elige <strong>Suscripciones</strong> o <strong>Cargos de una suscripción</strong>.</li>
+<li><strong>Abre el asistente.</strong> En <strong>Data &gt; Importaciones &gt; Avanzado</strong>, pulsa "Nueva importación" y elige <strong>Suscripciones</strong> o <strong>Cargos de una suscripción</strong>.</li>
 <li><strong>Sube el archivo</strong> y relaciona las columnas.</li>
 <li><strong>Completa los obligatorios.</strong> Suscripciones: email o documento, monto, moneda, <strong>Frecuencia</strong> (solo en una columna) y <strong>Formulario</strong>. Cargos: <strong>Suscripción</strong> (id de AFRUS o id externo), fecha, monto y estado.</li>
 <li><strong>Relaciona los valores.</strong> Frecuencia: <strong>Mensual</strong>, <strong>Trimestral</strong>, <strong>Semestral</strong> o <strong>Anual</strong>. Estado de suscripción: <strong>Activa</strong> o <strong>Cancelada</strong> (vacío = activa).</li>
@@ -201,8 +201,8 @@ Relacionados: que-son-las-importaciones, resultados-de-una-importacion, como-des
 <p><em>Disponible para algunas organizaciones con la versión nueva de Importaciones. Si no la ves, pide la activación a tu CSM.</em></p>
 <h2>Paso a paso</h2>
 <ol>
-<li><strong>Abre el historial.</strong> En <strong>Data &gt; Importaciones</strong> verás el <strong>Historial de importaciones</strong> con <strong>ID</strong>, <strong>Tipo</strong>, <strong>Archivo</strong>, <strong>Usuario</strong>, <strong>Fecha</strong>, <strong>Duración</strong>, <strong>Resultado</strong> y <strong>Estado</strong>.</li>
-<li><strong>Filtra.</strong> Por nombre de archivo, <strong>Tipo</strong>, <strong>Estado</strong>, <strong>Usuario</strong> y fechas <strong>Desde</strong> y <strong>Hasta</strong>. "Limpiar filtros" los borra.</li>
+<li><strong>Abre el historial.</strong> En <strong>Data &gt; Importaciones &gt; Avanzado</strong> verás el <strong>Historial de importaciones</strong> con <strong>ID</strong>, <strong>Tipo</strong>, <strong>Archivo</strong>, <strong>Usuario</strong>, <strong>Fecha</strong>, <strong>Duración</strong>, <strong>Resultado</strong> y <strong>Estado</strong>.</li>
+<li><strong>Filtra.</strong> En la primera fila, por nombre de archivo, <strong>Tipo</strong> y <strong>Estado</strong>; en la segunda, por <strong>Usuario</strong> y fechas <strong>Desde</strong> y <strong>Hasta</strong>. Borra la búsqueda con la <strong>x</strong> del campo. Mientras haya un filtro puesto, junto al título aparece "Limpiar filtros", que los borra todos.</li>
 <li><strong>Abre una importación.</strong> Si aún está en <strong>Borrador</strong>, <strong>Validando</strong>, <strong>Validada</strong> o <strong>Aplicando</strong>, vuelves al asistente. Si no, se abre su detalle.</li>
 <li><strong>Revisa las pestañas del detalle:</strong> <strong>Resumen</strong>, <strong>Filas</strong> (resultado y motivo de cada fila), <strong>Registros creados</strong> y <strong>Actividad</strong>.</li>
 </ol>
@@ -225,7 +225,7 @@ Relacionados: que-son-las-importaciones, resultados-de-una-importacion, como-ver
 <p><em>Disponible para algunas organizaciones con la versión nueva de Importaciones. En la versión anterior no se puede deshacer.</em></p>
 <h2>Paso a paso</h2>
 <ol>
-<li><strong>Abre el detalle.</strong> En <strong>Data &gt; Importaciones</strong>, haz clic en la fila de la importación.</li>
+<li><strong>Abre el detalle.</strong> En <strong>Data &gt; Importaciones &gt; Avanzado</strong>, haz clic en la fila de la importación.</li>
 <li><strong>Pulsa "Deshacer importación".</strong> Aparece si la importación terminó (con o sin errores), no se deshizo antes y terminó hace como máximo 7 días.</li>
 <li><strong>Lee el aviso y confirma.</strong> Verás <em>"Se deshicieron N registros."</em> y la importación pasa a <strong>Deshecha</strong>.</li>
 </ol>
@@ -249,8 +249,8 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-are-imports-for, how-to-import-a-file, how-to-import-subscriptions-and-charges, what-to-check-before-importing, import-results, how-to-view-the-import-history, how-to-undo-an-import
 --- CUERPO (HTML) ---
-<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If, when you open <strong>Data &gt; Importaciones</strong>, you see the "Importar" button instead of "Nueva importación" (New import), your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
-<p><strong>Importing means uploading a lot of data to AFRUS at once from a file</strong>, instead of entering it one by one. You do it in <strong>Data &gt; Importaciones</strong> (Imports).</p>
+<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If your organization has it, <strong>Data &gt; Importaciones</strong> (Imports) opens into <strong>Clásico</strong> (Classic, the previous version) and <strong>Avanzado</strong> (Advanced, the new version, with the "Nuevo" (New) badge). If Importaciones doesn't open into entries and you see the "Importar" (Import) button, your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p><strong>Importing means uploading a lot of data to AFRUS at once from a file</strong>, instead of entering it one by one. You do it in <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Imports &gt; Advanced, the new version) or in <strong>Data &gt; Importaciones &gt; Clásico</strong> (Imports &gt; Classic, the previous version).</p>
 <p>With the new version you can import four types of data:</p>
 <ul>
 <li><strong>Personas</strong> (People): creates or updates donors and contacts.</li>
@@ -298,7 +298,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-are-imports, what-to-check-before-importing, import-results, how-to-import-subscriptions-and-charges
 --- CUERPO (HTML) ---
-<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If, when you open <strong>Data &gt; Importaciones</strong>, you see the "Importar" button instead of "Nueva importación" (New import), your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If your organization has it, <strong>Data &gt; Importaciones</strong> (Imports) opens into <strong>Clásico</strong> (Classic, the previous version) and <strong>Avanzado</strong> (Advanced, the new version, with the "Nuevo" (New) badge). If Importaciones doesn't open into entries and you see the "Importar" (Import) button, your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
 <h2>Before you start</h2>
 <ul>
 <li>Your role needs permission to import.</li>
@@ -307,7 +307,7 @@ Relacionados: what-are-imports, what-to-check-before-importing, import-results, 
 </ul>
 <h2>Step by step</h2>
 <ol>
-<li><strong>Open Imports.</strong> Go to <strong>Data &gt; Importaciones</strong> and click "Nueva importación" (New import).</li>
+<li><strong>Open Imports.</strong> Go to <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Imports &gt; Advanced) and click "Nueva importación" (New import).</li>
 <li><strong>Choose the type.</strong> <strong>Personas</strong> (People) or <strong>Transacciones únicas</strong> (One-off transactions). If you want, click "Descargar plantilla" (Download template). Then "Siguiente" (Next).</li>
 <li><strong>Upload the file.</strong> Drag it or click "elige un archivo" (choose a file). Nothing is uploaded until you validate.</li>
 <li><strong>Match the columns.</strong> Check the <strong>Campo de Afrus</strong> (Afrus field) AFRUS suggested for each column and fill in the required ones: email or document (and, for transactions, amount, date, currency, status and payment method, in a column or as a default value).</li>
@@ -317,7 +317,7 @@ Relacionados: what-are-imports, what-to-check-before-importing, import-results, 
 <li><strong>Check the result</strong> and, if needed, click "Descargar reporte" (Download report).</li>
 </ol>
 <h2>If your organization uses the previous version</h2>
-<p>Click "Importar", choose <strong>Leads</strong> or <strong>Transacciones</strong>, upload the file, match each column with its field, fill in the donation details and click "Enviar" (Send). That version has no undo button, and if you import donations twice they are duplicated.</p>
+<p>Go to <strong>Data &gt; Importaciones &gt; Clásico</strong> (Imports &gt; Classic), or to <strong>Data &gt; Importaciones</strong> if your menu doesn't show Clásico and Avanzado. Click "Importar" (Import), choose <strong>Leads</strong> or <strong>Transacciones</strong>, upload the file, match each column with its field, fill in the donation details and click "Enviar" (Send). That version has no undo button, and if you import donations twice they are duplicated.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Can it be undone?</strong> In the new version, yes: up to 7 days after it finished, from the import's detail.</p>
 === FIN ===
@@ -335,7 +335,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-are-imports, how-to-import-a-file, import-results
 --- CUERPO (HTML) ---
-<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If, when you open <strong>Data &gt; Importaciones</strong>, you see the "Importar" button instead of "Nueva importación" (New import), your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If your organization has it, <strong>Data &gt; Importaciones</strong> (Imports) opens into <strong>Clásico</strong> (Classic, the previous version) and <strong>Avanzado</strong> (Advanced, the new version, with the "Nuevo" (New) badge). If Importaciones doesn't open into entries and you see the "Importar" (Import) button, your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
 <h2>About the file</h2>
 <ul>
 <li><strong>.xlsx or .csv,</strong> up to 20 MB. AFRUS only reads the first sheet of the Excel file.</li>
@@ -368,7 +368,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: what-are-imports, how-to-import-a-file, how-to-view-the-import-history, how-to-undo-an-import
 --- CUERPO (HTML) ---
-<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If, when you open <strong>Data &gt; Importaciones</strong>, you see the "Importar" button instead of "Nueva importación" (New import), your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
+<p><em>Available for some organizations: the new version of Imports is turned on organization by organization. If your organization has it, <strong>Data &gt; Importaciones</strong> (Imports) opens into <strong>Clásico</strong> (Classic, the previous version) and <strong>Avanzado</strong> (Advanced, the new version, with the "Nuevo" (New) badge). If Importaciones doesn't open into entries and you see the "Importar" (Import) button, your organization uses the previous version; if you want the new one, ask your CSM to turn it on. Labels are shown as they appear in the Spanish version of the console.</em></p>
 <h2>Import statuses</h2>
 <ul>
 <li><strong>Borrador</strong> (Draft), <strong>Validando</strong> (Validating) and <strong>Validada</strong> (Validated): nothing has been written yet.</li>
@@ -407,7 +407,7 @@ Relacionados: what-are-imports, how-to-import-a-file, what-to-check-before-impor
 </ul>
 <h2>Step by step</h2>
 <ol>
-<li><strong>Open the wizard.</strong> In <strong>Data &gt; Importaciones</strong>, click "Nueva importación" (New import) and choose <strong>Suscripciones</strong> or <strong>Cargos de una suscripción</strong>.</li>
+<li><strong>Open the wizard.</strong> In <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Imports &gt; Advanced), click "Nueva importación" (New import) and choose <strong>Suscripciones</strong> or <strong>Cargos de una suscripción</strong>.</li>
 <li><strong>Upload the file</strong> and match the columns.</li>
 <li><strong>Fill in the required fields.</strong> Subscriptions: email or document, amount, currency, <strong>Frecuencia</strong> (Frequency; only in a column) and <strong>Formulario</strong> (Form). Charges: <strong>Suscripción</strong> (Subscription; AFRUS id or external id), date, amount and status.</li>
 <li><strong>Match the values.</strong> Frequency: <strong>Mensual</strong> (Monthly), <strong>Trimestral</strong> (Quarterly), <strong>Semestral</strong> (Semiannual) or <strong>Anual</strong> (Annual). Subscription status: <strong>Activa</strong> (Active) or <strong>Cancelada</strong> (Canceled); empty = active.</li>
@@ -434,8 +434,8 @@ Relacionados: what-are-imports, import-results, how-to-undo-an-import
 <p><em>Available for some organizations with the new version of Imports. If you don't see it, ask your CSM to turn it on.</em></p>
 <h2>Step by step</h2>
 <ol>
-<li><strong>Open the history.</strong> In <strong>Data &gt; Importaciones</strong> you will see the <strong>Historial de importaciones</strong> (Import history) with <strong>ID</strong>, <strong>Tipo</strong> (Type), <strong>Archivo</strong> (File), <strong>Usuario</strong> (User), <strong>Fecha</strong> (Date), <strong>Duración</strong> (Duration), <strong>Resultado</strong> (Result) and <strong>Estado</strong> (Status).</li>
-<li><strong>Filter.</strong> By file name, <strong>Tipo</strong>, <strong>Estado</strong>, <strong>Usuario</strong> and the <strong>Desde</strong> (From) and <strong>Hasta</strong> (To) dates. "Limpiar filtros" (Clear filters) removes them.</li>
+<li><strong>Open the history.</strong> In <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Imports &gt; Advanced) you will see the <strong>Historial de importaciones</strong> (Import history) with <strong>ID</strong>, <strong>Tipo</strong> (Type), <strong>Archivo</strong> (File), <strong>Usuario</strong> (User), <strong>Fecha</strong> (Date), <strong>Duración</strong> (Duration), <strong>Resultado</strong> (Result) and <strong>Estado</strong> (Status).</li>
+<li><strong>Filter.</strong> In the first row, by file name, <strong>Tipo</strong> (Type) and <strong>Estado</strong> (Status); in the second, by <strong>Usuario</strong> (User) and the <strong>Desde</strong> (From) and <strong>Hasta</strong> (To) dates. Clear the search with the <strong>x</strong> in the field. While a filter is set, "Limpiar filtros" (Clear filters) appears next to the title and clears them all.</li>
 <li><strong>Open an import.</strong> If it is still <strong>Borrador</strong> (Draft), <strong>Validando</strong> (Validating), <strong>Validada</strong> (Validated) or <strong>Aplicando</strong> (Applying), you go back to the wizard. Otherwise its detail opens.</li>
 <li><strong>Review the detail tabs:</strong> <strong>Resumen</strong> (Summary), <strong>Filas</strong> (Rows: result and reason for each row), <strong>Registros creados</strong> (Created records) and <strong>Actividad</strong> (Activity).</li>
 </ol>
@@ -458,7 +458,7 @@ Relacionados: what-are-imports, import-results, how-to-view-the-import-history
 <p><em>Available for some organizations with the new version of Imports. The previous version can't undo imports.</em></p>
 <h2>Step by step</h2>
 <ol>
-<li><strong>Open the detail.</strong> In <strong>Data &gt; Importaciones</strong>, click the import's row.</li>
+<li><strong>Open the detail.</strong> In <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Imports &gt; Advanced), click the import's row.</li>
 <li><strong>Click "Deshacer importación" (Undo import).</strong> It appears if the import finished (with or without errors), hasn't been undone before and finished at most 7 days ago.</li>
 <li><strong>Read the notice and confirm.</strong> You will see <em>"Se deshicieron N registros."</em> (N records were undone.) and the import changes to <strong>Deshecha</strong> (Undone).</li>
 </ol>
@@ -482,8 +482,8 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: para-que-servem-as-importacoes, como-importar-um-arquivo, como-importar-assinaturas-e-cobrancas, o-que-considerar-ao-importar, resultados-de-uma-importacao, como-ver-o-historico-de-importacoes, como-desfazer-uma-importacao
 --- CUERPO (HTML) ---
-<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se, ao entrar em <strong>Data &gt; Importaciones</strong>, você vê o botão "Importar" em vez de "Nueva importación" (Nova importação), a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
-<p><strong>Importar é enviar muitos dados para a AFRUS de uma vez a partir de um arquivo</strong>, em vez de cadastrá-los um por um. Você faz isso em <strong>Data &gt; Importaciones</strong> (Importações).</p>
+<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se a sua organização a tem, <strong>Data &gt; Importaciones</strong> (Importações) se abre em <strong>Clásico</strong> (Clássico, a versão anterior) e <strong>Avanzado</strong> (Avançado, a versão nova, com o selo "Nuevo" (Novo)). Se Importaciones não se abre em entradas e você vê o botão "Importar", a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
+<p><strong>Importar é enviar muitos dados para a AFRUS de uma vez a partir de um arquivo</strong>, em vez de cadastrá-los um por um. Você faz isso em <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Importações &gt; Avançado, a versão nova) ou em <strong>Data &gt; Importaciones &gt; Clásico</strong> (Importações &gt; Clássico, a versão anterior).</p>
 <p>Com a versão nova você pode importar quatro tipos de dados:</p>
 <ul>
 <li><strong>Personas</strong> (Pessoas): cria ou atualiza doadores e contatos.</li>
@@ -531,7 +531,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: o-que-sao-as-importacoes, o-que-considerar-ao-importar, resultados-de-uma-importacao, como-importar-assinaturas-e-cobrancas
 --- CUERPO (HTML) ---
-<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se, ao entrar em <strong>Data &gt; Importaciones</strong>, você vê o botão "Importar" em vez de "Nueva importación" (Nova importação), a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
+<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se a sua organização a tem, <strong>Data &gt; Importaciones</strong> (Importações) se abre em <strong>Clásico</strong> (Clássico, a versão anterior) e <strong>Avanzado</strong> (Avançado, a versão nova, com o selo "Nuevo" (Novo)). Se Importaciones não se abre em entradas e você vê o botão "Importar", a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
 <h2>Antes de começar</h2>
 <ul>
 <li>O seu perfil precisa de permissão para importar.</li>
@@ -540,7 +540,7 @@ Relacionados: o-que-sao-as-importacoes, o-que-considerar-ao-importar, resultados
 </ul>
 <h2>Passo a passo</h2>
 <ol>
-<li><strong>Abra Importações.</strong> Acesse <strong>Data &gt; Importaciones</strong> e clique em "Nueva importación" (Nova importação).</li>
+<li><strong>Abra Importações.</strong> Acesse <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Importações &gt; Avançado) e clique em "Nueva importación" (Nova importação).</li>
 <li><strong>Escolha o tipo.</strong> <strong>Personas</strong> (Pessoas) ou <strong>Transacciones únicas</strong> (Transações únicas). Se quiser, clique em "Descargar plantilla" (Baixar modelo). Depois em "Siguiente" (Próximo).</li>
 <li><strong>Envie o arquivo.</strong> Arraste-o ou clique em "elige un archivo" (escolha um arquivo). Nada é enviado até você validar.</li>
 <li><strong>Relacione as colunas.</strong> Confira o <strong>Campo de Afrus</strong> (Campo da Afrus) sugerido para cada coluna e preencha os obrigatórios: email ou documento (e, para transações, valor, data, moeda, status e método de pagamento, em uma coluna ou como valor padrão).</li>
@@ -550,7 +550,7 @@ Relacionados: o-que-sao-as-importacoes, o-que-considerar-ao-importar, resultados
 <li><strong>Confira o resultado</strong> e, se precisar, clique em "Descargar reporte" (Baixar relatório).</li>
 </ol>
 <h2>Se a sua organização usa a versão anterior</h2>
-<p>Clique em "Importar", escolha <strong>Leads</strong> ou <strong>Transacciones</strong>, envie o arquivo, ligue cada coluna ao seu campo, preencha os dados das doações e clique em "Enviar". Nessa versão não há botão para desfazer, e se você importar doações duas vezes elas ficam duplicadas.</p>
+<p>Acesse <strong>Data &gt; Importaciones &gt; Clásico</strong> (Importações &gt; Clássico), ou <strong>Data &gt; Importaciones</strong> se o seu menu não mostra Clásico e Avanzado. Clique em "Importar", escolha <strong>Leads</strong> ou <strong>Transacciones</strong>, envie o arquivo, ligue cada coluna ao seu campo, preencha os dados das doações e clique em "Enviar". Nessa versão não há botão para desfazer, e se você importar doações duas vezes elas ficam duplicadas.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Dá para desfazer?</strong> Na versão nova, sim: até 7 dias depois de concluída, no detalhe da importação.</p>
 === FIN ===
@@ -568,7 +568,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: o-que-sao-as-importacoes, como-importar-um-arquivo, resultados-de-uma-importacao
 --- CUERPO (HTML) ---
-<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se, ao entrar em <strong>Data &gt; Importaciones</strong>, você vê o botão "Importar" em vez de "Nueva importación" (Nova importação), a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
+<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se a sua organização a tem, <strong>Data &gt; Importaciones</strong> (Importações) se abre em <strong>Clásico</strong> (Clássico, a versão anterior) e <strong>Avanzado</strong> (Avançado, a versão nova, com o selo "Nuevo" (Novo)). Se Importaciones não se abre em entradas e você vê o botão "Importar", a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
 <h2>Sobre o arquivo</h2>
 <ul>
 <li><strong>.xlsx ou .csv,</strong> de até 20 MB. A AFRUS só lê a primeira aba do Excel.</li>
@@ -601,7 +601,7 @@ Video: no
 Imagen de portada: pendiente
 Relacionados: o-que-sao-as-importacoes, como-importar-um-arquivo, como-ver-o-historico-de-importacoes, como-desfazer-uma-importacao
 --- CUERPO (HTML) ---
-<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se, ao entrar em <strong>Data &gt; Importaciones</strong>, você vê o botão "Importar" em vez de "Nueva importación" (Nova importação), a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
+<p><em>Disponível para algumas organizações: a versão nova de Importações é ativada organização por organização. Se a sua organização a tem, <strong>Data &gt; Importaciones</strong> (Importações) se abre em <strong>Clásico</strong> (Clássico, a versão anterior) e <strong>Avanzado</strong> (Avançado, a versão nova, com o selo "Nuevo" (Novo)). Se Importaciones não se abre em entradas e você vê o botão "Importar", a sua organização usa a versão anterior; se quiser a nova, peça a ativação ao seu CSM. Os nomes aparecem como na versão em espanhol do console.</em></p>
 <h2>Status de uma importação</h2>
 <ul>
 <li><strong>Borrador</strong> (Rascunho), <strong>Validando</strong> e <strong>Validada:</strong> nada foi gravado ainda.</li>
@@ -640,7 +640,7 @@ Relacionados: o-que-sao-as-importacoes, como-importar-um-arquivo, o-que-consider
 </ul>
 <h2>Passo a passo</h2>
 <ol>
-<li><strong>Abra o assistente.</strong> Em <strong>Data &gt; Importaciones</strong>, clique em "Nueva importación" (Nova importação) e escolha <strong>Suscripciones</strong> ou <strong>Cargos de una suscripción</strong>.</li>
+<li><strong>Abra o assistente.</strong> Em <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Importações &gt; Avançado), clique em "Nueva importación" (Nova importação) e escolha <strong>Suscripciones</strong> ou <strong>Cargos de una suscripción</strong>.</li>
 <li><strong>Envie o arquivo</strong> e relacione as colunas.</li>
 <li><strong>Preencha os obrigatórios.</strong> Assinaturas: email ou documento, valor, moeda, <strong>Frecuencia</strong> (Frequência; só em uma coluna) e <strong>Formulario</strong> (Formulário). Cobranças: <strong>Suscripción</strong> (Assinatura; id da AFRUS ou id externo), data, valor e status.</li>
 <li><strong>Relacione os valores.</strong> Frequência: <strong>Mensual</strong> (Mensal), <strong>Trimestral</strong>, <strong>Semestral</strong> ou <strong>Anual</strong>. Status da assinatura: <strong>Activa</strong> (Ativa) ou <strong>Cancelada</strong>; vazio = ativa.</li>
@@ -667,8 +667,8 @@ Relacionados: o-que-sao-as-importacoes, resultados-de-uma-importacao, como-desfa
 <p><em>Disponível para algumas organizações com a versão nova de Importações. Se você não a vê, peça a ativação ao seu CSM.</em></p>
 <h2>Passo a passo</h2>
 <ol>
-<li><strong>Abra o histórico.</strong> Em <strong>Data &gt; Importaciones</strong> você verá o <strong>Historial de importaciones</strong> (Histórico de importações) com <strong>ID</strong>, <strong>Tipo</strong>, <strong>Archivo</strong> (Arquivo), <strong>Usuario</strong> (Usuário), <strong>Fecha</strong> (Data), <strong>Duración</strong> (Duração), <strong>Resultado</strong> e <strong>Estado</strong> (Status).</li>
-<li><strong>Filtre.</strong> Por nome do arquivo, <strong>Tipo</strong>, <strong>Estado</strong>, <strong>Usuario</strong> e as datas <strong>Desde</strong> (De) e <strong>Hasta</strong> (Até). "Limpiar filtros" (Limpar filtros) os apaga.</li>
+<li><strong>Abra o histórico.</strong> Em <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Importações &gt; Avançado) você verá o <strong>Historial de importaciones</strong> (Histórico de importações) com <strong>ID</strong>, <strong>Tipo</strong>, <strong>Archivo</strong> (Arquivo), <strong>Usuario</strong> (Usuário), <strong>Fecha</strong> (Data), <strong>Duración</strong> (Duração), <strong>Resultado</strong> e <strong>Estado</strong> (Status).</li>
+<li><strong>Filtre.</strong> Na primeira linha, por nome do arquivo, <strong>Tipo</strong> e <strong>Estado</strong> (Status); na segunda, por <strong>Usuario</strong> (Usuário) e as datas <strong>Desde</strong> (De) e <strong>Hasta</strong> (Até). Apague a busca com o <strong>x</strong> do campo. Enquanto houver um filtro, ao lado do título aparece "Limpiar filtros" (Limpar filtros), que apaga todos.</li>
 <li><strong>Abra uma importação.</strong> Se ainda estiver em <strong>Borrador</strong> (Rascunho), <strong>Validando</strong>, <strong>Validada</strong> ou <strong>Aplicando</strong>, você volta ao assistente. Se não, abre o detalhe.</li>
 <li><strong>Revise as abas do detalhe:</strong> <strong>Resumen</strong> (Resumo), <strong>Filas</strong> (Linhas: resultado e motivo de cada linha), <strong>Registros creados</strong> (Registros criados) e <strong>Actividad</strong> (Atividade).</li>
 </ol>
@@ -691,7 +691,7 @@ Relacionados: o-que-sao-as-importacoes, resultados-de-uma-importacao, como-ver-o
 <p><em>Disponível para algumas organizações com a versão nova de Importações. Na versão anterior não é possível desfazer.</em></p>
 <h2>Passo a passo</h2>
 <ol>
-<li><strong>Abra o detalhe.</strong> Em <strong>Data &gt; Importaciones</strong>, clique na linha da importação.</li>
+<li><strong>Abra o detalhe.</strong> Em <strong>Data &gt; Importaciones &gt; Avanzado</strong> (Importações &gt; Avançado), clique na linha da importação.</li>
 <li><strong>Clique em "Deshacer importación" (Desfazer importação).</strong> Aparece se a importação terminou (com ou sem erros), não foi desfeita antes e terminou há no máximo 7 dias.</li>
 <li><strong>Leia o aviso e confirme.</strong> Você verá <em>"Se deshicieron N registros."</em> (N registros foram desfeitos.) e a importação passa para <strong>Deshecha</strong> (Desfeita).</li>
 </ol>

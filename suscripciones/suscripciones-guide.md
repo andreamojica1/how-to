@@ -40,8 +40,7 @@ Desde aquí puedes buscar y filtrar suscripciones, exportarlas, marcarlas como f
 ## Cómo filtrar un grupo de suscripciones
 
 1. **Abre el módulo.** Entra a **Suscripciones**.
-   ![Lista de suscripciones con la barra de fechas y la fila de filtros](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
-   <!-- captura desactualizada: la lista ahora muestra los botones Informe de suscripciones, Recuperación y KPIs de donantes mensuales, los bloques de indicadores y la columna Riesgo -->
+   ![Lista de suscripciones con los botones Informe de suscripciones, Recuperación y KPIs de donantes mensuales, los bloques de indicadores, la barra de fechas y la fila de filtros](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
 
 2. **Elige el rango de fechas.** Usa la barra de fechas: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** o **PERSONALIZADO** (con **DESDE** y **HASTA**). Por defecto verás el mes en curso (**MTD**).
 
@@ -116,7 +115,7 @@ Al terminar tendrás un archivo Excel (.xlsx) con una fila por suscripción. Los
    - En **Fecha**, elige la nueva fecha de cobro (desde mañana) y, si quieres, cambia el **Monto** (mayor a 0).
    - Si la suscripción la cobra el motor de AFRUS, debajo de **Fecha** verás: *"El donante será cobrado este día todos los meses. Si el mes no tiene ese día, se cobra el último día del mes."* El día que elijas pasa a ser el día de cobro de todos los meses, no solo del próximo cobro.
    - Si solo cambias el monto, la fecha de cobro no cambia.
-   <!-- captura pendiente: como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02 — ventana Modificar Suscripción de una suscripción del motor con el texto "El donante será cobrado este día todos los meses…" bajo Fecha -->
+   ![Ventana Modificar Suscripción con el texto El donante será cobrado este día todos los meses bajo Fecha](img/como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02.webp)
 
 3. **Guarda y confirma.** Pulsa "Guardar" y después confirma ("Confirmar", "Confirmar modificación" o "Actualizar Suscripción", según la ventana).
 
@@ -141,7 +140,7 @@ Al terminar verás *"Suscripción actualizada correctamente."* o *"Suscripción 
 1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila.
 
 2. **Pulsa "Monto del próximo cobro".** Se abre la ventana **Monto especial para un cobro**: *"Cambia el monto de un solo cobro de esta suscripción. Después de ese cobro y sus reintentos, vuelve el monto habitual. Si ese ciclo termina sin cobrarse, el monto especial se descarta."*
-   <!-- captura pendiente: como-fijar-un-monto-especial-para-un-cobro-01 — ventana Monto especial para un cobro con Monto y ¿Qué cobro? -->
+   ![Ventana Monto especial para un cobro con el campo Monto y las opciones de ¿Qué cobro?](img/como-fijar-un-monto-especial-para-un-cobro-01.webp)
 
 3. **Escribe el monto y elige el cobro.** En **Monto**, escribe el monto especial. En **¿Qué cobro?**, elige:
    - **El cobro de este mes:** solo si el cobro de este mes todavía no empezó.
@@ -164,7 +163,7 @@ Al terminar verás *"Listo: el cobro del … se hará por …"* o *"Listo: el pr
 - Prepara un archivo CSV o Excel (.xlsx) de hasta 5.000 filas y 5 MB, con una columna con el ID de la suscripción y otra con el monto. Las demás columnas no importan.
 
 1. **Abre la carga.** En **Suscripciones**, pulsa "Montos especiales" (junto a "Acciones" y "Ver Procesos"). Se abre **Montos especiales para el próximo cobro**.
-   <!-- captura pendiente: como-cargar-montos-especiales-desde-un-archivo-01 — pantalla Montos especiales para el próximo cobro con el campo del archivo y la elección de columnas -->
+   ![Pantalla Montos especiales para el próximo cobro con el campo Archivo CSV o Excel (.xlsx) y el botón Leer archivo](img/como-cargar-montos-especiales-desde-un-archivo-01.webp)
 
 2. **Sube el archivo.** En **Archivo CSV o Excel (.xlsx)**, elige tu archivo y pulsa "Leer archivo". Verás las **Primeras filas del archivo**.
 
@@ -213,10 +212,10 @@ Al terminar verás uno de estos resultados: **cobro aprobado** (el mes queda pag
 1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila.
 
 2. **Pulsa "Enviar enlace de tarjeta".** Está entre los botones del detalle.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-01 — detalle de una suscripción activa con tarjeta y el botón Enviar enlace de tarjeta -->
+   ![Detalle de una suscripción activa con tarjeta y el botón Enviar enlace de tarjeta](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-01.webp)
 
 3. **Elige el remitente.** En la ventana **¿Enviar enlace de tarjeta?**, en **Enviar desde**, elige el correo desde el que se enviará. Son los mismos remitentes autorizados de tu organización que usas en los blasts.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-02 — ventana ¿Enviar enlace de tarjeta? con el mensaje y el campo Enviar desde -->
+   ![Ventana ¿Enviar enlace de tarjeta? con el mensaje, el campo Enviar desde y el botón Confirmar](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-02.webp)
 
 4. **Revisa el mensaje y confirma.** La ventana te recuerda que el enlace sirve para una actualización de tarjeta, vence en 72 horas, permite al donante reintentar hasta 5 veces si la tarjeta es rechazada y anula cualquier enlace anterior. Pulsa "Confirmar".
 
@@ -243,7 +242,7 @@ Al terminar, el donante recibe el correo con el enlace. Cuando registra la tarje
 2. **Pulsa "Copiar enlace de tarjeta".**
 
 3. **Lee el aviso y confirma.** En la ventana **¿Crear un enlace de tarjeta para copiar?**, AFRUS te explica que creará el enlace y no lo enviará: tú lo copias y lo compartes. Vence en 72 horas. Pulsa "Confirmar".
-   <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-01 — ventana ¿Crear un enlace de tarjeta para copiar? con el aviso y Confirmar -->
+   ![Ventana ¿Crear un enlace de tarjeta para copiar? con el aviso y el botón Confirmar](img/como-copiar-el-enlace-de-tarjeta-01.webp)
 
 4. **Copia o abre WhatsApp.** En la ventana **Enlace de tarjeta listo**, pulsa "Copiar enlace" o "Abrir en WhatsApp". "Abrir en WhatsApp" abre WhatsApp con un mensaje listo para el donante; tú eliges el chat.
    <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-02 — ventana Enlace de tarjeta listo con Copiar enlace y Abrir en WhatsApp -->
@@ -362,7 +361,7 @@ En el modo **Manual**, el motor de AFRUS no crea ni reintenta cobros: alguien de
 1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila.
 
 2. **Ve a "Modo de recurrencia".** En el menú lateral del detalle, elige **Modo de recurrencia**. Verás el **Modo en uso** (con su origen: *Definido en esta suscripción*, *Definido por la pasarela de pago*, *De la organización* o *Modo por defecto*) y el **Modo de la organización**.
-   <!-- captura pendiente: como-cobrar-el-mes-en-modo-manual-01 — sección Modo de recurrencia con Modo en uso, Modo de la organización y Modo de esta suscripción -->
+   ![Sección Modo de recurrencia con Modo en uso, Modo de la organización y Modo de esta suscripción](img/como-cobrar-el-mes-en-modo-manual-01.webp)
 
 3. **Cambia el modo (opcional).** En **Modo de esta suscripción**, elige **Manual**, **Standard** o **Charities** para que esta suscripción use un modo distinto al de la organización, o **Modo de la organización** para devolverla al modo general. Pulsa "Guardar modo". Verás *"Modo de recurrencia guardado."*
 
@@ -451,7 +450,7 @@ El **Historial** reúne todo lo que le pasó a una suscripción: cobros, reinten
 1. **Abre la suscripción.** En **Suscripciones**, haz clic en el **ID** de la fila.
 
 2. **Ve a "Historial".** En el menú lateral del detalle, elige **Historial**.
-   <!-- captura pendiente: como-ver-el-historial-de-una-suscripcion-01 — sección Historial con las columnas Fecha, Evento, Gateway, Código, Decisión y Por -->
+   ![Sección Historial con las columnas Fecha, Evento, Gateway, Código, Decisión y Por](img/como-ver-el-historial-de-una-suscripcion-01.webp)
 
 3. **Lee los eventos.** Cada fila muestra la **Fecha**, el **Evento**, la **Gateway**, el **Código** y la **Decisión** de la pasarela cuando los hay, y **Por** quién se hizo: *Usuario de la organización*, *Equipo Afrus*, *API* o *Sistema*.
 
@@ -496,7 +495,7 @@ Arriba de la lista de **Suscripciones** hay dos bloques:
 | **Otros** | Suspendidas (en pausa), reembolsadas, marcadas como fraude y otros estados poco frecuentes |
 
 Pasa el ratón por encima de cada tarjeta para ver su explicación.
-<!-- captura pendiente: indicadores-de-suscripciones-01 — bloques Indicadores globales e Indicadores con Total de suscripciones y las seis tarjetas -->
+![Bloques Indicadores globales e Indicadores con Total de suscripciones y las seis tarjetas](img/indicadores-de-suscripciones-01.webp)
 
 > **Ten en cuenta:** el **Total de suscripciones** es el mismo número que **Creadas** en el **Informe de suscripciones** para el mismo período.
 
@@ -517,7 +516,7 @@ El informe muestra las suscripciones creadas, perdidas y rechazadas en el perío
 4. **Abre la lista de una tarjeta.** Haz clic en una tarjeta para ver sus suscripciones (correo, nombre, monto, estado, pasarela y fecha de creación).
 
 5. **Mira la evolución.** En **Evolución mensual — últimos 12 meses**, haz clic en un punto para ver ese mes en las tarjetas.
-   <!-- captura pendiente: como-usar-el-informe-de-suscripciones-01 — Informe de suscripciones con las tarjetas En el período y Hoy y el gráfico Evolución mensual — últimos 12 meses -->
+   ![Informe de suscripciones con las tarjetas En el período y Hoy y el gráfico Evolución mensual — últimos 12 meses](img/como-usar-el-informe-de-suscripciones-01.webp)
 
 > **Ten en cuenta:**
 > - **Lapsed**, **En churn** y **Suspendidas** solo están disponibles a hoy: no hay un historial mensual de esos estados en el gráfico.
@@ -534,12 +533,12 @@ La pantalla **Recuperación de cobros fallidos** sigue cada ciclo de cobro con a
 2. **Elige el período.** En **Primer fallo en**, elige **Últimos 3 meses**, **Últimos 6 meses** o **Últimos 12 meses**.
 
 3. **Lee los indicadores.** Verás **Ciclos con fallo**, **Tasa de recuperación**, **Monto recuperado** y **En curso**. Pasa el ratón por encima para ver cómo se calcula cada uno. Si es tu primera vez, abre **¿Qué es esta vista?** para leer la explicación y dónde actuar.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-01 — vista Recuperación de cobros fallidos con Primer fallo en, los cuatro indicadores y el gráfico Resultado por mes del primer fallo -->
+   ![Vista Recuperación de cobros fallidos con Primer fallo en, los cuatro indicadores y el gráfico Resultado por mes del primer fallo](img/como-ver-la-recuperacion-de-cobros-fallidos-01.webp)
 
 4. **Revisa el detalle.** El gráfico **Resultado por mes del primer fallo** (puedes pulsar "Ver como tabla" o "Ver como gráfico") y las tablas **Por pasarela de pago** y **Por motivo de rechazo** muestran cada ciclo según su resultado: *Recuperado por reintento*, *Recuperado por cambio de medio de pago*, *Recuperado por otro medio*, *Cancelado*, *Perdido* o *En curso*.
 
 5. **Actúa sobre las suscripciones.** Haz clic en una fila, una cifra o una barra. Se abre la ventana **Ciclos con fallo** con la suscripción, el donante, el primer rechazo, el motivo, la pasarela, el resultado y el monto fallido. Haz clic en una suscripción para abrirla en una pestaña nueva y gestionarla: reintentar el cobro, enviar el enlace de tarjeta, cambiar la forma de pago o cancelarla.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-02 — ventana Ciclos con fallo con las columnas Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado y Monto fallido -->
+   ![Ventana Ciclos con fallo con las columnas Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado y Monto fallido](img/como-ver-la-recuperacion-de-cobros-fallidos-02.webp)
 
 > **Ten en cuenta:** los meses recientes aún pueden cambiar: un ciclo se reclasifica si después se cobra o se cancela.
 
@@ -552,7 +551,7 @@ AFRUS calcula cada semana un nivel de riesgo de abandono para tus suscripciones,
 2. **Filtra las suscripciones en riesgo.** Usa los filtros **Nivel de riesgo** y **Motivo de riesgo** (por ejemplo, **Cobros fallidos**, **Monto rebajado**, **Suspendida o reanudada**, **Captación cara a cara reciente**, **No abre emails** o **Tarjeta por vencer**).
 
 3. **Revisa el motivo en el detalle.** Abre la suscripción: la tarjeta **Riesgo de abandono** muestra los puntos de la semana, las señales detectadas (por ejemplo, *"La tarjeta vence …"*) y las **Semanas anteriores**.
-   <!-- captura pendiente: como-usar-el-riesgo-de-churn-01 — tarjeta Riesgo de abandono en el detalle de una suscripción con puntos, señales y Semanas anteriores -->
+   ![Tarjeta Riesgo de abandono en el detalle de una suscripción con el nivel, los puntos y la señal detectada](img/como-usar-el-riesgo-de-churn-01.webp)
 
 4. **Actúa.** Según el motivo, por ejemplo: envía el enlace de tarjeta si la tarjeta está por vencer, o contacta al donante si dejó de abrir tus correos.
 
@@ -569,7 +568,7 @@ La pantalla **KPIs de donantes mensuales** muestra el churn, la retención y el 
 - **Valor de vida de los donantes perdidos**, **Retención por canal (fuente UTM)** y **Retención por medio de pago**.
 
 Abre **¿Qué es esta vista?** para leer cómo se calcula cada cifra y dónde actuar. Cada tabla y gráfico tiene una explicación al pasar el ratón.
-<!-- captura pendiente: kpis-de-donantes-mensuales-01 — pantalla KPIs de donantes mensuales con Período, los cuatro indicadores y la curva de retención con la referencia -->
+![Pantalla KPIs de donantes mensuales con Período, los cuatro indicadores y la curva de retención con la referencia](img/kpis-de-donantes-mensuales-01.webp)
 
 > **Ten en cuenta:**
 > - La única referencia externa es la curva de retención de M+R, de programas de EE. UU. No hay una referencia publicada para América Latina; las demás cifras se comparan con tu propio historial.

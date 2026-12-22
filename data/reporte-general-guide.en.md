@@ -28,7 +28,6 @@ On the screen you will see the title **Reportes** (Reports) and, below it, **Vis
 
 1. **Open the report.** Go to **Data > Reporte general**. When it opens, you will see the **current month** (for example, if it is December, you will see December).
    ![Vista general screen with the Presets selector and the Global section](img/reporte-general-01.webp)
-   <!-- captura desactualizada: el selector debe mostrar el mes en curso al abrir y el botón Descargar ahora abre un menú CSV / Excel -->
 
 2. **Choose the period.** Use the filters at the top (we explain them in "What the Presets, Año and Mes filters are for").
 
@@ -48,7 +47,7 @@ On the screen you will see the title **Reportes** (Reports) and, below it, **Vis
    ![Transacciones por origen table expanded, with Por campaña and Por widget](img/reporte-general-04.webp)
 
 5. **Hover over an indicator to see what it counts.** The Subscriptions and Communications indicators, the funnel and the "by origin" tables come with their explanation (in the tables, next to the title). We summarize them in "What each indicator means".
-   <!-- captura pendiente: reporte-general-05 — explicación abierta al pasar el ratón por el indicador Activas (o por el título del embudo) -->
+   ![Explanation of the Activas indicator shown on hover](img/reporte-general-05.webp)
 
 **Some keys to read it well:**
 
@@ -130,11 +129,10 @@ They let you choose the period you want to see and download. Above the selector 
 
 2. **Click "Descargar" (Download) at the top of the screen.** A menu opens with two formats: **CSV (separado por comas)** (CSV (comma-separated)) and **Excel (XLSX)**. Choose one and the file downloads right away. It has all the indicators for the period, in four columns: **Sección** (Section), **KPI**, **Actual** (Current) and **Unidad** (Unit).
    ![Descargar button at the top of the report screen](img/que-descarga-el-boton-descargar-01.webp)
-   <!-- captura desactualizada: el botón Descargar ahora abre un menú con CSV (separado por comas) y Excel (XLSX) -->
-   <!-- captura pendiente: como-descargar-el-reporte-general-01 — menú del botón Descargar de arriba abierto con CSV (separado por comas) y Excel (XLSX) -->
+   ![Descargar button menu open with CSV (separado por comas) and Excel (XLSX)](img/como-descargar-el-reporte-general-01.webp)
 
 3. **For a single table, use its own "Descargar".** Open the "by origin" table, click its "Descargar" button and choose the format. The file has the columns **ID** (when it applies), **Origen** (Source), **%**, **Cantidad** (QTY), **Promedio** (Average) and **Valor** (Value).
-   <!-- captura pendiente: como-descargar-el-reporte-general-02 — tabla Transacciones por origen abierta con el menú de su botón Descargar (CSV / Excel) -->
+   ![Transacciones por origen table open with its Descargar button menu](img/como-descargar-el-reporte-general-02.webp)
 
 > **Keep in mind:**
 > - The "Descargar" button turns on when the numbers finish loading.

@@ -38,7 +38,7 @@ Each email is designed separately in each language: **Portugués** (Portuguese),
 ## How to design service emails
 
 1. **Open the screen.** Go to **Configuración > Organización > Correos de servicio** (Organization > Service emails). In the menu it shows the description *"Design the emails donors get about their recurring donation"*.
-   <!-- captura pendiente: como-disenar-los-correos-de-servicio-01 — pantalla Correos de servicio con los selectores Correo e Idioma, el estado del correo y el panel Variables -->
+   ![Correos de servicio screen with the Correo and Idioma selectors, the email status and the Variables panel](img/como-disenar-los-correos-de-servicio-01.webp)
 
 2. **Choose the email and the language.** In **Correo** (Email), choose **Enlace para actualizar la tarjeta** (Card update link) or **Confirmación de tarjeta actualizada** (Card updated confirmation). In **Idioma** (Language), choose the language you'll design. Below you'll see whether donors receive *"the Afrus text"* or *"your design"* for that email.
 

@@ -42,8 +42,7 @@ From here you can search and filter subscriptions, export them, mark them as fra
 ## How to filter a group of subscriptions
 
 1. **Open the module.** Go to **Suscripciones**.
-   ![Subscription list with the date bar and the filter row](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
-   <!-- captura desactualizada: la lista ahora muestra los botones Informe de suscripciones, Recuperación y KPIs de donantes mensuales, los bloques de indicadores y la columna Riesgo -->
+   ![Subscription list with the Informe de suscripciones, Recuperación and KPIs de donantes mensuales buttons, the indicator blocks, the date bar and the filter row](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
 
 2. **Choose the date range.** Use the date bar: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** or **PERSONALIZADO** (Custom, with **DESDE** (From) and **HASTA** (To)). By default you see the current month (**MTD**).
 
@@ -118,7 +117,7 @@ When you finish you will have an Excel (.xlsx) file with one row per subscriptio
    - In **Fecha**, choose the new charge date (from tomorrow on) and, if you want, change the **Monto** (greater than 0).
    - If the subscription is charged by the AFRUS engine, below **Fecha** you will see: *"El donante será cobrado este día todos los meses. Si el mes no tiene ese día, se cobra el último día del mes."* (The donor will be charged on this day every month. If a month does not have that day, the charge is made on its last day.) The day you choose becomes the charge day for every month, not just the next charge.
    - If you only change the amount, the charge date does not change.
-   <!-- captura pendiente: como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02 — ventana Modificar Suscripción de una suscripción del motor con el texto "El donante será cobrado este día todos los meses…" bajo Fecha -->
+   ![Modificar Suscripción window with the text El donante será cobrado este día todos los meses under Fecha](img/como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02.webp)
 
 3. **Save and confirm.** Click "Guardar" (Save) and then confirm ("Confirmar", "Confirmar modificación" or "Actualizar Suscripción", depending on the window).
 
@@ -143,7 +142,7 @@ Use it when a donor asks to pay a different amount for just one month (for examp
 1. **Open the subscription.** In **Suscripciones**, click the row's **ID**.
 
 2. **Click "Monto del próximo cobro" (Next charge amount).** The **Monto especial para un cobro** (Special amount for one charge) window opens. It explains that it changes the amount of a single charge; after that charge and its retries, the usual amount returns, and if that cycle ends unpaid, the special amount is dropped.
-   <!-- captura pendiente: como-fijar-un-monto-especial-para-un-cobro-01 — ventana Monto especial para un cobro con Monto y ¿Qué cobro? -->
+   ![Monto especial para un cobro window with the Monto field and the ¿Qué cobro? options](img/como-fijar-un-monto-especial-para-un-cobro-01.webp)
 
 3. **Type the amount and choose the charge.** In **Monto** (Amount), type the special amount. In **¿Qué cobro?** (Which charge?), choose:
    - **El cobro de este mes** (This month's charge): only if this month's charge has not started yet.
@@ -166,7 +165,7 @@ Use it to set the amount of one charge on many subscriptions at once, for exampl
 - Prepare a CSV or Excel (.xlsx) file of up to 5,000 rows and 5 MB, with one column holding the subscription ID and another holding the amount. Other columns don't matter.
 
 1. **Open the upload.** In **Suscripciones**, click "Montos especiales" (Special amounts), next to "Acciones" and "Ver Procesos". The **Montos especiales para el próximo cobro** (Special amounts for the next charge) screen opens.
-   <!-- captura pendiente: como-cargar-montos-especiales-desde-un-archivo-01 — pantalla Montos especiales para el próximo cobro con el campo del archivo y la elección de columnas -->
+   ![Montos especiales para el próximo cobro screen with the Archivo CSV o Excel (.xlsx) field and the Leer archivo button](img/como-cargar-montos-especiales-desde-un-archivo-01.webp)
 
 2. **Upload the file.** In **Archivo CSV o Excel (.xlsx)** (CSV or Excel (.xlsx) file), choose your file and click "Leer archivo" (Read file). You will see the first rows of the file.
 
@@ -215,10 +214,10 @@ Use it when the donor's card was declined, expired, or the donor wants to use an
 1. **Open the subscription.** In **Suscripciones**, click the row's **ID**.
 
 2. **Click "Enviar enlace de tarjeta" (Send card link).** It's among the detail's buttons.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-01 — detalle de una suscripción activa con tarjeta y el botón Enviar enlace de tarjeta -->
+   ![Detail of an active card subscription with the Enviar enlace de tarjeta button](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-01.webp)
 
 3. **Choose the sender.** In the **¿Enviar enlace de tarjeta?** (Send card link?) window, in **Enviar desde** (Send from), choose the email address it will be sent from. These are the same authorized senders your organization uses for blasts.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-02 — ventana ¿Enviar enlace de tarjeta? con el mensaje y el campo Enviar desde -->
+   ![¿Enviar enlace de tarjeta? window with the message, the Enviar desde field and the Confirmar button](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-02.webp)
 
 4. **Read the message and confirm.** The window reminds you that the link is good for one card update, expires in 72 hours, lets the donor retry up to 5 times if the card is declined, and cancels any earlier link. Click "Confirmar" (Confirm).
 
@@ -245,7 +244,7 @@ Use it when you'd rather send the link through another channel, such as WhatsApp
 2. **Click "Copiar enlace de tarjeta" (Copy card link).**
 
 3. **Read the notice and confirm.** In the **¿Crear un enlace de tarjeta para copiar?** (Create a card link to copy?) window, AFRUS explains that it will create the link and not send it: you copy it and share it. It expires in 72 hours. Click "Confirmar" (Confirm).
-   <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-01 — ventana ¿Crear un enlace de tarjeta para copiar? con el aviso y Confirmar -->
+   ![¿Crear un enlace de tarjeta para copiar? window with the notice and the Confirmar button](img/como-copiar-el-enlace-de-tarjeta-01.webp)
 
 4. **Copy it or open WhatsApp.** In the **Enlace de tarjeta listo** (Card link ready) window, click "Copiar enlace" (Copy link) or "Abrir en WhatsApp" (Open in WhatsApp). "Abrir en WhatsApp" opens WhatsApp with a ready-made message for the donor; you choose the chat.
    <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-02 — ventana Enlace de tarjeta listo con Copiar enlace y Abrir en WhatsApp -->
@@ -364,7 +363,7 @@ In **Manual** mode the AFRUS engine doesn't create or retry charges: someone in 
 1. **Open the subscription.** In **Suscripciones**, click the row's **ID**.
 
 2. **Go to "Modo de recurrencia" (Recurring mode).** In the detail's side menu, choose **Modo de recurrencia**. You will see the **Modo en uso** (Mode in use), with where it comes from (*Definido en esta suscripción* — Set on this subscription, *Definido por la pasarela de pago* — Set by the payment gateway, *De la organización* — From the organization, or *Modo por defecto* — Default mode), and the **Modo de la organización** (Organization's mode).
-   <!-- captura pendiente: como-cobrar-el-mes-en-modo-manual-01 — sección Modo de recurrencia con Modo en uso, Modo de la organización y Modo de esta suscripción -->
+   ![Modo de recurrencia section with Modo en uso, Modo de la organización and Modo de esta suscripción](img/como-cobrar-el-mes-en-modo-manual-01.webp)
 
 3. **Change the mode (optional).** In **Modo de esta suscripción** (Mode for this subscription), choose **Manual**, **Standard** or **Charities** so this subscription uses a different mode from the organization's, or **Modo de la organización** to return it to the general mode. Click "Guardar modo" (Save mode). You will see *"Modo de recurrencia guardado."* (Recurring mode saved.)
 
@@ -453,7 +452,7 @@ The **Historial** (History) gathers everything that happened to a subscription: 
 1. **Open the subscription.** In **Suscripciones**, click the row's **ID**.
 
 2. **Go to "Historial".** In the detail's side menu, choose **Historial**.
-   <!-- captura pendiente: como-ver-el-historial-de-una-suscripcion-01 — sección Historial con las columnas Fecha, Evento, Gateway, Código, Decisión y Por -->
+   ![Historial section with the Fecha, Evento, Gateway, Código, Decisión and Por columns](img/como-ver-el-historial-de-una-suscripcion-01.webp)
 
 3. **Read the events.** Each row shows the **Fecha** (Date), the **Evento** (Event), the **Gateway**, the **Código** (Code) and the gateway's **Decisión** (Decision) when there are any, and **Por** (By) whom it was done: *Usuario de la organización* (Organization user), *Equipo Afrus* (Afrus team), *API* or *Sistema* (System).
 
@@ -498,7 +497,7 @@ Above the **Suscripciones** list there are two blocks:
 | **Otros** (Other) | Suspended (paused), refunded, flagged as fraud and other rare statuses |
 
 Hover over each card to see its explanation.
-<!-- captura pendiente: indicadores-de-suscripciones-01 — bloques Indicadores globales e Indicadores con Total de suscripciones y las seis tarjetas -->
+![Indicadores globales and Indicadores blocks with Total de suscripciones and the six cards](img/indicadores-de-suscripciones-01.webp)
 
 > **Keep in mind:** **Total de suscripciones** is the same number as **Creadas** (Created) in the **Informe de suscripciones** for the same period.
 
@@ -519,7 +518,7 @@ The report shows the subscriptions created, lost and rejected in the period, and
 4. **Open a card's list.** Click a card to see its subscriptions (email, name, amount, status, gateway and creation date).
 
 5. **Look at the trend.** In **Evolución mensual — últimos 12 meses** (Monthly trend — last 12 months), click a point to see that month in the cards.
-   <!-- captura pendiente: como-usar-el-informe-de-suscripciones-01 — Informe de suscripciones con las tarjetas En el período y Hoy y el gráfico Evolución mensual — últimos 12 meses -->
+   ![Informe de suscripciones with the En el período and Hoy cards and the Evolución mensual — últimos 12 meses chart](img/como-usar-el-informe-de-suscripciones-01.webp)
 
 > **Keep in mind:**
 > - **Lapsed**, **En churn** and **Suspendidas** are only available as of today: the chart has no monthly history of those statuses.
@@ -536,12 +535,12 @@ The **Recuperación de cobros fallidos** (Failed charge recovery) screen follows
 2. **Choose the period.** In **Primer fallo en** (First failure in), choose **Últimos 3 meses**, **Últimos 6 meses** or **Últimos 12 meses** (Last 3, 6 or 12 months).
 
 3. **Read the indicators.** You'll see **Ciclos con fallo** (Failed cycles), **Tasa de recuperación** (Recovery rate), **Monto recuperado** (Amount recovered) and **En curso** (In progress). Hover over them to see how each is calculated. If it's your first time, open **¿Qué es esta vista?** (What is this view?) to read the explanation and where to act.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-01 — vista Recuperación de cobros fallidos con Primer fallo en, los cuatro indicadores y el gráfico Resultado por mes del primer fallo -->
+   ![Recuperación de cobros fallidos view with Primer fallo en, the four indicators and the Resultado por mes del primer fallo chart](img/como-ver-la-recuperacion-de-cobros-fallidos-01.webp)
 
 4. **Check the detail.** The **Resultado por mes del primer fallo** (Outcome by month of first failure) chart — you can click "Ver como tabla" (View as table) or "Ver como gráfico" (View as chart) — and the **Por pasarela de pago** (By payment gateway) and **Por motivo de rechazo** (By decline reason) tables show each cycle by its outcome: *Recuperado por reintento* (Recovered by retry), *Recuperado por cambio de medio de pago* (Recovered by payment method change), *Recuperado por otro medio* (Recovered by other means), *Cancelado* (Cancelled), *Perdido* (Lost) or *En curso* (In progress).
 
 5. **Act on the subscriptions.** Click a row, a figure or a bar. The **Ciclos con fallo** (Failed cycles) window opens with the subscription, donor, first decline, reason, gateway, outcome and failed amount. Click a subscription to open it in a new tab and manage it: retry the charge, send the card link, change the payment method or cancel it.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-02 — ventana Ciclos con fallo con las columnas Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado y Monto fallido -->
+   ![Ciclos con fallo window with the Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado and Monto fallido columns](img/como-ver-la-recuperacion-de-cobros-fallidos-02.webp)
 
 > **Keep in mind:** recent months can still change: a cycle is reclassified if it's later charged or cancelled.
 
@@ -554,7 +553,7 @@ Every week AFRUS calculates a churn risk level for your subscriptions, so you ca
 2. **Filter the subscriptions at risk.** Use the **Nivel de riesgo** (Risk level) and **Motivo de riesgo** (Risk reason) filters (for example, **Cobros fallidos** (Failed charges), **Monto rebajado** (Amount lowered), **Suspendida o reanudada** (Suspended or resumed), **Captación cara a cara reciente** (Recent face-to-face sign-up), **No abre emails** (Does not open emails) or **Tarjeta por vencer** (Card expiring)).
 
 3. **Check the reason in the detail.** Open the subscription: the **Riesgo de abandono** (Churn risk) card shows the week's points, the signals detected (for example, when the card expires) and the **Semanas anteriores** (Previous weeks).
-   <!-- captura pendiente: como-usar-el-riesgo-de-churn-01 — tarjeta Riesgo de abandono en el detalle de una suscripción con puntos, señales y Semanas anteriores -->
+   ![Riesgo de abandono card in a subscription's detail with the level, points and detected signal](img/como-usar-el-riesgo-de-churn-01.webp)
 
 4. **Act.** Depending on the reason, for example: send the card link if the card is about to expire, or contact the donor if they stopped opening your emails.
 
@@ -571,7 +570,7 @@ The **KPIs de donantes mensuales** (Sustainer KPIs) screen shows the churn, rete
 - **Valor de vida de los donantes perdidos** (Lifetime value of lost donors), **Retención por canal (fuente UTM)** (Retention by channel, UTM source) and **Retención por medio de pago** (Retention by payment method).
 
 Open **¿Qué es esta vista?** (What is this view?) to read how each figure is calculated and where to act. Each table and chart has an explanation on hover.
-<!-- captura pendiente: kpis-de-donantes-mensuales-01 — pantalla KPIs de donantes mensuales con Período, los cuatro indicadores y la curva de retención con la referencia -->
+![KPIs de donantes mensuales screen with Período, the four indicators and the retention curve with the benchmark](img/kpis-de-donantes-mensuales-01.webp)
 
 > **Keep in mind:**
 > - The only external benchmark is the M+R retention curve, from US programs. There is no published benchmark for Latin America; the other figures are compared with your own history.

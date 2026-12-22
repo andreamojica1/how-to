@@ -32,11 +32,11 @@ También disponible en [inglés](./tags-guide.en.md) y [portugués](./tags-guide
 También disponible en [inglés](./importaciones-guide.en.md) y [portugués](./importaciones-guide.pt.md).
 
 - Qué son las importaciones y para qué sirven (Personas, Transacciones únicas, Suscripciones y Cargos de una suscripción)
-- Cómo importar personas o transacciones con el asistente de 5 pasos (versión nueva, se activa por organización)
+- Cómo importar personas o transacciones con el asistente de 5 pasos (versión nueva, en **Data > Importaciones > Avanzado**; se activa por organización)
 - Cómo importar suscripciones y sus cargos (solo como registro: AFRUS nunca las cobra)
 - Cómo corregir filas con error, ver el historial y el detalle, y deshacer una importación (hasta 7 días)
 - Estados y motivos de error frecuentes
-- Versión anterior: cómo importar Leads o Transacciones, qué tener en cuenta y resultados
+- Versión anterior (**Data > Importaciones > Clásico**): cómo importar Leads o Transacciones, qué tener en cuenta y resultados
 
 ### [Guía de Descargas](./descargas-guide.md)
 

@@ -116,9 +116,8 @@ E duas formas de definir a meta, em **Tipo de meta**:
 
 **Como configurar:**
 
-1. **Abra o configurador.** Em **Fundraising > Campañas**, abra o menu de três pontos da linha e escolha **Componente donantes**.
+1. **Abra o configurador.** Em **Fundraising > Campañas**, abra o menu de três pontos da linha e escolha **Componente donantes**. Abre-se a tela **Componente Fundraisers**.
    ![Configurador do Componente donantes com o título, a tipografia, a cor e a pré-visualização](img/que-es-el-componente-donantes-01.webp)
-   <!-- captura desactualizada: la pantalla ahora está traducida (tema Claro/Oscuro en español, Claro/Escuro en portugués) -->
 2. **Personalize.** Em **Configuración** (Configuração), ajuste **Título**, **Tipografía** (Tipografia), **Color primario** (Cor primária), o tema **Claro** ou **Oscuro** (Claro ou Escuro) e a chave **Activo** / **Inactivo** (Ativo / Inativo). A prévia usa nomes de exemplo, não seus doadores reais.
 3. **Salve.** Clique em "Guardar" (Salvar), ou "Actualizar" (Atualizar) se já existia. Você verá *"Configuración guardada exitosamente"* (Configuração salva com sucesso) ou *"Configuración actualizada exitosamente"* (Configuração atualizada com sucesso). Se aparecer *"Error al guardar la configuración. Intenta nuevamente."* (Erro ao salvar a configuração. Tente novamente.), clique no botão de novo.
 4. **Copie o código.** Clique em "Copiar código de inserción" (Copiar código de incorporação) e cole no seu site.
@@ -167,9 +166,9 @@ Ao terminar, o custo aparece em **Lista de costos** (Lista de custos — colunas
 **Parte 1 — Revisar seus custos**
 
 1. **Abra a seção.** Entre em **Fundraising > Costos**. Você verá o título **Costos** (Custos), dois cartões de totais e a tabela **Lista de costos** (Lista de custos).
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01 — pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la tabla Lista de costos -->
+   ![Tela Costos com os cartões Total e Gasto promedio por campaña, a barra de datas e a lista de custos](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01.webp)
 2. **Escolha o período.** Use a barra de datas: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** ou **PERSONALIZADO**. Por padrão fica em **ALL**, que mostra todos os custos sem limite de data.
-3. **Filtre a lista.** Use os filtros **Campaña** (Campanha), **Widget** e **Tipo** (os dois primeiros têm busca). Clique em "Reset" para limpar os filtros. Assim você encontra rápido quanto gastou em uma campanha, um widget ou um tipo de custo.
+3. **Filtre a lista.** Use os filtros **Campaña** (Campanha), **Widget** e **Tipo** (os dois primeiros têm busca). Clique em "Restablecer" (Redefinir) para limpar os filtros. Assim você encontra rápido quanto gastou em uma campanha, um widget ou um tipo de custo.
 4. **Leia os totais.** Os cartões são recalculados com o período e os filtros escolhidos, sempre na moeda da sua organização:
    - **Total:** a soma dos custos do período e dos filtros.
    - **Gasto promedio por campaña** (Gasto médio por campanha): o total dividido pelo número de campanhas que têm custos nesses filtros.
@@ -180,7 +179,7 @@ Ao terminar, o custo aparece em **Lista de costos** (Lista de custos — colunas
 **Parte 2 — Adicionar, editar ou excluir um custo**
 
 6. **Clique em "Agregar costo" (Adicionar custo).**
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06 — formulario de nuevo costo con el campo Campaña al inicio -->
+   ![Formulário Agregar costo com o campo Campaña no início](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06.webp)
 7. **Escolha a campanha.** Em **Campaña** (obrigatório), selecione a campanha do custo. Ao escolhê-la, o campo **Widget** mostra só os widgets dessa campanha; se você trocar de campanha e o widget escolhido não pertencer a ela, ele é apagado.
 8. **Preencha os dados.** São os mesmos da aba **Costos** da campanha: **Costo** (Custo, maior que 0), **Tipo** (**Publicidad (working media)** ou **Costos de apoyo y producción**), **Fecha de gasto** (Data do gasto), **Widget** (opcional) e **Nota** (opcional).
 9. **Clique em "Agregar" (Adicionar)** (ou "Guardar" se estiver editando). Se não for possível salvar, o formulário fica aberto com o que você digitou e aparece *"No se pudo guardar el costo"* (Não foi possível salvar o custo) ou o motivo.

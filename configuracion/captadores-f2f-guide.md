@@ -73,7 +73,7 @@ En el formulario Face to Face, **elegir un captador es opcional**: una donación
 Úsalo para saber cuántas donaciones consiguió cada captador en un período, cuántas se aprobaron y cuánto recaudó.
 
 1. **Abre el reporte.** En el menú, ve a **Data > F2F por captador**. Verás el título **Reportes › F2F por captador** y el texto *"Donaciones captadas en persona, por captador, en el período."*
-   <!-- captura pendiente: como-ver-el-reporte-por-captador-01 — reporte F2F por captador con los filtros Desde, Hasta y Widget y la tabla por captador -->
+   ![Reporte F2F por captador con los filtros Desde, Hasta y Widget y la tabla por captador](img/como-ver-el-reporte-por-captador-01.webp)
 
 2. **Elige el período y el widget.** En **Desde** y **Hasta**, elige las fechas (al abrir, el reporte muestra desde el día 1 del mes en curso hasta hoy). En **Widget**, deja **Todos los widgets F2F** o elige uno.
 
@@ -86,7 +86,7 @@ En el formulario Face to Face, **elegir un captador es opcional**: una donación
    Al final verás la fila **Total** y la fila **Sin captador**, con las donaciones hechas sin elegir captador.
 
 4. **Exporta si lo necesitas.** Pulsa "Exportar" y elige CSV o Excel (XLSX). Si ves *"No se pudo exportar el reporte. Inténtalo de nuevo."*, vuelve a intentarlo.
-   <!-- captura pendiente: como-ver-el-reporte-por-captador-02 — menú del botón Exportar con las opciones CSV y Excel (XLSX) -->
+   ![Menú Exportar con las opciones CSV y Excel (XLSX)](img/como-ver-el-reporte-por-captador-02.webp)
 
 > **Ten en cuenta:** el reporte cuenta las donaciones únicas y el primer cobro de las recurrentes. Los cobros recurrentes de los meses siguientes no se incluyen. Si la fecha inicial es posterior a la final, la pantalla te pide corregirla.
 

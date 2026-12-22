@@ -54,7 +54,6 @@ The full journey has four moments:
 1. **Open Boleto Itaú.** Go to **Follow up > Boleto Itaú** (or **Trackers > Boletos Itaú**) and click "Crear Boleto Remessa" (Create Boleto Remessa). It takes you to **Segmentos** (Segments); you can also go straight to **Data > Segmentos > Básico** (Data > Segments > Basic).
 
    ![Boleto generation processes screen with the Create Boleto Remessa button](img/boleto-itau-01.webp)
-   <!-- captura desactualizada: muestra la lista anterior (Resultados generales y columnas ID de usuario, Total de leads); la pantalla ahora es un tablero con Totales históricos, En el período, indicadores, gráficos y la tabla Lotes. Retomar en la cuenta demo. -->
 
 2. **Choose the segment.** Select the segment and open **Acciones** (Actions) > **Archivo de remesa bancaria (CNAB)** (Bank remittance file (CNAB)). You can also do it from **Personas** (People): select the people and use the same option in **Acciones**. The file's step by step is in [How to generate the bank remittance file (CNAB)](../data/segmentos-basico-guide.en.md#how-to-generate-the-bank-remittance-file-cnab).
 
@@ -77,7 +76,7 @@ You will see *"El archivo de Remessa se está generando. En unos minutos podrás
 
 6. **Download the file.** When the batch has a file, open the three-dot menu on the row and choose "Descargar" (Download). That is the file you send to the bank. The option only appears if the batch has a file and you have the banking permission.
 
-   <!-- captura pendiente: boleto-itau-06 — tabla Lotes con el menú de tres puntos abierto (Ver detalle por lead, Descargar) -->
+   ![Three-dot menu of a batch with Ver detalle por lead and Descargar](img/boleto-itau-06.webp)
 
 ## How to read the dashboard
 
@@ -85,19 +84,19 @@ When you open **Follow up > Boleto Itaú** you see, from top to bottom:
 
 1. **Totales históricos** (Historical totals). Six figures for all your batches since the start: **Boletos generados** (Boletos generated), **En archivo remessa** (In a remessa file), **Tasa de pago** (Payment rate), **Recaudado** (Collected), **Tasa de registro** (Registration rate) and **Sin respuesta a 30 días** (No answer after 30 days). They are labelled **No dependen del filtro de fechas** (Not affected by the date filter).
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-01 — tablero completo: Totales históricos, En el período con el filtro Período y las alertas (Follow up > Boleto Itaú) -->
+   ![Boleto Itaú dashboard with Totales históricos, the Período filter and the alerts](img/como-leer-el-tablero-de-boletos-itau-01.webp)
 
 2. **En el período** (In the period). Everything below is calculated only from the batches created in the chosen period. By default, **Últimos 90 días** (Last 90 days).
 
 3. **Change the period if you need to.** In **Período** (Period) choose **Últimos 30 días** (Last 30 days), **Últimos 90 días** (Last 90 days), **Este mes** (This month), **Mes anterior** (Previous month), **Este año** (This year), **Todo** (All) or **Personalizado** (Custom) (fill in **Desde** (From) and **Hasta** (To) and click "Aplicar" (Apply)). The period is kept in the page address, so you can share the link with your team.
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-03 — filtro Período abierto con sus opciones y Personalizado (Desde / Hasta / Aplicar) -->
+   ![Período filter with Personalizado open: Desde, Hasta and Aplicar](img/como-leer-el-tablero-de-boletos-itau-03.webp)
 
 4. **Check the alerts.** If some boletos need attention, you will see notices such as *"N boletos pagados sin donación en Afrus"* (N paid boletos without a donation in Afrus) or *"N boletos válidos sin archivo remessa"* (N valid boletos not in a remessa file), each with a "Revisar" (Review) button (see the next two sections).
 
 5. **Read the indicators.** Eight cards, each with its own tooltip (see the **Indicators** table below).
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-05 — las ocho tarjetas de indicadores del período -->
+   ![The eight indicator cards for the period](img/como-leer-el-tablero-de-boletos-itau-05.webp)
 
 6. **Follow the funnel.** **De la generación al pago** (From generation to payment) shows how many boletos move from **Generados** (Generated) to **En archivo remessa** (In a remessa file), **Con respuesta del banco** (Answered by the bank), **Aceptados por el banco** (Accepted by the bank) and **Pagados en el banco** (Paid at the bank), with the conversion at each step. **Qué pasó con los boletos en archivo** (What became of the boletos in a file) splits those boletos by stage.
 
@@ -115,13 +114,13 @@ Sometimes the bank reports a boleto as paid, but AFRUS cannot record the donatio
 
 1. **Open the list.** On the alert for paid boletos without a donation, click "Revisar" (Review). The **Pagados sin donación** (Paid without a donation) panel opens. You can also get there from a row in **Motivos principales** (Top reasons).
 
-   <!-- captura pendiente: como-recuperar-boletos-pagados-sin-donacion-01 — alerta "boletos pagados sin donación en Afrus" con el botón Revisar -->
+   ![Alert for boletos paid without a donation in Afrus with the Revisar button](img/como-recuperar-boletos-pagados-sin-donacion-01.webp)
 
 2. **Filter if you need to.** Use **Etapas** (Stages) and **Motivo** (Reason) to see only one group. "Exportar CSV" (Export CSV) downloads the list.
 
 3. **Fix the person's data.** Click the **Corregir datos del lead** (Fix lead data) icon on the row and fill in what's missing: **CEP**, **tipo de documento** (document type), **documento** (document), **dirección** (address) or **Complemento de la dirección** (Address details). Click "Guardar" (Save). Only the fields you changed are saved, and the change is kept in the person's change log.
 
-   <!-- captura pendiente: como-recuperar-boletos-pagados-sin-donacion-03 — diálogo Corregir datos del lead con CEP, tipo de documento, documento y dirección -->
+   ![Corregir datos del lead dialog with CEP, document type, document and address](img/como-recuperar-boletos-pagados-sin-donacion-03.webp)
 
 4. **Register the donation.** Click "Registrar donación" (Register donation) on the row, or select several rows and click "Registrar N donaciones" (Register N donations).
 
@@ -139,7 +138,7 @@ Some valid boletos never made it into a remessa file (because their batch failed
 
 1. **Open the list.** On the alert *"N boletos válidos sin archivo remessa"* (N valid boletos not in a remessa file), click "Revisar" (Review). The **Boletos sin archivo remessa** (Boletos without a remessa file) panel opens.
 
-   <!-- captura pendiente: como-volver-a-generar-una-remesa-01 — panel Boletos sin archivo remessa con filtros Etapas y Motivo -->
+   ![Boletos sin archivo remessa panel with the Etapas and Motivo filters](img/como-volver-a-generar-una-remesa-01.webp)
 
    You can also do it from a batch's detail with the "Volver a generar remesa" (Generate remessa again) button (see *How to review a batch*).
 
@@ -161,7 +160,7 @@ You will see *"N boletos reenviados en los lotes …."* (N boletos sent again in
 
 1. **Open the batch.** In the **Lotes** (Batches) table, click the batch number, or open the three-dot menu and choose "Ver detalle por lead" (View lead details). **Lote de boletos #N** (Boleto batch #N) opens, with its status, the number of people and the creation date.
 
-   <!-- captura pendiente: como-revisar-un-lote-de-boletos-01 — detalle Lote de boletos con las tarjetas de Qué pasó con cada boleto y Eficacia del lote -->
+   ![Batch detail with Qué pasó con cada boleto and Eficacia del lote](img/como-revisar-un-lote-de-boletos-01.webp)
 
 2. **See what happened to each boleto.** In **Qué pasó con cada boleto** (What happened to each boleto) there is one card per stage, with count and amount. Each boleto is in exactly one stage (see the **Boleto stages** table).
 
@@ -171,7 +170,7 @@ You will see *"N boletos reenviados en los lotes …."* (N boletos sent again in
 
 5. **Filter by stage.** Click a card or use **Etapa:** (Stage:) (**Todas** (All) or a stage with its count). The table shows **Nosso número**, **ID lead** (Lead ID, opens the person), **Nombre** (Name), **Monto** (Amount), **Etapa**, **Motivo**, **Monto del retorno** (Return amount), **ID donación** (Donation ID, opens the transaction) and **Fecha del retorno** (Return date).
 
-   <!-- captura pendiente: como-revisar-un-lote-de-boletos-05 — tabla del lote filtrada por una etapa (Etapa: con pastillas por etapa) -->
+   ![Batch table filtered by a stage with Etapa:](img/como-revisar-un-lote-de-boletos-05.webp)
 
 6. **Export the CSV.** Click "Exportar CSV" (Export CSV) for the whole batch, or "Exportar CSV (etapa)" (Export CSV (stage)) if you filtered a stage. Requires the banking permission.
 

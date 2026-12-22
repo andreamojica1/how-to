@@ -75,7 +75,7 @@ On the Face to Face form, **choosing a fundraiser is optional**: a donation can 
 Use it to know how many donations each fundraiser got in a period, how many were approved and how much they raised.
 
 1. **Open the report.** In the menu, go to **Data > F2F por captador** (Data > F2F by fundraiser). You'll see the title **Reportes › F2F por captador** (Reports › F2F by fundraiser) and the text *"Donations collected in person, by fundraiser, in the period."*
-   <!-- captura pendiente: como-ver-el-reporte-por-captador-01 — reporte F2F por captador con los filtros Desde, Hasta y Widget y la tabla por captador -->
+   ![F2F by fundraiser report with the Desde, Hasta and Widget filters and the table by fundraiser](img/como-ver-el-reporte-por-captador-01.webp)
 
 2. **Choose the period and the widget.** In **Desde** (From) and **Hasta** (To), choose the dates (when it opens, the report shows from the 1st of the current month to today). In **Widget**, keep **Todos los widgets F2F** (All F2F widgets) or choose one.
 
@@ -88,7 +88,7 @@ Use it to know how many donations each fundraiser got in a period, how many were
    At the end you'll see the **Total** row and the **Sin captador** (No fundraiser) row, with the donations made without choosing a fundraiser.
 
 4. **Export it if you need to.** Click "Exportar" (Export) and choose CSV or Excel (XLSX). If you see *"Could not export the report. Try again."*, try again.
-   <!-- captura pendiente: como-ver-el-reporte-por-captador-02 — menú del botón Exportar con las opciones CSV y Excel (XLSX) -->
+   ![Exportar menu with the CSV and Excel (XLSX) options](img/como-ver-el-reporte-por-captador-02.webp)
 
 > **Keep in mind:** the report counts one-off donations and the first charge of recurring ones. Recurring charges in the following months aren't included. If the start date is after the end date, the screen asks you to fix it.
 

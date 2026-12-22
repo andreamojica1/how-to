@@ -26,7 +26,6 @@ En la pantalla verás el título **Reportes** y, debajo, **Vista general**. Los 
 
 1. **Abre el reporte.** Ve a **Data > Reporte general**. Al abrirlo, verás el **mes en curso** (por ejemplo, si estamos en diciembre, verás diciembre).
    ![Pantalla Vista general con el selector Presets y la zona Global](img/reporte-general-01.webp)
-   <!-- captura desactualizada: el selector debe mostrar el mes en curso al abrir y el botón Descargar ahora abre un menú CSV / Excel -->
 
 2. **Elige el período.** Usa los filtros de arriba (te los explicamos en "Para qué son los filtros Presets, Año y Mes").
 
@@ -46,7 +45,7 @@ En la pantalla verás el título **Reportes** y, debajo, **Vista general**. Los 
    ![Tabla Transacciones por origen abierta, con Por campaña y Por widget](img/reporte-general-04.webp)
 
 5. **Pasa el ratón por un indicador para ver qué cuenta.** Los indicadores de Suscripciones y Comunicaciones, el embudo y las tablas por origen traen su explicación (en las tablas, junto al título). Te las resumimos en "Qué significa cada indicador".
-   <!-- captura pendiente: reporte-general-05 — explicación abierta al pasar el ratón por el indicador Activas (o por el título del embudo) -->
+   ![Explicación del indicador Activas al pasar el ratón](img/reporte-general-05.webp)
 
 **Algunas claves para leerlo bien:**
 
@@ -128,11 +127,10 @@ Sirven para elegir el período que quieres ver y descargar. Encima del selector 
 
 2. **Pulsa "Descargar" arriba de la pantalla.** Se abre un menú con dos formatos: **CSV (separado por comas)** y **Excel (XLSX)**. Elige uno y el archivo baja al momento. Trae todos los indicadores del período, en cuatro columnas: **Sección**, **KPI**, **Actual** y **Unidad**.
    ![Botón Descargar arriba de la pantalla del reporte](img/que-descarga-el-boton-descargar-01.webp)
-   <!-- captura desactualizada: el botón Descargar ahora abre un menú con CSV (separado por comas) y Excel (XLSX) -->
-   <!-- captura pendiente: como-descargar-el-reporte-general-01 — menú del botón Descargar de arriba abierto con CSV (separado por comas) y Excel (XLSX) -->
+   ![Menú del botón Descargar abierto con CSV (separado por comas) y Excel (XLSX)](img/como-descargar-el-reporte-general-01.webp)
 
 3. **Para una sola tabla, usa su propio "Descargar".** Abre la tabla por origen, pulsa su botón "Descargar" y elige el formato. El archivo trae las columnas **ID** (cuando aplica), **Origen**, **%**, **Cantidad**, **Promedio** y **Valor**.
-   <!-- captura pendiente: como-descargar-el-reporte-general-02 — tabla Transacciones por origen abierta con el menú de su botón Descargar (CSV / Excel) -->
+   ![Tabla Transacciones por origen abierta con el menú de su botón Descargar](img/como-descargar-el-reporte-general-02.webp)
 
 > **Ten en cuenta:**
 > - El botón "Descargar" se activa cuando terminan de cargar los números.

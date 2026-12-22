@@ -2,9 +2,12 @@
 
 Con esta guía vas a poder subir a AFRUS, de una sola vez, tus personas, tus donaciones y tus donaciones mensuales (suscripciones) desde un Excel o desde otro sistema, revisar el resultado antes de guardar nada y deshacer una importación si te equivocaste.
 
-*Módulo: Data · Menú: **Data > Importaciones** · Audiencia: equipos de datos, recaudación y administración*
+*Módulo: Data · Menú: **Data > Importaciones > Avanzado** · Audiencia: equipos de datos, recaudación y administración*
 
-> **Importante:** hay dos versiones de Importaciones. La **versión nueva** (asistente de 5 pasos, historial y opción de deshacer) se activa organización por organización. Si al entrar a **Data > Importaciones** ves la pantalla **Importaciones** con el **Historial de importaciones** y el botón "Nueva importación", tu organización ya la tiene y esta guía es para ti. Si ves la pantalla anterior, con el botón "Importar", sigue la parte **Versión anterior** al final de esta guía. Si quieres la versión nueva y no la ves, pide la activación a tu CSM.
+> **Importante:** hay dos versiones de Importaciones y la **versión nueva** (asistente de 5 pasos, historial y opción de deshacer) se activa organización por organización. Mira el menú **Data > Importaciones**:
+>
+> - **Si se despliega con dos entradas, Clásico y Avanzado**, tu organización ya tiene la versión nueva. **Avanzado** (con la insignia "Nuevo") abre la versión nueva, la que explica esta guía. **Clásico** abre la versión anterior: síguela en la parte **Versión anterior** al final de esta guía. Puedes usar las dos.
+> - **Si Importaciones no se despliega** y te lleva directo a la pantalla anterior, con el botón "Importar", tu organización solo tiene la versión anterior: sigue la parte **Versión anterior**. Si quieres la versión nueva, pide la activación a tu CSM.
 
 ---
 
@@ -51,11 +54,11 @@ El asistente tiene 5 pasos: **Tipo**, **Archivo**, **Mapeo**, **Validación** y 
 
 **Parte 1 — Elige qué importar y sube el archivo**
 
-1. **Abre Importaciones.** Ve a **Data > Importaciones** y pulsa "Nueva importación".
-   <!-- captura pendiente: como-importar-personas-o-transacciones-01 — pantalla Importaciones con el Historial de importaciones y el botón Nueva importación -->
+1. **Abre Importaciones.** Ve a **Data > Importaciones > Avanzado** y pulsa "Nueva importación".
+   ![Menú Data con Importaciones desplegado en Clásico y Avanzado, y la pantalla Importaciones con el botón Nueva importación](img/como-importar-personas-o-transacciones-01.webp)
 
 2. **Elige el tipo.** En *"¿Qué quieres importar?"*, elige **Personas** o **Transacciones únicas**. Si lo necesitas, pulsa "Descargar plantilla" en esa tarjeta y prepara tu archivo con ella. Luego pulsa "Siguiente".
-   <!-- captura pendiente: como-importar-personas-o-transacciones-02 — paso Tipo con las cuatro tarjetas y Descargar plantilla -->
+   ![Paso Tipo con las cuatro tarjetas y Descargar plantilla](img/como-importar-personas-o-transacciones-02.webp)
 
    Si después cambias de tipo, se borran el archivo y el mapeo que ya hiciste.
 
@@ -94,7 +97,7 @@ El asistente tiene 5 pasos: **Tipo**, **Archivo**, **Mapeo**, **Validación** y 
 **Parte 3 — Valida y aplica**
 
 10. **Valida el archivo.** Pulsa "Validar archivo". AFRUS sube el archivo y revisa fila por fila. Al terminar verás *"Todavía no se escribió nada. Revisa el resultado y aplica cuando estés listo."*
-   <!-- captura pendiente: como-importar-personas-o-transacciones-04 — paso Validación con Se crearán, Se actualizarán, Se omitirán, Con error, Motivos y Montos por moneda -->
+   ![Paso Validación con Se crearán, Se actualizarán, Se omitirán, Con error, Motivos y Montos por moneda](img/como-importar-personas-o-transacciones-04.webp)
 
    - Revisa los conteos **Se crearán**, **Se actualizarán**, **Se omitirán** y **Con error**.
    - En **Motivos**, haz clic en un motivo para ver solo sus filas (y en "Ver todas las filas" para volver).
@@ -143,10 +146,10 @@ Sirve para traer a AFRUS el historial de donaciones mensuales que cobrabas por f
 
 ## Cómo ver el historial y el detalle de una importación
 
-1. **Abre el historial.** En **Data > Importaciones** verás el **Historial de importaciones** con las columnas **ID**, **Tipo**, **Archivo**, **Usuario**, **Fecha**, **Duración**, **Resultado** y **Estado**.
-   <!-- captura pendiente: como-ver-el-historial-de-importaciones-01 — Historial de importaciones con los filtros y las columnas -->
+1. **Abre el historial.** En **Data > Importaciones > Avanzado** verás el **Historial de importaciones** con las columnas **ID**, **Tipo**, **Archivo**, **Usuario**, **Fecha**, **Duración**, **Resultado** y **Estado**.
+   ![Menú Data con la entrada Avanzado y el Historial de importaciones con sus filtros en dos filas y sus columnas](img/como-ver-el-historial-de-importaciones-01.webp)
 
-2. **Filtra si lo necesitas.** Usa **Buscar por nombre de archivo**, **Tipo**, **Estado**, **Usuario**, **Desde** y **Hasta**. "Limpiar filtros" los borra.
+2. **Filtra si lo necesitas.** Los filtros están en dos filas: arriba **Buscar por nombre de archivo**, **Tipo** y **Estado**; abajo **Usuario**, **Desde** y **Hasta**. Para borrar la búsqueda, pulsa la **x** del campo. Mientras tengas algún filtro puesto, junto al título **Historial de importaciones** aparece "Limpiar filtros", que los borra todos de una vez.
 
 3. **Abre una importación.** Haz clic en su fila. Si todavía está en **Borrador**, **Validando**, **Validada** o **Aplicando**, vuelves al asistente donde la dejaste. Si no, se abre su detalle, **Importación #id**.
 
@@ -155,7 +158,7 @@ Sirve para traer a AFRUS el historial de donaciones mensuales que cobrabas por f
    - **Filas:** cada fila con su **Resultado** y su **Motivo**, con filtros.
    - **Registros creados:** lo que creó la importación.
    - **Actividad:** quién la subió y cuándo se validó, se aplicó, terminó o se deshizo.
-   <!-- captura pendiente: como-ver-el-historial-de-importaciones-02 — detalle Importación #id con las pestañas Resumen, Filas, Registros creados y Actividad -->
+   ![Detalle de una importación con las pestañas Resumen, Filas, Registros creados y Actividad](img/como-ver-el-historial-de-importaciones-02.webp)
 
 Desde el detalle también puedes usar "Descargar errores", "Descargar reporte" y "Deshacer importación", y "Volver al historial".
 
@@ -164,7 +167,7 @@ Desde el detalle también puedes usar "Descargar errores", "Descargar reporte" y
 1. **Abre el detalle de la importación.** En el historial, haz clic en su fila.
 2. **Pulsa "Deshacer importación".** Solo aparece si la importación terminó (con o sin errores), no se deshizo antes y terminó hace como máximo 7 días: *"Disponible hasta 7 días después de terminada la importación."*
 3. **Lee el aviso y confirma.** Al terminar verás *"Se deshicieron N registros."* y la importación pasa a **Deshecha**.
-   <!-- captura pendiente: como-deshacer-una-importacion-01 — ventana de confirmación de Deshacer importación con el texto de qué se elimina y qué no -->
+   ![Ventana ¿Deshacer esta importación? con los botones Cancelar y Deshacer](img/como-deshacer-una-importacion-01.webp)
 
 > **¿Qué se deshace y qué no?** Se eliminan los registros que **creó** la importación. Los registros que **actualizó** quedan como están. No se eliminan las suscripciones ni las personas que tuvieron actividad después de la importación: las verás en **No se deshicieron**, con el motivo *"No se deshizo: el registro tiene actividad posterior a la importación."*
 
@@ -208,6 +211,9 @@ Cada fila muestra **Se creará**, **Se actualizará** o **Se omitirá** al valid
 
 ## Preguntas frecuentes
 
+**¿Qué diferencia hay entre Clásico y Avanzado?**
+**Avanzado** es la versión nueva de Importaciones: el asistente de 5 pasos, la validación antes de guardar, el historial y la opción de deshacer. **Clásico** es la versión anterior. Las dos están en **Data > Importaciones** cuando tu organización tiene la versión nueva.
+
 **¿AFRUS cobra las suscripciones que importo?**
 No. Las suscripciones importadas son solo un registro manual; AFRUS nunca las cobra.
 
@@ -240,7 +246,7 @@ Esta parte es para las organizaciones que todavía usan la versión anterior de 
 
 ### Cómo importar un archivo (versión anterior)
 
-1. **Abre las importaciones.** Ve a **Data > Importaciones** y haz clic en "Importar".
+1. **Abre las importaciones.** Ve a **Data > Importaciones > Clásico** (o a **Data > Importaciones**, si en tu menú no aparecen Clásico y Avanzado) y haz clic en "Importar".
    ![Lista de importaciones con el botón Importar](img/como-importar-un-archivo-01.webp)
 
 2. **Elige qué vas a importar.** En "¿Qué desea importar?" elige **Leads** (contactos) o **Transacciones** (donaciones) y haz clic en "Continuar".
@@ -312,7 +318,7 @@ Si falta el correo, la pantalla te deja seguir, pero todas las filas fallan. Rev
 
 ### Resultados de una importación (versión anterior)
 
-En la lista de **Data > Importaciones** ves todas tus importaciones con su **Status** (estado), el **Archivo**, la **Fecha** y quién la hizo (**Importación por**). Por defecto se muestran las del mes; puedes buscar y cambiar las fechas.
+En la lista de **Data > Importaciones > Clásico** (o **Data > Importaciones**, si no ves Clásico y Avanzado) ves todas tus importaciones con su **Status** (estado), el **Archivo**, la **Fecha** y quién la hizo (**Importación por**). Por defecto se muestran las del mes; puedes buscar y cambiar las fechas.
 ![Lista de importaciones con las columnas Status, Archivo, Fecha e Importación por](img/como-importar-un-archivo-01.webp)
 
 | Estado | Qué significa |

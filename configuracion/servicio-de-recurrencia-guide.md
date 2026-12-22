@@ -50,7 +50,6 @@ Arriba a la derecha verás una etiqueta: **Por defecto** si usas la configuraci�
 
 1. **Abre la pantalla.** Ve a **Configuración > Pagos > Servicio de recurrencia**. Verás el título **Configuración del Motor de Recurrencia**, la etiqueta **Por defecto** o **Personalizada** y los bloques **Cuándo se cobra**, **Qué pasa si un cobro falla** y **Ejemplo con esta configuración**.
    ![Pantalla Configuración del Motor de Recurrencia con Modo mejorado, Días de cobro (Charities) y Modo de reintento](img/como-configurar-el-servicio-de-recurrencia-01.webp)
-   <!-- captura desactualizada: la pantalla ahora tiene tres bloques (incluye Ejemplo con esta configuración) y la etiqueta Por defecto / Personalizada -->
 
 2. **Elige cuándo se cobra.** En **Modo mejorado**, elige **Standard**, **Charities** o **Manual**. Debajo verás una explicación de la opción elegida.
    - **Standard:** cada cobro se mantiene en el mismo día del mes que el anterior (o en el día de cobro fijo de la suscripción, si lo tiene). No usa los días de cobro de tu organización.
@@ -68,7 +67,7 @@ Arriba a la derecha verás una etiqueta: **Por defecto** si usas la configuraci�
    - **Standard retries:** reintenta en los días siguientes o en las fechas que elijas, sin esperar a los días de cobro.
    - **Si elegiste Standard en el paso 2,** el **Modo de reintento** queda fijo en **Standard retries** y en gris, con el aviso *"En modo Standard solo se puede usar Standard retries. Para elegir otro modo de reintento, cambia el modo mejorado a Charities."*
    ![Lista Modo de reintento abierta con Charities retries y Standard retries](img/como-configurar-el-servicio-de-recurrencia-03.webp)
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-05 — Modo mejorado en Standard con Modo de reintento fijo en Standard retries (gris) y su aviso -->
+   ![Modo mejorado en Standard con Modo de reintento fijo en Standard retries y su aviso](img/como-configurar-el-servicio-de-recurrencia-05.webp)
 
 5. **Define los reintentos.** En **Días de reintento**, elige cómo se reparten:
    - **Días consecutivos:** se reintenta en los días siguientes al cobro fallido, uno por día. Indica también **Reintentos por ciclo**: cuántas veces se reintenta, sin contar el cobro original (por ejemplo, 4 reintentos son hasta 5 intentos en el ciclo).
@@ -77,10 +76,10 @@ Arriba a la derecha verás una etiqueta: **Por defecto** si usas la configuraci�
    ![Lista Días de reintento abierta con Días consecutivos y Fechas específicas](img/como-configurar-el-servicio-de-recurrencia-04.webp)
 
 6. **Indica los ciclos fallidos antes de churn.** En **Ciclos fallidos antes de churn**, escribe cuántos ciclos de cobro seguidos pueden fallar antes de que la suscripción pase a **Churn** (un número entero entre 1 y 36; por defecto, 12). Un cobro exitoso reinicia la cuenta. Así decides cuánto tiempo sigue AFRUS intentando cobrar a un donante cuya tarjeta no funciona.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-06 — bloque Qué pasa si un cobro falla con el campo Ciclos fallidos antes de churn y su texto de ayuda -->
+   ![Campo Ciclos fallidos antes de churn con su texto de ayuda](img/como-configurar-el-servicio-de-recurrencia-06.webp)
 
 7. **Revisa el ejemplo.** En **Ejemplo con esta configuración** verás una tabla con un donante cuya tarjeta se rechaza en todos los intentos del mes: cada fila indica el **Día**, el **Intento** (**Cobro mensual**, **Reintento 1**, **Reintento 2**…) y el **Motivo** (por ejemplo *"Día de cobro"* o *"Día siguiente al intento anterior"*). La última fila muestra el **Siguiente cobro mensual** y por qué terminan los reintentos de ese mes. La tabla cambia en cuanto modificas una opción, así compruebas el resultado antes de guardar.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-07 — tarjeta Ejemplo con esta configuración con las columnas Día, Intento y Motivo -->
+   ![Tarjeta Ejemplo con esta configuración con las columnas Día, Intento y Motivo](img/como-configurar-el-servicio-de-recurrencia-07.webp)
 
 8. **Guarda los cambios.** Pulsa "Guardar". Se aplicarán a los próximos ciclos de cobro. Si algún campo está en rojo (por ejemplo un número fuera de rango, con el aviso *"Ingresa un número entero entre…"*), el botón "Guardar" queda gris hasta que lo corrijas.
 
@@ -101,7 +100,7 @@ Arriba a la derecha verás una etiqueta: **Por defecto** si usas la configuraci�
 2. **Pulsa "Restaurar valores por defecto".** Está abajo a la izquierda, en rojo.
 
 3. **Confirma.** Lee el aviso *"¿Estás seguro de que deseas restaurar la configuración por defecto? Se eliminará tu configuración personalizada."* y pulsa "Confirmar". Si te arrepientes, pulsa "Cancelar".
-   <!-- captura pendiente: como-restaurar-los-valores-por-defecto-01 — diálogo de confirmación de Restaurar valores por defecto con los botones Cancelar y Confirmar -->
+   ![Diálogo Restaurar valores por defecto con los botones Cancelar y Confirmar](img/como-restaurar-los-valores-por-defecto-01.webp)
 
 Al terminar, la etiqueta de arriba pasa a **Por defecto** y la pantalla muestra los valores por defecto.
 

@@ -38,7 +38,8 @@ También disponible en [inglés](./compliance-guide.en.md) y [portugués](./comp
 
 - Qué es Compliance y para qué sirve (solo organizaciones con el módulo contratado)
 - Cómo verificar al donante de una transacción, varias transacciones a la vez o una persona desde su perfil
-- Cómo revisar la lista de Compliance y cómo revisar una coincidencia
+- Cómo registrar una verificación manual, sin vincularla a un donante
+- Cómo revisar la lista de Compliance, cómo revisar una coincidencia y cómo marcar todas las coincidencias de una vez
 - Resultados y qué hacer en cada uno, uso del mes y preguntas frecuentes
 
 ### [Guía de Leads spam](./leads-spam-guide.md)

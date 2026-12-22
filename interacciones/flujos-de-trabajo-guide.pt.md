@@ -39,10 +39,10 @@ Na tela você verá "fluxo", "workflow" ou "sequência": as três palavras signi
 ## Como criar um fluxo de trabalho
 
 1. **Abra a seção.** Acesse **Interacciones > Flujos de trabajo** (Interações > Fluxos de trabalho). Você verá o cartão do seu domínio, os botões "Importar de Afrus Classic" (Importar do Afrus Classic) e "Nuevo workflow" (Novo workflow), as abas **Todos** e **Archivado** (Arquivado) e a tabela de fluxos.
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-01 — lista de Fluxos de trabalho com o cartão Domínio Verificado, os botões Importar do Afrus Classic e Novo workflow, as abas Todos e Arquivado e a tabela -->
+   ![Lista de fluxos de trabalho com o cartão Domínio verificado, os botões Importar do Afrus Classic e Novo workflow e as abas Todos e Arquivado](img/como-crear-un-flujo-de-trabajo-01.webp)
 
 2. **Comece um novo.** Clique em "Nuevo workflow".
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-02 — diálogo Novo fluxo de trabalho com os campos Nome e Descrição -->
+   ![Diálogo Novo fluxo de trabalho com os campos Nome e Descrição](img/como-crear-un-flujo-de-trabajo-02.webp)
 
 3. **Dê um nome.** Em **Nuevo flujo de trabajo** (Novo fluxo de trabalho), escreva o **Nombre** (Nome, obrigatório) e, se quiser, uma **Descripción** (Descrição). Use um nome que sua equipe reconheça, por exemplo "Boas-vindas novos doadores".
 
@@ -62,7 +62,7 @@ Ao terminar, o fluxo fica em **Borrador** (Rascunho) e o construtor se abre. Enq
 ## Como definir quem entra em um fluxo
 
 1. **Abra a inscrição.** No construtor, clique no bloco **Inscripción** (Inscrição). À direita você verá **Disparadores de entrada** (Gatilhos de entrada).
-   <!-- captura pendiente: como-definir-quien-entra-en-un-flujo-01 — construtor com o bloco Inscrição selecionado e o painel Gatilhos de entrada com o campo Tipo aberto -->
+   ![Construtor com o bloco Inscrição selecionado e a lista Tipo dos Gatilhos de entrada aberta](img/como-definir-quien-entra-en-un-flujo-01.webp)
 
 2. **Escolha o tipo de gatilho.** Em **Tipo**, escolha uma destas opções e complete:
 
@@ -86,7 +86,7 @@ Ao terminar você verá o gatilho na lista com sua descrição completa. Você p
 ## Como montar as etapas de um fluxo
 
 1. **Adicione uma etapa.** Clique em "Agregar paso" (Adicionar etapa) (no canto superior direito da tela de montagem) ou no **+** que aparece sobre uma conexão para inseri-la ali mesmo.
-   <!-- captura pendiente: como-armar-los-pasos-de-un-flujo-01 — tela do construtor com Inscrição, duas etapas unidas por "aguardar 2 dias", Saída / Meta e o menu de tipos de etapa aberto -->
+   ![Tela do construtor com duas etapas unidas por uma espera e o menu Adicionar etapa aberto com os tipos de etapa](img/como-armar-los-pasos-de-un-flujo-01.webp)
 
 2. **Escolha o tipo de etapa.**
 
@@ -115,7 +115,7 @@ Ao terminar você verá o gatilho na lista com sua descrição completa. Você p
 Clique em uma etapa **Enviar correo** (Enviar e-mail). À direita abre **Email del paso** (E-mail da etapa). Cada campo é salvo ao sair dele.
 
 1. **Escreva o assunto.** Em **Asunto** (Assunto), escreva o que a pessoa verá na caixa de entrada. Com "Mapa de merge tags" você adiciona dados da pessoa (por exemplo, o nome) onde está o cursor.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-01 — painel E-mail da etapa com Assunto, Mapa de merge tags, Nome do remetente, E-mail do remetente, Responder para, Anexos e os botões Editar e-mail e Pré-visualizar -->
+   ![Painel E-mail da etapa com Assunto, Mapa de merge tags, remetente, Responder para, Anexos e os botões Editar e-mail e Pré-visualizar](img/como-configurar-un-correo-en-un-flujo-01.webp)
 
 2. **Escolha o remetente.** Preencha **Nombre del remitente** (Nome do remetente) e escolha o **Email del remitente** (E-mail do remetente) na lista: você verá os endereços autorizados da sua organização e o da AFRUS.
 
@@ -129,7 +129,7 @@ Clique em uma etapa **Enviar correo** (Enviar e-mail). À direita abre **Email d
    - **Correos enviados** (E-mails enviados): e-mails que você já enviou pela AFRUS.
    - **Editor HTML**: cole seu próprio HTML.
    - "Empezar en blanco" (Começar em branco): desenhe do zero.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-05 — editor de e-mail da etapa em tela cheia com as abas Design atual, Galeria, E-mails enviados e Editor HTML e o botão Começar em branco -->
+   ![Editor de e-mail da etapa com as abas Design atual, Galeria, E-mails enviados e Editor HTML e o botão Começar em branco](img/como-configurar-un-correo-en-un-flujo-05.webp)
 
 6. **Confira como ficou.** Quando o e-mail já tiver conteúdo, clique em "Vista previa" (Pré-visualizar).
 
@@ -142,7 +142,7 @@ Ao ser enviado, a AFRUS adiciona um link de descadastro se o seu e-mail não tiv
 ## Como definir a saída e a meta de um fluxo
 
 1. **Abra a saída.** Clique no bloco **Salida / Meta** (Saída / Meta). À direita você verá **Disparadores de salida** (Gatilhos de saída) e o aviso *"Los leads dados de baja o suprimidos siempre salen (siempre activo)"* (Leads cancelados ou suprimidos sempre saem (sempre ativo)).
-   <!-- captura pendiente: como-definir-la-salida-y-la-meta-de-un-flujo-01 — painel Gatilhos de saída com um gatilho Etiqueta adicionada marcado como Meta e o aviso de cancelados -->
+   ![Painel Gatilhos de saída com um gatilho marcado como meta e o aviso de cancelados](img/como-definir-la-salida-y-la-meta-de-un-flujo-01.webp)
 
 2. **Adicione uma condição de saída.** Escolha **Etiqueta agregada** (Etiqueta adicionada) ou **Evento** (com os mesmos campos da entrada, incluindo **Campaña (opcional)** (Campanha, opcional) e **Formulario (opcional)** (Formulário, opcional)) e clique em "Agregar disparador" (Adicionar gatilho).
 
@@ -157,7 +157,7 @@ Ao terminar, quem cumprir uma condição de saída sai do fluxo mesmo que ainda 
 No construtor, clique em "Configuración" (Configurações). Ali você pode mudar o **Nombre** (Nome) e a **Descripción** (Descrição), e estas opções:
 
 1. **Decida se uma pessoa pode entrar de novo.** Ative **Permitir reinscripción** (Permitir reinscrição) se quiser que a mesma pessoa passe pelo fluxo várias vezes (por exemplo, a cada aniversário ou a cada recompensa). Vem desativado.
-   <!-- captura pendiente: como-ajustar-la-configuracion-de-un-flujo-01 — painel Configurações com Permitir reinscrição, Inscrever leads que já correspondem ao gatilho de entrada e Janela de envio -->
+   ![Painel Configurações com Permitir reinscrição, Inscrever leads que já correspondem ao gatilho de entrada e Janela de envio](img/como-ajustar-la-configuracion-de-un-flujo-01.webp)
 
 2. **Decida se entram os que já correspondem hoje.** Com **Inscribir leads que ya coinciden con el disparador de entrada** (Inscrever leads que já correspondem ao gatilho de entrada) ativado, além de quem cumprir o gatilho a partir de agora, entram os que já o cumprem. Vem desativado. Leia "Inscrever quem já corresponde" abaixo antes de usar.
 
@@ -182,7 +182,7 @@ No construtor, clique em "Configuración" (Configurações). Ali você pode muda
 1. **Ative o fluxo.** No construtor, clique em "Activar" (Ativar). Você também encontra a opção no menu de três pontos da lista, para fluxos em **Borrador** (Rascunho).
 
 2. **Confirme.** Em *"¿Activar esta secuencia?"* (Ativar esta sequência?) decida se ativa **Inscribir leads que ya coinciden con el disparador de entrada** (Inscrever leads que já correspondem ao gatilho de entrada) e clique em "Activar".
-   <!-- captura pendiente: como-activar-pausar-y-archivar-un-flujo-02 — diálogo Ativar esta sequência? com a chave Inscrever leads que já correspondem ao gatilho de entrada e os botões Cancelar e Ativar -->
+   ![Diálogo Ativar esta sequência? com a chave Inscrever leads que já correspondem ao gatilho de entrada e os botões Cancelar e Ativar](img/como-activar-pausar-y-archivar-un-flujo-02.webp)
 
 Ao terminar você verá *"Secuencia activada"* (Sequência ativada) com os botões "Seguir editando" (Continuar editando) e "Ver reporte" (Ver relatório). A partir desse momento entram as pessoas que cumprirem o gatilho.
 
@@ -210,7 +210,7 @@ Na lista, abra o menu de três pontos de um fluxo **Activo** (Ativo) ou **Pausad
 ## Como ler o relatório de um fluxo
 
 1. **Abra o relatório.** Na lista, clique na linha do fluxo ou escolha "Ver reporte" (Ver relatório) no menu. Um fluxo em **Borrador** (Rascunho) não tem relatório: o construtor se abre.
-   <!-- captura pendiente: como-leer-el-reporte-de-un-flujo-01 — relatório de um fluxo com os indicadores Inscritos, Ativos, Concluídos e Taxa de meta, Saídas por motivo e Entrega por etapa -->
+   ![Relatório de um fluxo com os indicadores Inscritos, Ativos, Concluídos e Taxa de meta, Saídas por motivo e Entrega por etapa](img/como-leer-el-reporte-de-un-flujo-01.webp)
 
 2. **Veja os indicadores.**
    - **Inscriptos** (Inscritos): todas as inscrições desde que foi ativado.
@@ -234,7 +234,7 @@ Na lista, abra o menu de três pontos de um fluxo **Activo** (Ativo) ou **Pausad
 ## Como tirar ou reativar uma pessoa em um fluxo
 
 1. **Abra o relatório do fluxo** e procure a pessoa em **Inscripciones** (Inscrições).
-   <!-- captura pendiente: como-sacar-o-reactivar-a-una-persona-en-un-flujo-01 — tabela Inscrições do relatório com a busca, os filtros Status e Motivo de saída e os ícones Remover do fluxo e Reativar -->
+   ![Tabela Inscrições do relatório com a busca, os filtros Status e Motivo de saída e os ícones Remover do fluxo e Reativar](img/como-sacar-o-reactivar-a-una-persona-en-un-flujo-01.webp)
 
 2. **Tire a pessoa do fluxo.** Em uma linha **Activo** (Ativo), clique no ícone "Quitar del flujo" (Remover do fluxo). Você verá *"{nombre} se quitó del flujo."* ({nome} foi removido do fluxo.) e a pessoa fica como **Excluido** (Excluído) com o motivo **Manual**.
 

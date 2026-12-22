@@ -17,7 +17,7 @@ También disponible en [inglés](./transacciones-guide.en.md) y [portugués](./t
 - Cómo reenviar la clave Pix de una donación pendiente
 - Cómo marcar como fraude una transacción
 - Cómo descargar un grupo de transacciones
-- Cómo filtrar un grupo de transacciones
+- Cómo filtrar un grupo de transacciones (incluye la columna y el filtro Salesforce)
 - Cómo saber la razón del fallo de una transacción
 - Cómo reenviar una transacción a Salesforce
 - Qué ves en el detalle de una transacción (tarjeta CYC, clave Pix, acciones)

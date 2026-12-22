@@ -39,10 +39,10 @@ On screen you will see "workflow", "flujo" or "sequence": all three mean the sam
 ## How to create a workflow
 
 1. **Open the section.** Go to **Interacciones > Flujos de trabajo** (Interactions > Workflows). You will see your domain card, the "Importar de Afrus Classic" (Import from Afrus Classic) and "Nuevo workflow" (New workflow) buttons, the **Todos** (All) and **Archivado** (Archived) tabs and the workflows table.
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-01 — Workflows list with the Verified Domain card, the Import from Afrus Classic and New workflow buttons, the All and Archived tabs and the table -->
+   ![Workflows list with the Verified domain card, the Import from Afrus Classic and New workflow buttons and the All and Archived tabs](img/como-crear-un-flujo-de-trabajo-01.webp)
 
 2. **Start a new one.** Click "Nuevo workflow".
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-02 — New workflow dialog with the Name and Description fields -->
+   ![New workflow dialog with the Name and Description fields](img/como-crear-un-flujo-de-trabajo-02.webp)
 
 3. **Name it.** In **Nuevo flujo de trabajo** (New workflow), type the **Nombre** (Name, required) and, if you like, a **Descripción** (Description). Use a name your team will recognize, for example "Welcome new donors".
 
@@ -62,7 +62,7 @@ When you finish, the workflow is in **Borrador** (Draft) and the builder opens. 
 ## How to define who enters a workflow
 
 1. **Open enrollment.** In the builder, click the **Inscripción** (Enrollment) block. On the right you will see **Disparadores de entrada** (Entry triggers).
-   <!-- captura pendiente: como-definir-quien-entra-en-un-flujo-01 — builder with the Enrollment block selected and the Entry triggers panel with the Type field open -->
+   ![Builder with the Enrollment block selected and the Entry triggers Type list open](img/como-definir-quien-entra-en-un-flujo-01.webp)
 
 2. **Choose the trigger type.** In **Tipo** (Type), choose one of these options and complete it:
 
@@ -86,7 +86,7 @@ When you finish you will see the trigger in the list with its full description. 
 ## How to build the steps of a workflow
 
 1. **Add a step.** Click "Agregar paso" (Add step) (top right of the canvas) or the **+** that appears on a connection to insert it right there.
-   <!-- captura pendiente: como-armar-los-pasos-de-un-flujo-01 — builder canvas with Enrollment, two steps joined by "wait 2 days", Exit / Goal and the step type menu open -->
+   ![Builder canvas with two steps joined by a wait and the Add step menu open with the step types](img/como-armar-los-pasos-de-un-flujo-01.webp)
 
 2. **Choose the step type.**
 
@@ -115,7 +115,7 @@ When you finish you will see the trigger in the list with its full description. 
 Click a **Enviar correo** (Send email) step. **Email del paso** (Step email) opens on the right. Each field is saved when you leave it.
 
 1. **Write the subject.** In **Asunto** (Subject), type what the person will see in their inbox. With "Mapa de merge tags" (Merge Tags Map) you insert the person's details (for example, their name) where the cursor is.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-01 — Step email panel with Subject, Merge Tags Map, From name, From email, Reply-to, Attachments and the Edit email and Preview email buttons -->
+   ![Step email panel with Subject, Merge Tags Map, sender, Reply-to, Attachments and the Edit email and Preview email buttons](img/como-configurar-un-correo-en-un-flujo-01.webp)
 
 2. **Choose the sender.** Fill in **Nombre del remitente** (From name) and choose the **Email del remitente** (From email) from the list: you will see your organization's authorized addresses and the AFRUS one.
 
@@ -129,7 +129,7 @@ Click a **Enviar correo** (Send email) step. **Email del paso** (Step email) ope
    - **Correos enviados** (Sent emails): emails you already sent from AFRUS.
    - **Editor HTML** (HTML editor): paste your own HTML.
    - "Empezar en blanco" (Start blank): design from scratch.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-05 — full-screen step email editor with the Current design, Gallery, Sent emails and HTML editor tabs and the Start blank button -->
+   ![Step email editor with the Current design, Gallery, Sent emails and HTML editor tabs and the Start blank button](img/como-configurar-un-correo-en-un-flujo-05.webp)
 
 6. **Check how it looks.** Once the email has content, click "Vista previa" (Preview email).
 
@@ -142,7 +142,7 @@ When it is sent, AFRUS adds an unsubscribe link if your email doesn't have one.
 ## How to define the exit and goal of a workflow
 
 1. **Open the exit.** Click the **Salida / Meta** (Exit / Goal) block. On the right you will see **Disparadores de salida** (Exit triggers) and the notice *"Los leads dados de baja o suprimidos siempre salen (siempre activo)"* (Unsubscribed / suppressed leads always exit (always on)).
-   <!-- captura pendiente: como-definir-la-salida-y-la-meta-de-un-flujo-01 — Exit triggers panel with a Tag added trigger marked as Goal and the unsubscribed notice -->
+   ![Exit triggers panel with a trigger marked as the goal and the unsubscribed notice](img/como-definir-la-salida-y-la-meta-de-un-flujo-01.webp)
 
 2. **Add an exit condition.** Choose **Etiqueta agregada** (Tag added) or **Evento** (Event) (with the same fields as for entry, including **Campaña (opcional)** (Campaign, optional) and **Formulario (opcional)** (Form, optional)) and click "Agregar disparador" (Add trigger).
 
@@ -157,7 +157,7 @@ When you finish, anyone who meets an exit condition leaves the workflow even if 
 In the builder, click "Configuración" (Settings). There you can change the **Nombre** (Name) and **Descripción** (Description), and these options:
 
 1. **Decide whether a person can enter again.** Turn on **Permitir reinscripción** (Allow re-enrollment) if you want the same person to go through the workflow several times (for example, on every birthday or with every reward). It is off by default.
-   <!-- captura pendiente: como-ajustar-la-configuracion-de-un-flujo-01 — Settings panel with Allow re-enrollment, Enroll leads who already match the entry trigger and Send window -->
+   ![Settings panel with Allow re-enrollment, Enroll leads who already match the entry trigger and Send window](img/como-ajustar-la-configuracion-de-un-flujo-01.webp)
 
 2. **Decide whether people who already match today enter.** With **Inscribir leads que ya coinciden con el disparador de entrada** (Enroll leads who already match the entry trigger) on, besides those who meet the trigger from now on, those who already meet it also enter. It is off by default. Read "Enrolling people who already match" below before using it.
 
@@ -182,7 +182,7 @@ In the builder, click "Configuración" (Settings). There you can change the **No
 1. **Activate the workflow.** In the builder, click "Activar" (Activate). You can also find it in the list's three-dot menu, for workflows in **Borrador** (Draft).
 
 2. **Confirm.** In *"¿Activar esta secuencia?"* (Activate this workflow?) decide whether to turn on **Inscribir leads que ya coinciden con el disparador de entrada** (Enroll leads who already match the entry trigger) and click "Activar".
-   <!-- captura pendiente: como-activar-pausar-y-archivar-un-flujo-02 — Activate this workflow? dialog with the Enroll leads who already match the entry trigger switch and the Cancel and Activate buttons -->
+   ![Activate this workflow? dialog with the Enroll leads who already match the entry trigger switch and the Cancel and Activate buttons](img/como-activar-pausar-y-archivar-un-flujo-02.webp)
 
 When you finish you will see *"Secuencia activada"* (Sequence activated) with the "Seguir editando" (Keep editing) and "Ver reporte" (View report) buttons. From then on, people who meet the trigger enter.
 
@@ -210,7 +210,7 @@ In the list, open the three-dot menu of an **Activo** (Active) or **Pausado** (P
 ## How to read a workflow's report
 
 1. **Open the report.** In the list, click the workflow's row or choose "Ver reporte" (View report) in its menu. A workflow in **Borrador** (Draft) has no report: the builder opens.
-   <!-- captura pendiente: como-leer-el-reporte-de-un-flujo-01 — workflow report with the Enrolled, Active, Completed and Goal rate indicators, Exited by reason and Per-step delivery -->
+   ![Workflow report with the Enrolled, Active, Completed and Goal rate indicators, Exited by reason and Per-step delivery](img/como-leer-el-reporte-de-un-flujo-01.webp)
 
 2. **Look at the indicators.**
    - **Inscriptos** (Enrolled): all enrollments since it was activated.
@@ -234,7 +234,7 @@ In the list, open the three-dot menu of an **Activo** (Active) or **Pausado** (P
 ## How to remove or reactivate a person in a workflow
 
 1. **Open the workflow's report** and find the person in **Inscripciones** (Enrollments).
-   <!-- captura pendiente: como-sacar-o-reactivar-a-una-persona-en-un-flujo-01 — report Enrollments table with the search box, the Status and Exit reason filters and the Remove from workflow and Reactivate icons -->
+   ![Report Enrollments table with the search box, the Status and Exit reason filters and the Remove from workflow and Reactivate icons](img/como-sacar-o-reactivar-a-una-persona-en-un-flujo-01.webp)
 
 2. **Remove them from the workflow.** On an **Activo** (Active) row, click the "Quitar del flujo" (Remove from workflow) icon. You will see *"{nombre} se quitó del flujo."* ({name} was removed from the workflow.) and the person shows as **Excluido** (Exited) with the reason **Manual**.
 

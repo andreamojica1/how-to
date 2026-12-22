@@ -100,7 +100,6 @@ Hay dos formularios distintos: el de registro, que llena quien quiere ser recaud
 
 1. **Abre el panel.** Entra a **Fundraising > Recaudadores peer to peer**.
    ![Panel Peer to Peer con las tarjetas de resumen y la tabla Recaudaciones](img/como-gestionar-recaudadores-p2p-01.webp)
-   <!-- captura desactualizada: las tarjetas y la tabla ahora se llaman Total de recaudadores, Recaudaciones y Recaudador, y la Meta usa la moneda de la organización -->
 2. **Lee las tarjetas.** **Solicitudes pendientes** cuenta las páginas por aprobar; **Total Campañas**, todas las páginas de la lista en cualquier estado; **Total de recaudadores**, cuántas personas distintas tienen páginas.
 3. **Revisa la tabla Recaudaciones.** Está ordenada de la más nueva a la más antigua. Puedes ordenarla por **ID**, **Campaña** y **Meta**.
 
@@ -151,7 +150,7 @@ Cada página de recaudador tiene sus propias opciones: lo que cambies en una no 
 
 1. **Abre el detalle del recaudador.** En **Fundraising > Recaudadores peer to peer**, abre el menú de tres puntos de la fila y elige "Ver detalle" (o pulsa el **ID**).
 2. **Busca la tarjeta Opciones de la página.** Está debajo del bloque **Total recaudado** y antes de **Origen de contacto**. Aparece en cualquier estado de la página.
-   <!-- captura pendiente: como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02 — tarjeta Opciones de la página con los dos interruptores, en el detalle de un recaudador -->
+   ![Tarjeta Opciones de la página con los dos interruptores en el detalle de un recaudador](img/como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02.webp)
 3. **Decide si se muestra la meta.** El interruptor **Mostrar la meta y la barra de meta** viene encendido. Si lo apagas, la página del recaudador solo muestra el monto recaudado: útil cuando la meta es baja o el recaudador prefiere no mostrarla.
 4. **Decide si acepta mensajes.** El interruptor **Aceptar mensajes de los simpatizantes** viene apagado. Si lo enciendes, los simpatizantes pueden dejar un mensaje corto para el recaudador en su página. Revisa la sección siguiente para leerlos.
 

@@ -21,7 +21,7 @@ Subscriptions themselves (the commitment to give every month) are not here: you 
 - **Clean up fraud.** Mark fraudulent payments to remove them from the list and from your database.
 - **Export to Excel.** Download a group of transactions: the ones you choose or all those matching your filters.
 - **Say thank you with AI.** Send the donor a thank-you email written with AI.
-- **Keep Salesforce up to date.** Resend to Salesforce a transaction that didn't reach it, if your organization has that integration.
+- **Keep Salesforce up to date.** See in the **Salesforce** column which transactions reached Salesforce and which failed, and resend the ones that didn't arrive, if your organization has that integration.
 
 ## Before you start
 
@@ -103,7 +103,7 @@ Some transactions stay in **Pendiente de confirmación** (Awaiting confirmation)
 
 1. **Find the transaction.** In **Transacciones**, look for the ones with **Pendiente de confirmación** status. You can use the **Estados** (Statuses) filter.
 2. **Choose the action.** Open the three-dot menu at the start of the row and choose **Confirmar transacción** (Confirm transaction) or **Rechazar transacción** (Reject transaction). The same options are in the transaction details.
-<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-01 — menú de tres puntos de una transacción Pendiente de confirmación con Confirmar transacción y Rechazar transacción -->
+![Three-dot menu of a Pending confirmation transaction with Confirm transaction and Reject transaction](img/como-confirmar-o-rechazar-una-transaccion-pendiente-01.webp)
 3. **Confirm.** The dialog shows the transaction ID (*"Estás a punto de confirmar la transacción con ID…"* — You are about to confirm the transaction with ID…). Check it's the right one and accept.
 
 When you finish you will see *"Transacción confirmada con éxito."* (Transaction confirmed successfully) or *"Transacción rechazada con éxito."* (Transaction rejected successfully).
@@ -179,6 +179,8 @@ You will get an Excel file. If you selected individual rows, it contains exactly
 
 > **Important:** the file is always generated as Excel (.xlsx), even if you choose CSV. Also, the **CYC** filter is not applied when exporting with "whole database": if you need it, filter by **CYC** on screen and tick the rows one by one, because that way exactly the rows you choose are exported.
 
+> **Important:** with the **Salesforce** filter active you can't export the whole database: if you click "Seleccionar las N transacciones de la base.", **Exportar** (Export) is disabled and you will see *"Exportar toda la base no aplica el filtro de Salesforce. Selecciona las transacciones en la página para exportarlas."* (exporting the whole database does not apply the Salesforce filter; select the transactions on the page to export them). Tick the rows you want on the page and export those.
+
 > **Important:** files can be downloaded for up to 7 days after they are generated.
 
 ## How to filter a group of transactions
@@ -194,10 +196,24 @@ You will get an Excel file. If you selected individual rows, it contains exactly
    - **Campaña** (Campaign), **Widgets**
    - **CYC**: Con CYC / Sin CYC, to see donations where the donor covered the cost
    - **Captador** (Fundraiser), to see the donations of an F2F fundraiser or those without one (**Sin captador** — No fundraiser). This filter only appears if your organization has fundraisers on its list. Inactive fundraisers are shown with "(Inactivo)".
+   - **Salesforce**: **Éxito** (Success) / **Error**, to see the transactions that reached Salesforce or the ones that failed to be sent. This filter and the **Salesforce** column only appear if your organization sends its donations to Salesforce (see "What the Salesforce column means").
    - **Verification** (**Safe**, **To review**, **At risk**, **Not verified**), if your organization has Compliance. The list also shows the **Verification** column (see [Where you see the result in Transactions](../follow-up/compliance-guide.en.md#where-you-see-the-result-in-transactions)).
-4. **Clear whenever you want.** "Reset" removes all filters.
+4. **Clear whenever you want.** "Reset" removes all filters. To remove just one, open it and click "Restablecer" (Reset).
 
-The table and totals are recalculated, and each active filter is shown as a chip (for example, *Captador: …*). Filters are kept in the page address, so you can copy the link and share the same view with your team.
+The table and totals are recalculated, and some active filters are shown as a chip (for example, *Captador: …*). Filters are kept in the page address, so you can copy the link and share the same view with your team: when it is opened, the list is already filtered, including the **Salesforce** filter.
+![Transacciones list with the Salesforce column next to Estado and the Salesforce filter open with the Éxito and Error options](img/como-filtrar-un-grupo-de-transacciones-02.webp)
+
+### What the Salesforce column means
+
+If your organization sends its donations to Salesforce, the list shows the **Salesforce** column next to **Estado** (Status). It tells you what happened the last time AFRUS sent that transaction to Salesforce:
+
+| In the column | What it means |
+|---|---|
+| **Éxito** (Success, in green) | The transaction reached Salesforce |
+| **Error** (in red) | The last send to Salesforce failed. You can resend it (see "How to resend a transaction to Salesforce") |
+| **-** | The transaction hasn't been sent to Salesforce yet |
+
+> **Important:** the **Salesforce** column and filter only appear if your organization has the Salesforce integration for donations. If you don't see them, ask your CSM.
 
 > **Important:** if you tick both **Unicas** and **Cargos** in **Tipo**, only one-time donations are shown. To see both, leave **Tipo** empty.
 
@@ -214,15 +230,15 @@ The analysis is generated the first time you open the details and is then shown 
 
 ## How to resend a transaction to Salesforce
 
-Use it when a donation didn't reach Salesforce, for example because the integration had a credentials problem that you've already fixed.
+Use it when a donation didn't reach Salesforce, for example because the integration had a credentials problem that you've already fixed. To find the ones that failed, filter the list with **Salesforce** > **Error**: the **Salesforce** column shows **Error** on each of them (see "What the Salesforce column means").
 
 > **Important:** the "Reenviar a Salesforce" (Resend to Salesforce) button only appears if your organization has the Salesforce integration configured for donations and your user has permission for banking operations on transactions. If you don't see it, ask an administrator in your organization or your CSM.
 
 1. **Open the details.** In **Transacciones**, click the transaction's **ID** or choose **Detalles** (Details) in the three-dot menu.
 2. **Click "Reenviar a Salesforce".** It's in the row of action buttons in the details, next to "Reembolsar".
-<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-01 — detalle de una transacción con el botón Reenviar a Salesforce en la fila de acciones -->
+![Transaction detail with the Resend to Salesforce button in the action row](img/como-reenviar-una-transaccion-a-salesforce-01.webp)
 3. **Read the warning and confirm.** In **¿Reenviar a Salesforce?** (Resend to Salesforce?) you will see *"La transacción se enviará de nuevo a Salesforce. Si ya había llegado, se creará un segundo registro. ¿Deseas continuar?"* (The transaction will be sent to Salesforce again. If it already reached Salesforce, a second record will be created. Do you want to continue?). Click "Confirmar", or "Cancelar" (Cancel) if you're not sure.
-<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-02 — diálogo de confirmación ¿Reenviar a Salesforce? -->
+![Resend to Salesforce? confirmation dialog with the Cancel and Confirm buttons](img/como-reenviar-una-transaccion-a-salesforce-02.webp)
 4. **Check the result.** If it went well you will see **Enviada a Salesforce** (Sent to Salesforce) — *"Salesforce aceptó la transacción."* (Salesforce accepted the transaction.) — and the number of the record created (*"Registro en Salesforce: …"* — Salesforce record). If not, you will see **No se pudo reenviar a Salesforce** (Could not resend to Salesforce) with the reason and, when Salesforce answers, its error code and the fields that failed (*"Campos: …"* — Fields).
 <!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-03 — resultado No se pudo reenviar a Salesforce con el código de error y los campos -->
 
@@ -287,6 +303,12 @@ It only appears on **Exitoso** transactions whose gateway allows refunds from AF
 
 **Where can I see which fundraiser made an F2F donation?**
 In the **Captador** (Fundraiser) column of the Transacciones table. Use the scroll bar at the top of the table to reach it without scrolling down. The **Captador** column and filter only appear if your organization has fundraisers on its list. More details in the Fundraisers (F2F) guide.
+
+**How do I see which transactions didn't reach Salesforce?**
+In the **Salesforce** column of the list: the ones that failed show **Error**. Use the **Salesforce** > **Error** filter to see only those and resend them from their details. The column and filter only appear if your organization has the Salesforce integration for donations.
+
+**Why can't I export the whole database with the Salesforce filter?**
+Because exporting the whole database doesn't apply that filter. Select the rows you need on the page and export those.
 
 **Can I refund a Pix or a boleto?**
 A Pix charged through **Pagar.me v5**, yes: the refund is first recorded as requested and the transaction changes to **Reembolsado** when the gateway confirms it. If a payment's gateway doesn't allow refunding it from AFRUS, you will see *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* and you'll have to do it directly at the gateway.

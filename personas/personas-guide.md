@@ -196,8 +196,8 @@ La pestaña **Contacto** reúne los datos de la persona. Además de los datos de
 - **En Información Básica:** **Tratamiento** (**Sr.**, **Sra.** o **Sres.**) y **Género** (**Masculino** o **Femenino**). Se eligen con "Editar".
 - **En Más información:** **Empresa** y **Sitio web** (con "-" si están vacíos) y **Estado del lead**, que muestra el estado de la persona en color. Pasa el ratón por encima para ver qué significa (ver "Datos y estados").
 - **Métodos de pago:** cada tarjeta guardada de la persona aparece como un panel con el logo y el nombre de la marca y los últimos 4 dígitos. Ábrelo para ver **Número de tarjeta**, **Fecha de vencimiento** y **Pasarela de pago**. Si la marca no se reconoce, verás **No especificado**. Solo aparecen las tarjetas que la pasarela tiene guardadas y que se pueden volver a usar; si no hay ninguna, verás *"No hay métodos de pago registrados"*.
-<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-01 — pestaña Contacto con Información Básica (Tratamiento, Género) y Más información (Empresa, Sitio web, Estado del lead con su explicación al pasar el ratón) -->
-<!-- captura pendiente: que-datos-ves-en-la-pestana-contacto-02 — tarjeta Métodos de pago con un panel abierto (Número de tarjeta, Fecha de vencimiento, Pasarela de pago) -->
+![Pestaña Contacto con Tratamiento y Género en Información Básica y la explicación del Estado del lead al pasar el ratón](img/que-datos-ves-en-la-pestana-contacto-01.webp)
+![Tarjeta Métodos de pago con un panel abierto: Número de tarjeta, Fecha de vencimiento y Pasarela de pago](img/que-datos-ves-en-la-pestana-contacto-02.webp)
 
 Si tu organización tiene Compliance, verás la tarjeta **Compliance** en la cabecera del perfil y, en esta pestaña, la tarjeta **Verificación del donante** con el botón "Verificar donante" (ver [Cómo verificar a una persona desde su perfil](../follow-up/compliance-guide.md#cómo-verificar-a-una-persona-desde-su-perfil)).
 

@@ -38,7 +38,7 @@ Cada e-mail é criado separadamente em cada idioma: **Portugués** (Português),
 ## Como criar os e-mails de serviço
 
 1. **Abra a tela.** Vá em **Configuración > Organización > Correos de servicio** (Organização > E-mails de serviço). No menu, ela aparece com a descrição *"Crie os e-mails que os doadores recebem sobre a doação recorrente"*.
-   <!-- captura pendiente: como-disenar-los-correos-de-servicio-01 — pantalla Correos de servicio con los selectores Correo e Idioma, el estado del correo y el panel Variables -->
+   ![Tela Correos de servicio com os seletores Correo e Idioma, o status do e-mail e o painel Variables](img/como-disenar-los-correos-de-servicio-01.webp)
 
 2. **Escolha o e-mail e o idioma.** Em **Correo** (E-mail), escolha **Enlace para actualizar la tarjeta** (Link para atualizar o cartão) ou **Confirmación de tarjeta actualizada** (Confirmação de cartão atualizado). Em **Idioma**, escolha o idioma que vai criar. Abaixo, você verá se os doadores recebem *"o texto da Afrus"* ou *"o seu design"* para esse e-mail.
 

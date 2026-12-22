@@ -114,9 +114,8 @@ Y dos formas de fijar la meta, en **Tipo de meta**:
 
 **Cómo configurarlo:**
 
-1. **Abre el configurador.** En **Fundraising > Campañas**, abre el menú de tres puntos de la fila y elige **Componente donantes**.
+1. **Abre el configurador.** En **Fundraising > Campañas**, abre el menú de tres puntos de la fila y elige **Componente donantes**. Se abre la pantalla **Componente Fundraisers**.
    ![Configurador del Componente donantes con el título, la tipografía, el color y la vista previa](img/que-es-el-componente-donantes-01.webp)
-   <!-- captura desactualizada: la pantalla ahora está traducida (tema Claro/Oscuro en lugar de Light/Dark) -->
 2. **Personalízalo.** En **Configuración**, ajusta **Título**, **Tipografía**, **Color primario**, el tema **Claro** u **Oscuro** y el interruptor **Activo** / **Inactivo**. La vista previa usa nombres de ejemplo, no tus donantes reales.
 3. **Guarda.** Pulsa "Guardar" (o "Actualizar" si ya existía). Verás *"Configuración guardada exitosamente"* (o *"Configuración actualizada exitosamente"*). Si ves *"Error al guardar la configuración. Intenta nuevamente."*, vuelve a pulsar el botón.
 4. **Copia el código.** Pulsa "Copiar código de inserción" y pégalo en tu web.
@@ -165,9 +164,9 @@ Al terminar, el costo aparece en **Lista de costos** (columnas **Fecha**, **Valo
 **Parte 1 — Revisar tus costos**
 
 1. **Abre la sección.** Entra a **Fundraising > Costos**. Verás el título **Costos**, dos tarjetas de totales y la tabla **Lista de costos**.
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01 — pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la tabla Lista de costos -->
+   ![Pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la lista de costos](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01.webp)
 2. **Elige el periodo.** Usa la barra de fechas: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** o **PERSONALIZADO**. Por defecto está en **ALL**, que muestra todos los costos sin límite de fecha.
-3. **Filtra la lista.** Usa los filtros **Campaña**, **Widget** y **Tipo** (los dos primeros tienen buscador). Pulsa "Reset" para quitar los filtros. Así encuentras rápido cuánto gastaste en una campaña, un widget o un tipo de costo.
+3. **Filtra la lista.** Usa los filtros **Campaña**, **Widget** y **Tipo** (los dos primeros tienen buscador). Pulsa "Restablecer" para quitar los filtros. Así encuentras rápido cuánto gastaste en una campaña, un widget o un tipo de costo.
 4. **Lee los totales.** Las tarjetas se recalculan con el periodo y los filtros que elegiste, siempre en la moneda de tu organización:
    - **Total:** la suma de los costos del periodo y los filtros.
    - **Gasto promedio por campaña:** el total dividido entre las campañas que tienen costos en esos filtros.
@@ -178,7 +177,7 @@ Al terminar, el costo aparece en **Lista de costos** (columnas **Fecha**, **Valo
 **Parte 2 — Agregar, editar o eliminar un costo**
 
 6. **Pulsa "Agregar costo".**
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06 — formulario de nuevo costo con el campo Campaña al inicio -->
+   ![Formulario Agregar costo con el campo Campaña al inicio](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06.webp)
 7. **Elige la campaña.** En **Campaña** (obligatorio), selecciona la campaña del costo. Al elegirla, el campo **Widget** muestra solo los widgets de esa campaña; si cambias de campaña y el widget elegido no le pertenece, se borra.
 8. **Completa los datos.** Son los mismos que en la pestaña **Costos** de la campaña: **Costo** (mayor que 0), **Tipo** (**Publicidad (working media)** o **Costos de apoyo y producción**), **Fecha de gasto**, **Widget** (opcional) y **Nota** (opcional).
 9. **Pulsa "Agregar"** (o "Guardar" si estás editando). Si no se puede guardar, el formulario queda abierto con lo que escribiste y verás *"No se pudo guardar el costo"* o el motivo.

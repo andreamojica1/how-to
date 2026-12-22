@@ -225,7 +225,7 @@ Relacionados: que-es-una-campana, como-usar-el-centro-de-costos-de-una-campana, 
 <ol>
 <li><strong>Abre la sección.</strong> Entra a <strong>Fundraising &gt; Costos</strong>.</li>
 <li><strong>Elige el periodo.</strong> Usa la barra de fechas (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> o <strong>PERSONALIZADO</strong>). Por defecto está en <strong>ALL</strong>: todos los costos.</li>
-<li><strong>Filtra la lista</strong> por <strong>Campaña</strong>, <strong>Widget</strong> o <strong>Tipo</strong>. "Reset" quita los filtros.</li>
+<li><strong>Filtra la lista</strong> por <strong>Campaña</strong>, <strong>Widget</strong> o <strong>Tipo</strong>. "Restablecer" quita los filtros.</li>
 <li><strong>Lee los totales.</strong> <strong>Total</strong> suma los costos del periodo y los filtros; <strong>Gasto promedio por campaña</strong> divide ese total entre las campañas que tienen costos. Siempre en la moneda de tu organización.</li>
 <li><strong>Revisa el detalle</strong> en <strong>Lista de costos</strong>: <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong>, <strong>Tipo</strong>, <strong>Fecha</strong> y <strong>Nota</strong>. Pulsa la campaña para abrir su detalle, o el widget para abrir su dashboard.</li>
 <li><strong>Agrega un costo.</strong> Pulsa "Agregar costo", elige la <strong>Campaña</strong> y completa <strong>Costo</strong> (mayor que 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong>, <strong>Widget</strong> (opcional, solo de esa campaña) y <strong>Nota</strong> (opcional). Pulsa "Agregar".</li>
@@ -532,7 +532,7 @@ Relacionados: what-is-a-campaign, how-to-use-the-campaign-cost-center, how-to-us
 <ol>
 <li><strong>Open the section.</strong> Go to <strong>Fundraising &gt; Costos</strong>.</li>
 <li><strong>Choose the period.</strong> Use the date bar (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> or <strong>PERSONALIZADO</strong> — Custom). By default it is set to <strong>ALL</strong>: every cost.</li>
-<li><strong>Filter the list</strong> by <strong>Campaña</strong> (Campaign), <strong>Widget</strong> or <strong>Tipo</strong> (Type). "Reset" clears the filters.</li>
+<li><strong>Filter the list</strong> by <strong>Campaña</strong> (Campaign), <strong>Widget</strong> or <strong>Tipo</strong> (Type). "Restablecer" (Reset) clears the filters.</li>
 <li><strong>Read the totals.</strong> <strong>Total</strong> adds up the costs in the period and filters; <strong>Gasto promedio por campaña</strong> (Average spend per campaign) divides that total by the campaigns that have costs. Always in your organization's currency.</li>
 <li><strong>Check the detail</strong> in <strong>Lista de costos</strong> (Cost list): <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong> (Value), <strong>Tipo</strong>, <strong>Fecha</strong> (Date) and <strong>Nota</strong> (Note). Click the campaign to open its detail, or the widget to open its dashboard.</li>
 <li><strong>Add a cost.</strong> Click "Agregar costo" (Add cost), choose the <strong>Campaña</strong> and fill in <strong>Costo</strong> (Cost, greater than 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong> (Expense date), <strong>Widget</strong> (optional, only from that campaign) and <strong>Nota</strong> (optional). Click "Agregar" (Add).</li>
@@ -839,7 +839,7 @@ Relacionados: o-que-e-uma-campanha, como-usar-o-centro-de-custos-da-campanha, co
 <ol>
 <li><strong>Abra a seção.</strong> Entre em <strong>Fundraising &gt; Costos</strong>.</li>
 <li><strong>Escolha o período.</strong> Use a barra de datas (<strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> ou <strong>PERSONALIZADO</strong>). Por padrão fica em <strong>ALL</strong>: todos os custos.</li>
-<li><strong>Filtre a lista</strong> por <strong>Campaña</strong> (Campanha), <strong>Widget</strong> ou <strong>Tipo</strong>. "Reset" limpa os filtros.</li>
+<li><strong>Filtre a lista</strong> por <strong>Campaña</strong> (Campanha), <strong>Widget</strong> ou <strong>Tipo</strong>. "Restablecer" (Redefinir) limpa os filtros.</li>
 <li><strong>Leia os totais.</strong> <strong>Total</strong> soma os custos do período e dos filtros; <strong>Gasto promedio por campaña</strong> (Gasto médio por campanha) divide esse total pelas campanhas que têm custos. Sempre na moeda da sua organização.</li>
 <li><strong>Confira o detalhe</strong> em <strong>Lista de costos</strong> (Lista de custos): <strong>Campaña</strong>, <strong>Widget</strong>, <strong>Valor</strong>, <strong>Tipo</strong>, <strong>Fecha</strong> (Data) e <strong>Nota</strong>. Clique na campanha para abrir o detalhe dela, ou no widget para abrir o dashboard dele.</li>
 <li><strong>Adicione um custo.</strong> Clique em "Agregar costo" (Adicionar custo), escolha a <strong>Campaña</strong> e preencha <strong>Costo</strong> (Custo, maior que 0), <strong>Tipo</strong>, <strong>Fecha de gasto</strong> (Data do gasto), <strong>Widget</strong> (opcional, só dessa campanha) e <strong>Nota</strong> (opcional). Clique em "Agregar" (Adicionar).</li>

@@ -53,6 +53,7 @@ Relacionados: que-son-las-transacciones, como-reembolsar-una-donacion, como-desc
 <li><strong>Limpiar el fraude.</strong> Marca pagos fraudulentos para sacarlos de la lista y de tu base.</li>
 <li><strong>Exportar a Excel.</strong> Descarga las transacciones que elijas o todas las que coinciden con tus filtros.</li>
 <li><strong>Agradecer con IA.</strong> Envía al donante un correo de agradecimiento redactado con IA.</li>
+<li><strong>Mantener Salesforce al día.</strong> Revisa en la columna <strong>Salesforce</strong> qué transacciones llegaron y cuáles fallaron, y reenvía las que no llegaron, si tu organización tiene esa integración.</li>
 </ul>
 === FIN ===
 ```
@@ -184,6 +185,7 @@ Relacionados: que-son-las-transacciones, como-filtrar-un-grupo-de-transacciones,
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿En qué formato llega?</strong> Siempre en Excel (.xlsx), aunque elijas CSV.</p>
 <p><strong>¿Se aplica el filtro CYC?</strong> No al exportar toda la base. Si lo necesitas, filtra con CYC en pantalla y marca las filas una por una.</p>
+<p><strong>¿Puedo exportar toda la base con el filtro Salesforce?</strong> No. Con ese filtro activo, <strong>Exportar</strong> queda desactivada para toda la base: selecciona las filas de la página que necesitas y exporta esas.</p>
 <p><strong>¿Cuánto tiempo está disponible el archivo?</strong> Hasta 7 días después de generado.</p>
 === FIN ===
 ```
@@ -194,7 +196,7 @@ Idioma: es
 Título: Cómo filtrar un grupo de transacciones
 Slug: como-filtrar-un-grupo-de-transacciones
 Categoría: Transacciones
-Resumen: Aprende a filtrar transacciones por fecha, tipo, estado, pasarela, monto, campaña, widget y más.
+Resumen: Aprende a filtrar transacciones por fecha, tipo, estado, pasarela, monto, campaña, widget, Salesforce y más.
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
@@ -204,14 +206,15 @@ Relacionados: que-son-las-transacciones, como-descargar-un-grupo-de-transaccione
 <ol>
 <li><strong>Elige el periodo.</strong> En la barra de fechas, pulsa <strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> o <strong>PERSONALIZADO</strong>. Se aplica sobre la <strong>Fecha inicial</strong>, en tu zona horaria.</li>
 <li><strong>Busca (opcional).</strong> Usa <strong>Buscar por</strong> con nombre, documento, correo, teléfono o ID de transacción.</li>
-<li><strong>Aplica filtros.</strong> En la fila con el icono de embudo: <strong>Tipo</strong>, <strong>Tipo de origen</strong>, <strong>Estados</strong>, <strong>Pasarela de pago</strong>, <strong>Metodo de pago</strong>, <strong>Valor</strong>, <strong>Campaña</strong>, <strong>Widgets</strong>, <strong>CYC</strong> y <strong>Captador</strong> (incluye <strong>Sin captador</strong>; solo aparece si tu organización tiene captadores en su lista).</li>
-<li><strong>Limpia cuando quieras.</strong> "Reset" quita todos los filtros.</li>
+<li><strong>Aplica filtros.</strong> En la fila con el icono de embudo: <strong>Tipo</strong>, <strong>Tipo de origen</strong>, <strong>Estados</strong>, <strong>Pasarela de pago</strong>, <strong>Metodo de pago</strong>, <strong>Valor</strong>, <strong>Campaña</strong>, <strong>Widgets</strong>, <strong>CYC</strong>, <strong>Captador</strong> (incluye <strong>Sin captador</strong>; solo aparece si tu organización tiene captadores en su lista) y <strong>Salesforce</strong> (<strong>Éxito</strong> / <strong>Error</strong>; solo aparece si tu organización envía sus donaciones a Salesforce).</li>
+<li><strong>Limpia cuando quieras.</strong> "Reset" quita todos los filtros. Para quitar uno solo, ábrelo y pulsa "Restablecer".</li>
 </ol>
-<p>La tabla y los totales se recalculan, y puedes compartir el enlace de la página con los mismos filtros.</p>
+<p>La tabla y los totales se recalculan, y puedes compartir el enlace de la página con los mismos filtros: al abrirlo, la lista se muestra ya filtrada.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Puedo ver únicas y cargos a la vez?</strong> Sí, dejando <strong>Tipo</strong> sin seleccionar. Si marcas ambos, solo se muestran las únicas.</p>
 <p><strong>¿En qué moneda compara Valor?</strong> En la moneda de tu organización, con el monto convertido.</p>
 <p><strong>¿Cómo llego a las columnas de la derecha?</strong> Usa la barra de desplazamiento horizontal de arriba de la tabla: se mueve junto con la de abajo.</p>
+<p><strong>¿Qué significa la columna Salesforce?</strong> Indica qué pasó la última vez que AFRUS envió la transacción a Salesforce: <strong>Éxito</strong> (llegó), <strong>Error</strong> (el último envío falló y puedes reenviarla) o <strong>-</strong> (aún no se ha enviado). La columna y el filtro solo aparecen si tu organización tiene la integración con Salesforce para donaciones.</p>
 === FIN ===
 ```
 
@@ -334,9 +337,9 @@ Resumen: Aprende a reenviar a Salesforce una donación que no llegó y a entende
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: que-son-las-transacciones, como-saber-la-razon-del-fallo-de-una-transaccion, como-reembolsar-una-donacion
+Relacionados: que-son-las-transacciones, como-saber-la-razon-del-fallo-de-una-transaccion, como-reembolsar-una-donacion, como-filtrar-un-grupo-de-transacciones
 --- CUERPO (HTML) ---
-<p>Úsalo cuando una donación no llegó a Salesforce, por ejemplo porque la integración tuvo un problema de credenciales que ya resolviste.</p>
+<p>Úsalo cuando una donación no llegó a Salesforce, por ejemplo porque la integración tuvo un problema de credenciales que ya resolviste. Para encontrar las que fallaron, filtra la lista con <strong>Salesforce</strong> &gt; <strong>Error</strong>: la columna <strong>Salesforce</strong> muestra <strong>Error</strong> en cada una.</p>
 <h2>Antes de empezar</h2>
 <ul>
 <li>Tu organización debe tener la integración con Salesforce configurada para donaciones.</li>
@@ -410,6 +413,7 @@ Relacionados: what-are-transactions, how-to-refund-a-donation, how-to-download-a
 <li><strong>Clean up fraud.</strong> Mark fraudulent payments to remove them from the list and your database.</li>
 <li><strong>Export to Excel.</strong> Download the transactions you choose or all those matching your filters.</li>
 <li><strong>Say thank you with AI.</strong> Send the donor a thank-you email written with AI.</li>
+<li><strong>Keep Salesforce up to date.</strong> See in the <strong>Salesforce</strong> column which transactions reached Salesforce and which failed, and resend the ones that didn't arrive, if your organization has that integration.</li>
 </ul>
 === FIN ===
 ```
@@ -545,6 +549,7 @@ Relacionados: what-are-transactions, how-to-filter-a-group-of-transactions, diff
 <h2>Frequently asked questions</h2>
 <p><strong>What format is it?</strong> Always Excel (.xlsx), even if you choose CSV.</p>
 <p><strong>Is the CYC filter applied?</strong> Not when exporting the whole database. If you need it, filter by CYC on screen and tick the rows one by one.</p>
+<p><strong>Can I export the whole database with the Salesforce filter?</strong> No. With that filter active, <strong>Exportar</strong> (Export) is disabled for the whole database: select the rows you need on the page and export those.</p>
 <p><strong>How long is the file available?</strong> Up to 7 days after it is generated.</p>
 === FIN ===
 ```
@@ -555,7 +560,7 @@ Idioma: en
 Título: How to filter a group of transactions
 Slug: how-to-filter-a-group-of-transactions
 Categoría: Transacciones
-Resumen: Learn how to filter transactions by date, type, status, gateway, amount, campaign, widget and more.
+Resumen: Learn how to filter transactions by date, type, status, gateway, amount, campaign, widget, Salesforce and more.
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
@@ -566,14 +571,15 @@ Relacionados: what-are-transactions, how-to-download-a-group-of-transactions, di
 <ol>
 <li><strong>Choose the period.</strong> In the date bar, click <strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> or <strong>PERSONALIZADO</strong> (custom). It applies to the <strong>Fecha inicial</strong> (Start date), in your time zone.</li>
 <li><strong>Search (optional).</strong> Use <strong>Buscar por</strong> (Search by) with name, ID document, email, phone or transaction ID.</li>
-<li><strong>Apply filters.</strong> In the funnel row: <strong>Tipo</strong> (Type), <strong>Tipo de origen</strong> (Source type), <strong>Estados</strong> (Statuses), <strong>Pasarela de pago</strong> (Gateway), <strong>Metodo de pago</strong> (Payment method), <strong>Valor</strong> (Amount), <strong>Campaña</strong> (Campaign), <strong>Widgets</strong>, <strong>CYC</strong> and <strong>Captador</strong> (Fundraiser; includes <strong>Sin captador</strong> — No fundraiser; it only appears if your organization has fundraisers on its list).</li>
-<li><strong>Clear whenever you want.</strong> "Reset" removes all filters.</li>
+<li><strong>Apply filters.</strong> In the funnel row: <strong>Tipo</strong> (Type), <strong>Tipo de origen</strong> (Source type), <strong>Estados</strong> (Statuses), <strong>Pasarela de pago</strong> (Gateway), <strong>Metodo de pago</strong> (Payment method), <strong>Valor</strong> (Amount), <strong>Campaña</strong> (Campaign), <strong>Widgets</strong>, <strong>CYC</strong>, <strong>Captador</strong> (Fundraiser; includes <strong>Sin captador</strong> — No fundraiser; it only appears if your organization has fundraisers on its list) and <strong>Salesforce</strong> (<strong>Éxito</strong> — Success / <strong>Error</strong>; it only appears if your organization sends its donations to Salesforce).</li>
+<li><strong>Clear whenever you want.</strong> "Reset" removes all filters. To remove just one, open it and click "Restablecer" (Reset).</li>
 </ol>
-<p>The table and totals are recalculated, and you can share the page link with the same filters.</p>
+<p>The table and totals are recalculated, and you can share the page link with the same filters: when it is opened, the list is already filtered.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Can I see one-time donations and charges together?</strong> Yes, by leaving <strong>Tipo</strong> empty. If you tick both, only one-time donations are shown.</p>
 <p><strong>Which currency does Valor compare?</strong> Your organization's currency, using the converted amount.</p>
 <p><strong>How do I reach the columns on the right?</strong> Use the horizontal scroll bar at the top of the table: it moves together with the bottom one.</p>
+<p><strong>What does the Salesforce column mean?</strong> It shows what happened the last time AFRUS sent the transaction to Salesforce: <strong>Éxito</strong> (Success: it arrived), <strong>Error</strong> (the last send failed and you can resend it) or <strong>-</strong> (not sent yet). The column and filter only appear if your organization has the Salesforce integration for donations.</p>
 === FIN ===
 ```
 
@@ -699,10 +705,10 @@ Resumen: Learn how to resend to Salesforce a donation that didn't reach it and h
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-are-transactions, how-to-find-out-why-a-transaction-failed, how-to-refund-a-donation
+Relacionados: what-are-transactions, how-to-find-out-why-a-transaction-failed, how-to-refund-a-donation, how-to-filter-a-group-of-transactions
 --- CUERPO (HTML) ---
 <p><em>Labels are shown as they appear in the Spanish version of the console.</em></p>
-<p>Use it when a donation didn't reach Salesforce, for example because the integration had a credentials problem that you've already fixed.</p>
+<p>Use it when a donation didn't reach Salesforce, for example because the integration had a credentials problem that you've already fixed. To find the ones that failed, filter the list with <strong>Salesforce</strong> &gt; <strong>Error</strong>: the <strong>Salesforce</strong> column shows <strong>Error</strong> on each of them.</p>
 <h2>Before you start</h2>
 <ul>
 <li>Your organization must have the Salesforce integration configured for donations.</li>
@@ -776,6 +782,7 @@ Relacionados: o-que-sao-as-transacoes, como-reembolsar-uma-doacao, como-baixar-u
 <li><strong>Limpar fraudes.</strong> Marque pagamentos fraudulentos para tirá-los da lista e da sua base.</li>
 <li><strong>Exportar para Excel.</strong> Baixe as transações que escolher ou todas as que correspondem aos seus filtros.</li>
 <li><strong>Agradecer com IA.</strong> Envie ao doador um e-mail de agradecimento escrito com IA.</li>
+<li><strong>Manter o Salesforce em dia.</strong> Veja na coluna <strong>Salesforce</strong> quais transações chegaram ao Salesforce e quais falharam, e reenvie as que não chegaram, se sua organização tem essa integração.</li>
 </ul>
 === FIN ===
 ```
@@ -911,6 +918,7 @@ Relacionados: o-que-sao-as-transacoes, como-filtrar-um-grupo-de-transacoes, dife
 <h2>Perguntas frequentes</h2>
 <p><strong>Em que formato chega?</strong> Sempre em Excel (.xlsx), mesmo que você escolha CSV.</p>
 <p><strong>O filtro CYC é aplicado?</strong> Não ao exportar a base inteira. Se precisar dele, filtre por CYC na tela e marque as linhas uma a uma.</p>
+<p><strong>Posso exportar a base inteira com o filtro Salesforce?</strong> Não. Com esse filtro ativo, <strong>Exportar</strong> fica desativada para a base inteira: selecione as linhas da página que precisa e exporte essas.</p>
 <p><strong>Por quanto tempo o arquivo fica disponível?</strong> Até 7 dias depois de gerado.</p>
 === FIN ===
 ```
@@ -921,7 +929,7 @@ Idioma: pt-BR
 Título: Como filtrar um grupo de transações
 Slug: como-filtrar-um-grupo-de-transacoes
 Categoría: Transacciones
-Resumen: Aprenda a filtrar transações por data, tipo, status, gateway, valor, campanha, widget e mais.
+Resumen: Aprenda a filtrar transações por data, tipo, status, gateway, valor, campanha, widget, Salesforce e mais.
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
@@ -932,14 +940,15 @@ Relacionados: o-que-sao-as-transacoes, como-baixar-um-grupo-de-transacoes, difer
 <ol>
 <li><strong>Escolha o período.</strong> Na barra de datas, clique em <strong>1W</strong>, <strong>4W</strong>, <strong>1Y</strong>, <strong>MTD</strong>, <strong>QTD</strong>, <strong>YTD</strong>, <strong>ALL</strong> ou <strong>PERSONALIZADO</strong>. Ele se aplica à <strong>Fecha inicial</strong> (Data inicial), no seu fuso horário.</li>
 <li><strong>Busque (opcional).</strong> Use <strong>Buscar por</strong> com nome, documento, e-mail, telefone ou ID da transação.</li>
-<li><strong>Aplique filtros.</strong> Na linha do funil: <strong>Tipo</strong>, <strong>Tipo de origen</strong> (Tipo de origem), <strong>Estados</strong> (Status), <strong>Pasarela de pago</strong> (Gateway), <strong>Metodo de pago</strong> (Método de pagamento), <strong>Valor</strong>, <strong>Campaña</strong> (Campanha), <strong>Widgets</strong>, <strong>CYC</strong> e <strong>Captador</strong> (inclui <strong>Sin captador</strong> — Sem captador; só aparece se sua organização tem captadores na lista).</li>
-<li><strong>Limpe quando quiser.</strong> "Reset" remove todos os filtros.</li>
+<li><strong>Aplique filtros.</strong> Na linha do funil: <strong>Tipo</strong>, <strong>Tipo de origen</strong> (Tipo de origem), <strong>Estados</strong> (Status), <strong>Pasarela de pago</strong> (Gateway), <strong>Metodo de pago</strong> (Método de pagamento), <strong>Valor</strong>, <strong>Campaña</strong> (Campanha), <strong>Widgets</strong>, <strong>CYC</strong>, <strong>Captador</strong> (inclui <strong>Sin captador</strong> — Sem captador; só aparece se sua organização tem captadores na lista) e <strong>Salesforce</strong> (<strong>Éxito</strong> — Sucesso / <strong>Error</strong> — Erro; só aparece se sua organização envia as doações ao Salesforce).</li>
+<li><strong>Limpe quando quiser.</strong> "Reset" remove todos os filtros. Para remover só um, abra-o e clique em "Restablecer" (Redefinir).</li>
 </ol>
-<p>A tabela e os totais são recalculados, e você pode compartilhar o link da página com os mesmos filtros.</p>
+<p>A tabela e os totais são recalculados, e você pode compartilhar o link da página com os mesmos filtros: ao abri-lo, a lista já aparece filtrada.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Posso ver únicas e cobranças juntas?</strong> Sim, deixando <strong>Tipo</strong> vazio. Se marcar as duas, só as únicas aparecem.</p>
 <p><strong>Em que moeda o Valor compara?</strong> Na moeda da sua organização, com o valor convertido.</p>
 <p><strong>Como chego às colunas da direita?</strong> Use a barra de rolagem horizontal de cima da tabela: ela se move junto com a de baixo.</p>
+<p><strong>O que significa a coluna Salesforce?</strong> Indica o que aconteceu na última vez que a AFRUS enviou a transação ao Salesforce: <strong>Éxito</strong> (Sucesso: chegou), <strong>Error</strong> (Erro: o último envio falhou e você pode reenviá-la) ou <strong>-</strong> (ainda não foi enviada). A coluna e o filtro só aparecem se sua organização tem a integração com o Salesforce para doações.</p>
 === FIN ===
 ```
 
@@ -1065,10 +1074,10 @@ Resumen: Aprenda a reenviar ao Salesforce uma doação que não chegou e a enten
 Tiempo de lectura: 2 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: o-que-sao-as-transacoes, como-saber-o-motivo-da-falha-de-uma-transacao, como-reembolsar-uma-doacao
+Relacionados: o-que-sao-as-transacoes, como-saber-o-motivo-da-falha-de-uma-transacao, como-reembolsar-uma-doacao, como-filtrar-um-grupo-de-transacoes
 --- CUERPO (HTML) ---
 <p><em>Os nomes de tela aparecem como na versão em espanhol do console.</em></p>
-<p>Use quando uma doação não chegou ao Salesforce, por exemplo porque a integração teve um problema de credenciais que você já resolveu.</p>
+<p>Use quando uma doação não chegou ao Salesforce, por exemplo porque a integração teve um problema de credenciais que você já resolveu. Para encontrar as que falharam, filtre a lista com <strong>Salesforce</strong> &gt; <strong>Error</strong> (Erro): a coluna <strong>Salesforce</strong> mostra <strong>Error</strong> em cada uma.</p>
 <h2>Antes de começar</h2>
 <ul>
 <li>Sua organização precisa ter a integração com o Salesforce configurada para doações.</li>

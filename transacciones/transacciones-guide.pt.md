@@ -21,7 +21,7 @@ As assinaturas em si (o compromisso de doar todo mês) não ficam aqui: elas apa
 - **Limpar fraudes.** Marque pagamentos fraudulentos para tirá-los da lista e da sua base.
 - **Exportar para Excel.** Baixe um grupo de transações: as que você escolher ou todas as que correspondem aos seus filtros.
 - **Agradecer com IA.** Envie ao doador um e-mail de agradecimento escrito com IA.
-- **Manter o Salesforce em dia.** Reenvie ao Salesforce uma transação que não chegou, se sua organização tem essa integração.
+- **Manter o Salesforce em dia.** Veja na coluna **Salesforce** quais transações chegaram ao Salesforce e quais falharam, e reenvie as que não chegaram, se sua organização tem essa integração.
 
 ## Antes de começar
 
@@ -103,7 +103,7 @@ Algumas transações ficam em **Pendiente de confirmación** (Pendente de confir
 
 1. **Encontre a transação.** Em **Transacciones**, procure as que estão com o status **Pendiente de confirmación**. Você pode usar o filtro **Estados** (Status).
 2. **Escolha a ação.** Abra o menu de três pontos no início da linha e escolha **Confirmar transacción** (Confirmar transação) ou **Rechazar transacción** (Rejeitar transação). As mesmas opções ficam no detalhe da transação.
-<!-- captura pendiente: como-confirmar-o-rechazar-una-transaccion-pendiente-01 — menú de tres puntos de una transacción Pendiente de confirmación con Confirmar transacción y Rechazar transacción -->
+![Menu de três pontos de uma transação Pendente de confirmação com Confirmar transação e Rejeitar transação](img/como-confirmar-o-rechazar-una-transaccion-pendiente-01.webp)
 3. **Confirme.** A janela mostra o ID da transação (*"Estás a punto de confirmar la transacción con ID…"* — Você está prestes a confirmar a transação com o ID…). Confira se é a correta e aceite.
 
 Ao terminar, você verá *"Transacción confirmada con éxito."* (Transação confirmada com sucesso) ou *"Transacción rechazada con éxito."* (Transação rejeitada com sucesso).
@@ -179,6 +179,8 @@ Você terá um arquivo Excel. Se selecionou linhas avulsas, ele traz exatamente 
 
 > **Importante:** o arquivo é sempre gerado em Excel (.xlsx), mesmo que você escolha CSV. Além disso, o filtro **CYC** não é aplicado na exportação com "base inteira": se precisar dele, filtre por **CYC** na tela e marque as linhas uma a uma, porque assim são exportadas exatamente as que você escolher.
 
+> **Importante:** com o filtro **Salesforce** ativo, você não pode exportar a base inteira: se clicar em "Seleccionar las N transacciones de la base.", **Exportar** fica desativada e você verá *"Exportar toda la base no aplica el filtro de Salesforce. Selecciona las transacciones en la página para exportarlas."* (exportar a base inteira não aplica o filtro do Salesforce; selecione as transações na página para exportá-las). Marque as linhas da página que quer e exporte essas.
+
 > **Importante:** os arquivos podem ser baixados por até 7 dias depois de gerados.
 
 ## Como filtrar um grupo de transações
@@ -194,10 +196,24 @@ Você terá um arquivo Excel. Se selecionou linhas avulsas, ele traz exatamente 
    - **Campaña** (Campanha), **Widgets**
    - **CYC**: Con CYC / Sin CYC, para ver doações em que o doador cobriu o custo
    - **Captador**, para ver as doações de um captador F2F ou as que não têm captador (**Sin captador** — Sem captador). Este filtro só aparece se sua organização tem captadores na lista. Os captadores inativos aparecem com "(Inactivo)".
+   - **Salesforce**: **Éxito** (Sucesso) / **Error** (Erro), para ver as transações que chegaram ao Salesforce ou as que falharam ao ser enviadas. Este filtro e a coluna **Salesforce** só aparecem se sua organização envia as doações ao Salesforce (veja "O que significa a coluna Salesforce").
    - **Verificação** (**Sem risco**, **A revisar**, **Com risco**, **Não verificado**), se a sua organização tem Compliance. A lista também mostra a coluna **Verificação** (veja [Onde ver o resultado em Transações](../follow-up/compliance-guide.pt.md#onde-ver-o-resultado-em-transações)).
-4. **Limpe quando quiser.** "Reset" remove todos os filtros.
+4. **Limpe quando quiser.** "Reset" remove todos os filtros. Para remover só um, abra-o e clique em "Restablecer" (Redefinir).
 
-A tabela e os totais são recalculados, e cada filtro ativo aparece como uma etiqueta (por exemplo, *Captador: …*). Os filtros ficam no endereço da página, então você pode copiar o link e compartilhar a mesma visão com sua equipe.
+A tabela e os totais são recalculados, e alguns filtros ativos aparecem como uma etiqueta (por exemplo, *Captador: …*). Os filtros ficam no endereço da página, então você pode copiar o link e compartilhar a mesma visão com sua equipe: ao abri-lo, a lista já aparece filtrada, inclusive com o filtro **Salesforce**.
+![Lista de Transacciones com a coluna Salesforce ao lado de Estado e o filtro Salesforce aberto com as opções Éxito e Error](img/como-filtrar-un-grupo-de-transacciones-02.webp)
+
+### O que significa a coluna Salesforce
+
+Se sua organização envia as doações ao Salesforce, a lista mostra a coluna **Salesforce** ao lado de **Estado** (Status). Ela indica o que aconteceu na última vez que a AFRUS enviou essa transação ao Salesforce:
+
+| Na coluna | O que significa |
+|---|---|
+| **Éxito** (Sucesso, em verde) | A transação chegou ao Salesforce |
+| **Error** (Erro, em vermelho) | O último envio ao Salesforce falhou. Você pode reenviá-la (veja "Como reenviar uma transação ao Salesforce") |
+| **-** | A transação ainda não foi enviada ao Salesforce |
+
+> **Importante:** a coluna e o filtro **Salesforce** só aparecem se sua organização tem a integração com o Salesforce para doações. Se não os vê, peça ajuda ao seu CSM.
 
 > **Importante:** se marcar ao mesmo tempo **Unicas** e **Cargos** em **Tipo**, só as doações únicas aparecem. Para ver as duas, deixe **Tipo** vazio.
 
@@ -214,15 +230,15 @@ A análise é gerada na primeira vez que você abre o detalhe e depois aparece c
 
 ## Como reenviar uma transação ao Salesforce
 
-Use quando uma doação não chegou ao Salesforce, por exemplo porque a integração teve um problema de credenciais que você já resolveu.
+Use quando uma doação não chegou ao Salesforce, por exemplo porque a integração teve um problema de credenciais que você já resolveu. Para encontrar as que falharam, filtre a lista com **Salesforce** > **Error** (Erro): a coluna **Salesforce** mostra **Error** em cada uma (veja "O que significa a coluna Salesforce").
 
 > **Importante:** o botão "Reenviar a Salesforce" (Reenviar ao Salesforce) só aparece se sua organização tem a integração com o Salesforce configurada para doações e seu usuário tem permissão para operações bancárias com transações. Se não o vê, peça ajuda a um administrador da sua organização ou ao seu CSM.
 
 1. **Abra o detalhe.** Em **Transacciones**, clique no **ID** da transação ou escolha **Detalles** (Detalhes) no menu de três pontos.
 2. **Clique em "Reenviar a Salesforce".** Ele fica na linha de botões de ações do detalhe, ao lado de "Reembolsar".
-<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-01 — detalle de una transacción con el botón Reenviar a Salesforce en la fila de acciones -->
+![Detalhe de uma transação com o botão Reenviar ao Salesforce na linha de ações](img/como-reenviar-una-transaccion-a-salesforce-01.webp)
 3. **Leia o aviso e confirme.** Em **¿Reenviar a Salesforce?** (Reenviar ao Salesforce?) você verá *"La transacción se enviará de nuevo a Salesforce. Si ya había llegado, se creará un segundo registro. ¿Deseas continuar?"* (A transação será enviada novamente ao Salesforce. Se ela já tiver chegado, será criado um segundo registro. Deseja continuar?). Clique em "Confirmar", ou em "Cancelar" se não tiver certeza.
-<!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-02 — diálogo de confirmación ¿Reenviar a Salesforce? -->
+![Diálogo de confirmação Reenviar ao Salesforce? com os botões Cancelar e Confirmar](img/como-reenviar-una-transaccion-a-salesforce-02.webp)
 4. **Confira o resultado.** Se deu certo, você verá **Enviada a Salesforce** (Enviada ao Salesforce) — *"Salesforce aceptó la transacción."* (O Salesforce aceitou a transação.) — e o número do registro criado (*"Registro en Salesforce: …"* — Registro no Salesforce). Se não, verá **No se pudo reenviar a Salesforce** (Não foi possível reenviar ao Salesforce) com o motivo e, quando o Salesforce responde, o código de erro e os campos que falharam (*"Campos: …"*).
 <!-- captura pendiente: como-reenviar-una-transaccion-a-salesforce-03 — resultado No se pudo reenviar a Salesforce con el código de error y los campos -->
 
@@ -287,6 +303,12 @@ Ela só aparece em transações **Exitoso** cujo gateway permite reembolsos pela
 
 **Onde vejo qual captador fez uma doação F2F?**
 Na coluna **Captador** da tabela de Transacciones. Use a barra de rolagem de cima da tabela para chegar até ela sem descer. A coluna e o filtro **Captador** só aparecem se sua organização tem captadores na lista. Mais detalhes no guia de Captadores (F2F).
+
+**Como vejo quais transações não chegaram ao Salesforce?**
+Na coluna **Salesforce** da lista: as que falharam mostram **Error** (Erro). Use o filtro **Salesforce** > **Error** para ver só essas e reenviá-las pelo detalhe. A coluna e o filtro só aparecem se sua organização tem a integração com o Salesforce para doações.
+
+**Por que não consigo exportar a base inteira com o filtro Salesforce?**
+Porque a exportação da base inteira não aplica esse filtro. Selecione as linhas da página que precisa e exporte essas.
 
 **Posso reembolsar um Pix ou um boleto?**
 Um Pix cobrado pela **Pagar.me v5**, sim: o reembolso fica primeiro como solicitado e a transação passa para **Reembolsado** quando o gateway confirma. Se o gateway de um pagamento não permite reembolsá-lo pela AFRUS, você verá *"Este método de pago no se puede reembolsar desde Afrus con esta pasarela."* e terá que fazer isso diretamente no gateway.

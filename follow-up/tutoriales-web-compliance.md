@@ -14,11 +14,11 @@ Resumen: Aprende qué es Compliance: la revisión manual de tus donantes en list
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-sirve-compliance, como-verificar-al-donante-de-una-transaccion, como-verificar-varias-transacciones-a-la-vez, como-verificar-a-una-persona-desde-su-perfil, como-revisar-la-lista-de-compliance, como-revisar-una-coincidencia-en-compliance, resultados-de-compliance
+Relacionados: para-que-sirve-compliance, como-verificar-al-donante-de-una-transaccion, como-verificar-varias-transacciones-a-la-vez, como-verificar-a-una-persona-desde-su-perfil, como-revisar-la-lista-de-compliance, como-revisar-una-coincidencia-en-compliance, como-marcar-todas-las-coincidencias-de-una-vez, como-registrar-una-verificacion-manual, resultados-de-compliance
 --- CUERPO (HTML) ---
 <p><strong>Compliance revisa a tus donantes en listas AML (antilavado de dinero): listas de sanciones internacionales, personas expuestas políticamente (PEP), listas de vigilancia y noticias negativas.</strong></p>
-<p>Para buscar a la persona, AFRUS usa su nombre (o la razón social, si es una empresa), su documento y su país, cuando los tiene. Cada revisión la lanza tu equipo a mano: desde una transacción, desde varias a la vez o desde el perfil de la persona. No es automática y cada revisión tiene su propio costo.</p>
-<p>Todas las revisiones quedan registradas en <strong>Follow up &gt; Compliance</strong>, con su resultado, quién la ejecutó y el historial de decisiones de tu equipo.</p>
+<p>Para buscar a la persona, AFRUS usa su nombre (o la razón social, si es una empresa), su documento y su país, cuando los tiene. Cada revisión la lanza tu equipo a mano: desde una transacción, desde varias a la vez, desde el perfil de la persona o como verificación manual, escribiendo los datos de alguien que no está vinculado a un donante. No es automática y cada revisión tiene su propio costo.</p>
+<p>Todas las revisiones quedan registradas en <strong>Follow up &gt; Compliance</strong>, con su resultado, quién la pidió y el historial de decisiones de tu equipo.</p>
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Está disponible para todas las organizaciones?</strong> No. Compliance está disponible solo para las organizaciones que tienen contratado el módulo. Si no lo ves en tu menú, pide la activación a tu CSM. Los usuarios con rol directorio nunca lo ven.</p>
 <p><strong>¿Es lo mismo que el Radar - monitor de fraude?</strong> No. El Radar muestra las transacciones marcadas como fraude; Compliance revisa a los donantes en listas AML.</p>
@@ -149,7 +149,7 @@ Relacionados: que-es-compliance, como-revisar-una-coincidencia-en-compliance, re
 --- CUERPO (HTML) ---
 <h2>Paso a paso</h2>
 <ol>
-<li><strong>Abre Compliance.</strong> Entra a <strong>Follow up &gt; Compliance</strong>: es el registro de cada revisión de donantes.</li>
+<li><strong>Abre Compliance.</strong> Entra a <strong>Follow up &gt; Compliance</strong>: es el registro de cada revisión de donantes. Desde ahí también puedes pulsar "Nueva verificación" para una verificación manual.</li>
 <li><strong>Elige las fechas.</strong> Por defecto ves el mes en curso.</li>
 <li><strong>Busca a una persona.</strong> Por nombre, documento, correo, teléfono o ID de lead. Una búsqueda mira todas las fechas.</li>
 <li><strong>Filtra por resultado.</strong> Usa <strong>Resultado</strong> (por ejemplo, <strong>Por revisar</strong>). "Restablecer" quita los filtros.</li>
@@ -178,7 +178,7 @@ Relacionados: que-es-compliance, resultados-de-compliance, como-revisar-la-lista
 <h2>Paso a paso</h2>
 <ol>
 <li><strong>Abre el detalle.</strong> Pulsa "Ver detalle" en la tarjeta de la transacción o de la persona, o en la lista de <strong>Follow up &gt; Compliance</strong>.</li>
-<li><strong>Comprueba los datos usados.</strong> En <strong>Datos enviados al proveedor</strong> ves <strong>Nombre completo</strong>, <strong>Documento</strong>, <strong>Nacionalidad</strong> y <strong>Tipo</strong>.</li>
+<li><strong>Comprueba los datos usados.</strong> En <strong>Datos enviados al proveedor</strong> ves <strong>Nombre completo</strong>, <strong>Documento</strong>, <strong>Nacionalidad</strong>, <strong>Fecha de nacimiento</strong> (o <strong>Fecha de constitución</strong>) y <strong>Tipo</strong>.</li>
 <li><strong>Filtra las pendientes.</strong> En <strong>Posibles coincidencias</strong>, elige <strong>Pendientes</strong>.</li>
 <li><strong>Compara cada coincidencia.</strong> Mira <strong>Coincidencia</strong>, <strong>Riesgo</strong>, las etiquetas <strong>PEP</strong>, <strong>Sanción</strong> o <strong>Noticias negativas</strong>, las <strong>Listas</strong> y pulsa "Ver fuente".</li>
 <li><strong>Decide.</strong> Pulsa "Marcar falso positivo" o "Confirmar coincidencia".</li>
@@ -188,6 +188,64 @@ Relacionados: que-es-compliance, resultados-de-compliance, como-revisar-la-lista
 <h2>Preguntas frecuentes</h2>
 <p><strong>¿Se puede deshacer?</strong> No desde la pantalla. Una coincidencia ya decidida no vuelve a mostrar los botones. Revisa la fuente y deja una nota antes de guardar.</p>
 <p><strong>¿Mi decisión vale para otras transacciones?</strong> Si ves el aviso de que la revisión se aplica a todas las transacciones de este donante verificadas con este resultado, sí.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo registrar una verificación manual en Compliance
+Slug: como-registrar-una-verificacion-manual
+Categoría: Follow up
+Resumen: Aprende a consultar a una persona en listas AML escribiendo sus datos, sin vincularla a un donante ni a una transacción.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: img/como-registrar-una-verificacion-manual-02.webp
+Relacionados: que-es-compliance, como-revisar-la-lista-de-compliance, como-revisar-una-coincidencia-en-compliance, resultados-de-compliance
+--- CUERPO (HTML) ---
+<p>La verificación manual sirve para consultar a una persona en las listas de sanciones, PEP y noticias escribiendo tú sus datos, sin vincularla a un donante ni a una transacción de AFRUS.</p>
+<h2>Antes de empezar</h2>
+<ul><li>Tu organización debe tener contratado el módulo Compliance. Si no lo ves, pide la activación a tu CSM.</li><li>Por ahora es solo para personas, no para empresas. Como toda revisión, tiene su propio costo.</li></ul>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre la ventana.</strong> En <strong>Follow up &gt; Compliance</strong>, pulsa "Nueva verificación".</li>
+<li><strong>Escribe el nombre.</strong> Completa <strong>Nombre completo</strong>, el único dato obligatorio (al menos 2 caracteres).</li>
+<li><strong>Agrega los datos que tengas.</strong> <strong>Fecha de nacimiento</strong>, <strong>Nacionalidad</strong> y <strong>Número de documento</strong> son opcionales, pero con ellos aparecen menos homónimos. La fecha no puede ser posterior a hoy.</li>
+<li><strong>Pulsa "Verificar".</strong> AFRUS lanza la consulta y abre el detalle, titulado <em>"Verificación AML · manual"</em>. Con "Cancelar" cierras sin consultar nada.</li>
+<li><strong>Espera el resultado.</strong> El detalle se actualiza solo. Si tarda, verás que la verificación sigue en curso y podrás mirar el resultado en Compliance en unos minutos.</li>
+<li><strong>Revisa las coincidencias</strong> si el resultado es <strong>Por revisar</strong>, igual que en cualquier otra revisión.</li>
+</ol>
+<p>En el detalle, <strong>Donante</strong> muestra el nombre que escribiste con la etiqueta <strong>Manual</strong>. En la lista, la fila lleva un ícono con el texto <em>"Verificación manual"</em>.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Qué hago si no se completa?</strong> No se puede reintentar: crea una nueva verificación manual con los mismos datos.</p>
+<p><strong>¿Se puede deshacer?</strong> No. Al pulsar "Verificar" la consulta se hace y queda registrada en Compliance.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: es
+Título: Cómo marcar todas las coincidencias de una vez en Compliance
+Slug: como-marcar-todas-las-coincidencias-de-una-vez
+Categoría: Follow up
+Resumen: Aprende a marcar como falso positivo o confirmar de una vez todas las coincidencias sin revisar de una verificación.
+Tiempo de lectura: 1 min
+Video: no
+Imagen de portada: img/como-marcar-todas-las-coincidencias-de-una-vez-01.webp
+Relacionados: que-es-compliance, como-revisar-una-coincidencia-en-compliance, resultados-de-compliance, como-revisar-la-lista-de-compliance
+--- CUERPO (HTML) ---
+<p>Cuando ya comparaste las coincidencias de una revisión y todas llevan a la misma decisión, puedes aplicarla a todas las que siguen sin revisar en un solo paso.</p>
+<h2>Paso a paso</h2>
+<ol>
+<li><strong>Abre el detalle.</strong> Pulsa "Ver detalle" en la tarjeta de la transacción o de la persona, o en <strong>Follow up &gt; Compliance</strong>.</li>
+<li><strong>Compara las coincidencias.</strong> Revisa cada una antes de decidir: decidir todas a la vez es más rápido, pero no reemplaza esa revisión.</li>
+<li><strong>Elige la decisión.</strong> Junto a <strong>Posibles coincidencias</strong>, pulsa "Marcar todas como falso positivo" o "Confirmar todas". Solo aparecen mientras quede alguna sin revisar.</li>
+<li><strong>Revisa el alcance y agrega una nota.</strong> El recuadro indica a cuántas coincidencias sin revisar se aplicará. Escribe en <strong>Nota (opcional)</strong> por qué decidiste así.</li>
+<li><strong>Guarda.</strong> Pulsa "Guardar", o "Cancelar" si te arrepientes.</li>
+</ol>
+<p>Las coincidencias que ya habías decidido no cambian. El resultado pasa a <strong>Sin riesgo</strong> si todas quedan como falso positivo, o a <strong>Con riesgo</strong> si hay al menos una confirmada. La decisión queda en el <strong>Historial</strong>.</p>
+<h2>Preguntas frecuentes</h2>
+<p><strong>¿Se puede deshacer?</strong> No desde la pantalla. Antes de guardar, confirma que la decisión vale para todas las coincidencias pendientes.</p>
 === FIN ===
 ```
 
@@ -234,11 +292,11 @@ Resumen: Learn what Compliance is: screening your donors by hand against AML san
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: what-is-compliance-for, how-to-verify-the-donor-of-a-transaction, how-to-verify-several-transactions-at-once, how-to-verify-a-person-from-their-profile, how-to-review-the-compliance-list, how-to-review-a-match-in-compliance, compliance-results
+Relacionados: what-is-compliance-for, how-to-verify-the-donor-of-a-transaction, how-to-verify-several-transactions-at-once, how-to-verify-a-person-from-their-profile, how-to-review-the-compliance-list, how-to-review-a-match-in-compliance, how-to-mark-all-matches-at-once, how-to-run-a-manual-check, compliance-results
 --- CUERPO (HTML) ---
 <p><strong>Compliance screens your donors against AML (anti-money laundering) lists: international sanctions lists, politically exposed persons (PEP), watch lists and adverse media.</strong></p>
-<p>To search for the person, AFRUS uses their name (or company name, for a company), their document and their country, when it has them. Your team runs each check by hand: from a transaction, from several at once or from the person's profile. It is not automatic, and each check has its own cost.</p>
-<p>Every check is recorded in <strong>Follow up &gt; Compliance</strong>, with its result, who ran it and the history of your team's decisions.</p>
+<p>To search for the person, AFRUS uses their name (or company name, for a company), their document and their country, when it has them. Your team runs each check by hand: from a transaction, from several at once, from the person's profile or as a manual check, typing in the data of someone who is not linked to a donor. It is not automatic, and each check has its own cost.</p>
+<p>Every check is recorded in <strong>Follow up &gt; Compliance</strong>, with its result, who requested it and the history of your team's decisions.</p>
 <h2>Frequently asked questions</h2>
 <p><strong>Is it available to every organization?</strong> No. Compliance is only available to organizations that have the module in their contract. If you don't see it in your menu, ask your CSM to turn it on. Users with the directorio role never see it.</p>
 <p><strong>Is it the same as the fraud Radar?</strong> No. The Radar shows the transactions marked as fraud; Compliance screens donors against AML lists.</p>
@@ -369,7 +427,7 @@ Relacionados: what-is-compliance, how-to-review-a-match-in-compliance, complianc
 --- CUERPO (HTML) ---
 <h2>Step by step</h2>
 <ol>
-<li><strong>Open Compliance.</strong> Go to <strong>Follow up &gt; Compliance</strong>: it is the record of every donor check.</li>
+<li><strong>Open Compliance.</strong> Go to <strong>Follow up &gt; Compliance</strong>: it is the record of every donor check. From there you can also click "Nueva verificación" (New check) for a manual check.</li>
 <li><strong>Choose the dates.</strong> By default you see the current month.</li>
 <li><strong>Search for a person.</strong> By name, document, email, phone or lead ID. A search looks across all dates.</li>
 <li><strong>Filter by result.</strong> Use <strong>Resultado</strong> (Result) (for example, <strong>Por revisar</strong> (To review)). "Restablecer" (Reset) removes the filters.</li>
@@ -398,7 +456,7 @@ Relacionados: what-is-compliance, compliance-results, how-to-review-the-complian
 <h2>Step by step</h2>
 <ol>
 <li><strong>Open the detail.</strong> Click "Ver detalle" (View details) on the transaction's or person's card, or in the list in <strong>Follow up &gt; Compliance</strong>.</li>
-<li><strong>Check the data used.</strong> <strong>Datos enviados al proveedor</strong> (Data sent to the provider) shows <strong>Nombre completo</strong> (Full name), <strong>Documento</strong> (Document), <strong>Nacionalidad</strong> (Nationality) and <strong>Tipo</strong> (Type).</li>
+<li><strong>Check the data used.</strong> <strong>Datos enviados al proveedor</strong> (Data sent to the provider) shows <strong>Nombre completo</strong> (Full name), <strong>Documento</strong> (Document), <strong>Nacionalidad</strong> (Nationality), <strong>Fecha de nacimiento</strong> (Date of birth; <strong>Fecha de constitución</strong>, Incorporation date, for a company) and <strong>Tipo</strong> (Type).</li>
 <li><strong>Filter the pending ones.</strong> In <strong>Posibles coincidencias</strong> (Possible matches), choose <strong>Pendientes</strong> (To review).</li>
 <li><strong>Compare each match.</strong> Look at <strong>Coincidencia</strong> (Match), <strong>Riesgo</strong> (Risk), the <strong>PEP</strong>, <strong>Sanción</strong> (Sanction) or <strong>Noticias negativas</strong> (Adverse media) labels and the <strong>Listas</strong> (Lists), and click "Ver fuente" (View source).</li>
 <li><strong>Decide.</strong> Click "Marcar falso positivo" (Mark false positive) or "Confirmar coincidencia" (Confirm match).</li>
@@ -408,6 +466,64 @@ Relacionados: what-is-compliance, compliance-results, how-to-review-the-complian
 <h2>Frequently asked questions</h2>
 <p><strong>Can it be undone?</strong> Not from the screen. A match that has been decided no longer shows the buttons. Check the source and leave a note before saving.</p>
 <p><strong>Does my decision apply to other transactions?</strong> Yes, if you see the notice that the review applies to every transaction of this donor checked with this result.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to run a manual check in Compliance
+Slug: how-to-run-a-manual-check
+Categoría: Follow up
+Resumen: Learn how to screen a person against AML lists by typing in their data, without linking them to a donor or a transaction.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: img/como-registrar-una-verificacion-manual-02.webp
+Relacionados: what-is-compliance, how-to-review-the-compliance-list, how-to-review-a-match-in-compliance, compliance-results
+--- CUERPO (HTML) ---
+<p>A manual check lets you screen a person against sanctions, PEP and news lists by typing in their data yourself, without linking them to a donor or a transaction in AFRUS. Labels are shown as they appear in the Spanish version of the console.</p>
+<h2>Before you start</h2>
+<ul><li>Your organization must have the Compliance module in its contract. If you don't see it, ask your CSM to turn it on.</li><li>For now it is only for people, not companies. Like every check, it has its own cost.</li></ul>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the window.</strong> In <strong>Follow up &gt; Compliance</strong>, click "Nueva verificación" (New check).</li>
+<li><strong>Type the name.</strong> Fill in <strong>Nombre completo</strong> (Full name), the only required field (at least 2 characters).</li>
+<li><strong>Add whatever data you have.</strong> <strong>Fecha de nacimiento</strong> (Date of birth), <strong>Nacionalidad</strong> (Nationality) and <strong>Número de documento</strong> (Document number) are optional, but they bring fewer namesakes. The date cannot be later than today.</li>
+<li><strong>Click "Verificar" (Check).</strong> AFRUS runs the search and opens the detail, titled <em>"Verificación AML · manual"</em> (AML check · manual). "Cancelar" (Cancel) closes without searching.</li>
+<li><strong>Wait for the result.</strong> The detail updates by itself. If it takes a while, you will see that the check is still running and can look at the result in Compliance in a few minutes.</li>
+<li><strong>Review the matches</strong> if the result is <strong>Por revisar</strong> (To review), as in any other check.</li>
+</ol>
+<p>In the detail, <strong>Donante</strong> (Donor) shows the name you typed with the <strong>Manual</strong> label. In the list, the row has an icon with the text <em>"Verificación manual"</em> (Manual check).</p>
+<h2>Frequently asked questions</h2>
+<p><strong>What if it doesn't finish?</strong> It can't be retried: start a new manual check with the same data.</p>
+<p><strong>Can it be undone?</strong> No. When you click "Verificar" (Check) the search runs and is recorded in Compliance.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: en
+Título: How to mark all matches at once in Compliance
+Slug: how-to-mark-all-matches-at-once
+Categoría: Follow up
+Resumen: Learn how to mark as false positives or confirm, in one step, every match of a check that is still not reviewed.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: img/como-marcar-todas-las-coincidencias-de-una-vez-01.webp
+Relacionados: what-is-compliance, how-to-review-a-match-in-compliance, compliance-results, how-to-review-the-compliance-list
+--- CUERPO (HTML) ---
+<p>When you have already compared the matches of a check and they all lead to the same decision, you can apply it to every match still not reviewed in one step. Labels are shown as they appear in the Spanish version of the console.</p>
+<h2>Step by step</h2>
+<ol>
+<li><strong>Open the detail.</strong> Click "Ver detalle" (View details) on the transaction's or person's card, or in <strong>Follow up &gt; Compliance</strong>.</li>
+<li><strong>Compare the matches.</strong> Look at each one before deciding: deciding them all at once is faster, but it doesn't replace that review.</li>
+<li><strong>Choose the decision.</strong> Next to <strong>Posibles coincidencias</strong> (Possible matches), click "Marcar todas como falso positivo" (Mark all false positive) or "Confirmar todas" (Confirm all). They only appear while some match is still not reviewed.</li>
+<li><strong>Check the scope and add a note.</strong> The box tells you how many matches not reviewed yet it applies to. Write in <strong>Nota (opcional)</strong> (Note (optional)) why you decided this way.</li>
+<li><strong>Save.</strong> Click "Guardar" (Save), or "Cancelar" (Cancel) if you change your mind.</li>
+</ol>
+<p>Matches you had already decided don't change. The result becomes <strong>Sin riesgo</strong> (Safe) if all end up as false positives, or <strong>Con riesgo</strong> (At risk) if at least one is confirmed. The decision stays in the <strong>Historial</strong> (History).</p>
+<h2>Frequently asked questions</h2>
+<p><strong>Can it be undone?</strong> Not from the screen. Before saving, make sure the decision is right for every pending match.</p>
 === FIN ===
 ```
 
@@ -454,11 +570,11 @@ Resumen: Aprenda o que é o Compliance: a verificação manual dos seus doadores
 Tiempo de lectura: 1 min
 Video: no
 Imagen de portada: pendiente
-Relacionados: para-que-serve-o-compliance, como-verificar-o-doador-de-uma-transacao, como-verificar-varias-transacoes-ao-mesmo-tempo, como-verificar-uma-pessoa-pelo-perfil, como-revisar-a-lista-do-compliance, como-revisar-uma-correspondencia-no-compliance, resultados-do-compliance
+Relacionados: para-que-serve-o-compliance, como-verificar-o-doador-de-uma-transacao, como-verificar-varias-transacoes-ao-mesmo-tempo, como-verificar-uma-pessoa-pelo-perfil, como-revisar-a-lista-do-compliance, como-revisar-uma-correspondencia-no-compliance, como-marcar-todas-as-correspondencias-de-uma-vez, como-registrar-uma-verificacao-manual, resultados-do-compliance
 --- CUERPO (HTML) ---
 <p><strong>O Compliance verifica seus doadores em listas AML (prevenção à lavagem de dinheiro): listas de sanções internacionais, pessoas politicamente expostas (PEP), listas de vigilância e notícias negativas.</strong></p>
-<p>Para buscar a pessoa, a AFRUS usa o nome (ou a razão social, se for uma empresa), o documento e o país, quando os tem. Sua equipe faz cada verificação manualmente: a partir de uma transação, de várias ao mesmo tempo ou do perfil da pessoa. Não é automática, e cada verificação tem custo próprio.</p>
-<p>Todas as verificações ficam registradas em <strong>Follow up &gt; Compliance</strong>, com o resultado, quem a executou e o histórico das decisões da sua equipe.</p>
+<p>Para buscar a pessoa, a AFRUS usa o nome (ou a razão social, se for uma empresa), o documento e o país, quando os tem. Sua equipe faz cada verificação manualmente: a partir de uma transação, de várias ao mesmo tempo, do perfil da pessoa ou como verificação manual, digitando os dados de alguém que não está vinculado a um doador. Não é automática, e cada verificação tem custo próprio.</p>
+<p>Todas as verificações ficam registradas em <strong>Follow up &gt; Compliance</strong>, com o resultado, quem a solicitou e o histórico das decisões da sua equipe.</p>
 <h2>Perguntas frequentes</h2>
 <p><strong>Está disponível para todas as organizações?</strong> Não. O Compliance está disponível só para as organizações que têm o módulo contratado. Se você não o vê no menu, peça a ativação ao seu CSM. Usuários com o papel directorio nunca o veem.</p>
 <p><strong>É o mesmo que o Radar - monitor de fraude?</strong> Não. O Radar mostra as transações marcadas como fraude; o Compliance verifica os doadores em listas AML.</p>
@@ -589,7 +705,7 @@ Relacionados: o-que-e-compliance, como-revisar-uma-correspondencia-no-compliance
 --- CUERPO (HTML) ---
 <h2>Passo a passo</h2>
 <ol>
-<li><strong>Abra o Compliance.</strong> Entre em <strong>Follow up &gt; Compliance</strong>: é o registro de cada verificação de doadores.</li>
+<li><strong>Abra o Compliance.</strong> Entre em <strong>Follow up &gt; Compliance</strong>: é o registro de cada verificação de doadores. Ali você também pode clicar em "Nueva verificación" (Nova verificação) para uma verificação manual.</li>
 <li><strong>Escolha as datas.</strong> Por padrão você vê o mês em curso.</li>
 <li><strong>Busque uma pessoa.</strong> Por nome, documento, e-mail, telefone ou ID do lead. Uma busca considera todas as datas.</li>
 <li><strong>Filtre por resultado.</strong> Use <strong>Resultado</strong> (por exemplo, <strong>Por revisar</strong> (A revisar)). "Restablecer" (Redefinir) remove os filtros.</li>
@@ -618,7 +734,7 @@ Relacionados: o-que-e-compliance, resultados-do-compliance, como-revisar-a-lista
 <h2>Passo a passo</h2>
 <ol>
 <li><strong>Abra o detalhe.</strong> Clique em "Ver detalle" (Ver detalhes) no cartão da transação ou da pessoa, ou na lista de <strong>Follow up &gt; Compliance</strong>.</li>
-<li><strong>Confira os dados usados.</strong> Em <strong>Datos enviados al proveedor</strong> (Dados enviados ao provedor) aparecem <strong>Nombre completo</strong> (Nome completo), <strong>Documento</strong>, <strong>Nacionalidad</strong> (Nacionalidade) e <strong>Tipo</strong>.</li>
+<li><strong>Confira os dados usados.</strong> Em <strong>Datos enviados al proveedor</strong> (Dados enviados ao provedor) aparecem <strong>Nombre completo</strong> (Nome completo), <strong>Documento</strong>, <strong>Nacionalidad</strong> (Nacionalidade), <strong>Fecha de nacimiento</strong> (Data de nascimento; <strong>Fecha de constitución</strong>, Data de constituição, se for empresa) e <strong>Tipo</strong>.</li>
 <li><strong>Filtre as pendentes.</strong> Em <strong>Posibles coincidencias</strong> (Possíveis correspondências), escolha <strong>Pendientes</strong> (Pendentes).</li>
 <li><strong>Compare cada correspondência.</strong> Veja <strong>Coincidencia</strong> (Correspondência), <strong>Riesgo</strong> (Risco), as etiquetas <strong>PEP</strong>, <strong>Sanción</strong> (Sanção) ou <strong>Noticias negativas</strong> (Notícias negativas) e as <strong>Listas</strong>, e clique em "Ver fuente" (Ver fonte).</li>
 <li><strong>Decida.</strong> Clique em "Marcar falso positivo" ou "Confirmar coincidencia" (Confirmar correspondência).</li>
@@ -628,6 +744,64 @@ Relacionados: o-que-e-compliance, resultados-do-compliance, como-revisar-a-lista
 <h2>Perguntas frequentes</h2>
 <p><strong>Dá para desfazer?</strong> Não pela tela. Uma correspondência já decidida não mostra mais os botões. Confira a fonte e deixe uma nota antes de salvar.</p>
 <p><strong>Minha decisão vale para outras transações?</strong> Sim, se você vir o aviso de que a revisão vale para todas as transações deste doador verificadas com este resultado.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt
+Título: Como registrar uma verificação manual no Compliance
+Slug: como-registrar-uma-verificacao-manual
+Categoría: Follow up
+Resumen: Aprenda a consultar uma pessoa em listas AML digitando os dados dela, sem vinculá-la a um doador nem a uma transação.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: img/como-registrar-una-verificacion-manual-02.webp
+Relacionados: o-que-e-compliance, como-revisar-a-lista-do-compliance, como-revisar-uma-correspondencia-no-compliance, resultados-do-compliance
+--- CUERPO (HTML) ---
+<p>A verificação manual serve para consultar uma pessoa nas listas de sanções, PEP e notícias digitando você mesmo os dados dela, sem vinculá-la a um doador nem a uma transação da AFRUS. Os nomes aparecem como na versão em espanhol do console.</p>
+<h2>Antes de começar</h2>
+<ul><li>Sua organização precisa ter o módulo Compliance contratado. Se você não o vê, peça a ativação ao seu CSM.</li><li>Por enquanto é só para pessoas, não para empresas. Como toda verificação, tem custo próprio.</li></ul>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra a janela.</strong> Em <strong>Follow up &gt; Compliance</strong>, clique em "Nueva verificación" (Nova verificação).</li>
+<li><strong>Digite o nome.</strong> Preencha <strong>Nombre completo</strong> (Nome completo), o único dado obrigatório (pelo menos 2 caracteres).</li>
+<li><strong>Acrescente os dados que você tiver.</strong> <strong>Fecha de nacimiento</strong> (Data de nascimento), <strong>Nacionalidad</strong> (Nacionalidade) e <strong>Número de documento</strong> (Número do documento) são opcionais, mas com eles aparecem menos homônimos. A data não pode ser posterior a hoje.</li>
+<li><strong>Clique em "Verificar".</strong> A AFRUS faz a consulta e abre o detalhe, com o título <em>"Verificación AML · manual"</em> (Verificação AML · manual). "Cancelar" fecha sem consultar nada.</li>
+<li><strong>Aguarde o resultado.</strong> O detalhe se atualiza sozinho. Se demorar, você verá que a verificação ainda está em andamento e poderá ver o resultado em Compliance em alguns minutos.</li>
+<li><strong>Revise as correspondências</strong> se o resultado for <strong>Por revisar</strong> (A revisar), como em qualquer outra verificação.</li>
+</ol>
+<p>No detalhe, <strong>Donante</strong> (Doador) mostra o nome que você digitou com a etiqueta <strong>Manual</strong>. Na lista, a linha tem um ícone com o texto <em>"Verificación manual"</em> (Verificação manual).</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>E se não for concluída?</strong> Não dá para tentar de novo: crie uma nova verificação manual com os mesmos dados.</p>
+<p><strong>Dá para desfazer?</strong> Não. Ao clicar em "Verificar" a consulta é feita e fica registrada no Compliance.</p>
+=== FIN ===
+```
+
+```text
+=== TUTORIAL ===
+Idioma: pt
+Título: Como marcar todas as correspondências de uma vez no Compliance
+Slug: como-marcar-todas-as-correspondencias-de-uma-vez
+Categoría: Follow up
+Resumen: Aprenda a marcar como falso positivo ou confirmar, de uma vez, todas as correspondências não revisadas de uma verificação.
+Tiempo de lectura: 2 min
+Video: no
+Imagen de portada: img/como-marcar-todas-las-coincidencias-de-una-vez-01.webp
+Relacionados: o-que-e-compliance, como-revisar-uma-correspondencia-no-compliance, resultados-do-compliance, como-revisar-a-lista-do-compliance
+--- CUERPO (HTML) ---
+<p>Quando você já comparou as correspondências de uma verificação e todas levam à mesma decisão, pode aplicá-la de uma vez a todas as que ainda não foram revisadas. Os nomes aparecem como na versão em espanhol do console.</p>
+<h2>Passo a passo</h2>
+<ol>
+<li><strong>Abra o detalhe.</strong> Clique em "Ver detalle" (Ver detalhes) no cartão da transação ou da pessoa, ou em <strong>Follow up &gt; Compliance</strong>.</li>
+<li><strong>Compare as correspondências.</strong> Olhe cada uma antes de decidir: decidir todas de uma vez é mais rápido, mas não substitui essa revisão.</li>
+<li><strong>Escolha a decisão.</strong> Ao lado de <strong>Posibles coincidencias</strong> (Possíveis correspondências), clique em "Marcar todas como falso positivo" ou "Confirmar todas". Só aparecem enquanto houver alguma não revisada.</li>
+<li><strong>Confira o alcance e escreva uma nota.</strong> O quadro indica a quantas correspondências não revisadas a decisão será aplicada. Escreva em <strong>Nota (opcional)</strong> por que você decidiu assim.</li>
+<li><strong>Salve.</strong> Clique em "Guardar" (Salvar), ou em "Cancelar" se mudar de ideia.</li>
+</ol>
+<p>As correspondências que você já tinha decidido não mudam. O resultado passa a <strong>Sin riesgo</strong> (Sem risco) se todas ficarem como falso positivo, ou a <strong>Con riesgo</strong> (Com risco) se pelo menos uma for confirmada. A decisão fica no <strong>Historial</strong> (Histórico).</p>
+<h2>Perguntas frequentes</h2>
+<p><strong>Dá para desfazer?</strong> Não pela tela. Antes de salvar, confirme que a decisão vale para todas as correspondências pendentes.</p>
 === FIN ===
 ```
 

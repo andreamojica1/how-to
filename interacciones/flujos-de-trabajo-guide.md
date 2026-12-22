@@ -37,10 +37,10 @@ En la pantalla verás tanto "flujo" como "workflow" o "secuencia": las tres pala
 ## Cómo crear un flujo de trabajo
 
 1. **Abre la sección.** Ve a **Interacciones > Flujos de trabajo**. Verás la tarjeta de tu dominio, los botones "Importar de Afrus Classic" y "Nuevo workflow", las pestañas **Todos** y **Archivado** y la tabla de flujos.
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-01 — lista de Flujos de trabajo con la tarjeta Dominio verificado, los botones Importar de Afrus Classic y Nuevo workflow, las pestañas Todos y Archivado y la tabla -->
+   ![Lista de flujos de trabajo con la tarjeta Dominio verificado, los botones Importar de Afrus Classic y Nuevo workflow y las pestañas Todos y Archivado](img/como-crear-un-flujo-de-trabajo-01.webp)
 
 2. **Empieza uno nuevo.** Haz clic en "Nuevo workflow".
-   <!-- captura pendiente: como-crear-un-flujo-de-trabajo-02 — diálogo Nuevo flujo de trabajo con los campos Nombre y Descripción -->
+   ![Diálogo Nuevo flujo de trabajo con los campos Nombre y Descripción](img/como-crear-un-flujo-de-trabajo-02.webp)
 
 3. **Ponle nombre.** En **Nuevo flujo de trabajo**, escribe el **Nombre** (obligatorio) y, si quieres, una **Descripción**. Usa un nombre que tu equipo reconozca, por ejemplo "Bienvenida nuevos donantes".
 
@@ -60,7 +60,7 @@ Al terminar, el flujo queda en **Borrador** y se abre el constructor. Mientras e
 ## Cómo definir quién entra en un flujo
 
 1. **Abre la inscripción.** En el constructor, haz clic en el bloque **Inscripción**. A la derecha verás **Disparadores de entrada**.
-   <!-- captura pendiente: como-definir-quien-entra-en-un-flujo-01 — constructor con el bloque Inscripción seleccionado y el panel Disparadores de entrada con el campo Tipo abierto -->
+   ![Constructor con el bloque Inscripción seleccionado y la lista Tipo de Disparadores de entrada abierta](img/como-definir-quien-entra-en-un-flujo-01.webp)
 
 2. **Elige el tipo de disparador.** En **Tipo**, elige una de estas opciones y complétala:
 
@@ -84,7 +84,7 @@ Al terminar verás el disparador en la lista con su descripción completa. Puede
 ## Cómo armar los pasos de un flujo
 
 1. **Agrega un paso.** Haz clic en "Agregar paso" (arriba a la derecha del lienzo) o en el **+** que aparece sobre una conexión para insertarlo justo ahí.
-   <!-- captura pendiente: como-armar-los-pasos-de-un-flujo-01 — lienzo del constructor con Inscripción, dos pasos unidos por "esperar 2 días", Salida / Meta y el menú de tipos de paso abierto -->
+   ![Lienzo del constructor con dos pasos unidos por una espera y el menú Agregar paso abierto con los tipos de paso](img/como-armar-los-pasos-de-un-flujo-01.webp)
 
 2. **Elige el tipo de paso.**
 
@@ -113,7 +113,7 @@ Al terminar verás el disparador en la lista con su descripción completa. Puede
 Haz clic en un paso **Enviar correo**. A la derecha se abre **Email del paso**. Cada campo se guarda al salir de él.
 
 1. **Escribe el asunto.** En **Asunto**, escribe lo que verá la persona en su bandeja. Con "Mapa de merge tags" agregas datos de la persona (por ejemplo, su nombre) donde está el cursor.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-01 — panel Email del paso con Asunto, Mapa de merge tags, Nombre del remitente, Email del remitente, Responder a, Adjuntos y los botones Editar correo y Vista previa -->
+   ![Panel Email del paso con Asunto, Mapa de merge tags, remitente, Responder a, Adjuntos y los botones Editar correo y Vista previa](img/como-configurar-un-correo-en-un-flujo-01.webp)
 
 2. **Elige el remitente.** Completa **Nombre del remitente** y elige el **Email del remitente** en la lista: verás las direcciones autorizadas de tu organización y la de AFRUS.
 
@@ -127,7 +127,7 @@ Haz clic en un paso **Enviar correo**. A la derecha se abre **Email del paso**. 
    - **Correos enviados**: correos que ya enviaste desde AFRUS.
    - **Editor HTML**: pega tu propio HTML.
    - "Empezar en blanco": diseña desde cero.
-   <!-- captura pendiente: como-configurar-un-correo-en-un-flujo-05 — editor de correo del paso a pantalla completa con las pestañas Diseño actual, Galería, Correos enviados y Editor HTML y el botón Empezar en blanco -->
+   ![Editor de correo del paso con las pestañas Diseño actual, Galería, Correos enviados y Editor HTML y el botón Empezar en blanco](img/como-configurar-un-correo-en-un-flujo-05.webp)
 
 6. **Revisa cómo se ve.** Cuando el correo ya tiene contenido, haz clic en "Vista previa".
 
@@ -140,7 +140,7 @@ Al enviarse, AFRUS agrega un enlace para darse de baja si tu correo no tiene uno
 ## Cómo definir la salida y la meta de un flujo
 
 1. **Abre la salida.** Haz clic en el bloque **Salida / Meta**. A la derecha verás **Disparadores de salida** y el aviso *"Los leads dados de baja o suprimidos siempre salen (siempre activo)"*.
-   <!-- captura pendiente: como-definir-la-salida-y-la-meta-de-un-flujo-01 — panel Disparadores de salida con un disparador Etiqueta agregada marcado como Meta y el aviso de dados de baja -->
+   ![Panel Disparadores de salida con un disparador marcado como meta y el aviso de dados de baja](img/como-definir-la-salida-y-la-meta-de-un-flujo-01.webp)
 
 2. **Agrega una condición de salida.** Elige **Etiqueta agregada** o **Evento** (con los mismos campos que en la entrada, incluidos **Campaña (opcional)** y **Formulario (opcional)**) y haz clic en "Agregar disparador".
 
@@ -155,7 +155,7 @@ Al terminar, quien cumpla una condición de salida sale del flujo aunque le qued
 En el constructor, haz clic en "Configuración". Ahí puedes cambiar el **Nombre** y la **Descripción**, y estas opciones:
 
 1. **Decide si una persona puede volver a entrar.** Activa **Permitir reinscripción** si quieres que la misma persona pase por el flujo varias veces (por ejemplo, en cada cumpleaños o en cada recompensa). Viene desactivado.
-   <!-- captura pendiente: como-ajustar-la-configuracion-de-un-flujo-01 — panel Configuración con Permitir reinscripción, Inscribir leads que ya coinciden con el disparador de entrada y Ventana de envío -->
+   ![Panel Configuración con Permitir reinscripción, Inscribir leads que ya coinciden con el disparador de entrada y Ventana de envío](img/como-ajustar-la-configuracion-de-un-flujo-01.webp)
 
 2. **Decide si entran quienes ya coinciden hoy.** Con **Inscribir leads que ya coinciden con el disparador de entrada** activado, además de quienes cumplan el disparador desde ahora entran quienes ya lo cumplen. Viene desactivado. Lee "Inscribir a quienes ya coinciden" más abajo antes de usarlo.
 
@@ -180,7 +180,7 @@ En el constructor, haz clic en "Configuración". Ahí puedes cambiar el **Nombre
 1. **Activa el flujo.** En el constructor, haz clic en "Activar". También lo encuentras en el menú de tres puntos de la lista, para flujos en **Borrador**.
 
 2. **Confirma.** En *"¿Activar esta secuencia?"* decide si activas **Inscribir leads que ya coinciden con el disparador de entrada** y haz clic en "Activar".
-   <!-- captura pendiente: como-activar-pausar-y-archivar-un-flujo-02 — diálogo ¿Activar esta secuencia? con el interruptor Inscribir leads que ya coinciden con el disparador de entrada y los botones Cancelar y Activar -->
+   ![Diálogo ¿Activar esta secuencia? con el interruptor Inscribir leads que ya coinciden con el disparador de entrada y los botones Cancelar y Activar](img/como-activar-pausar-y-archivar-un-flujo-02.webp)
 
 Al terminar verás *"Secuencia activada"* con los botones "Seguir editando" y "Ver reporte". Desde ese momento entran las personas que cumplan el disparador.
 
@@ -208,7 +208,7 @@ En la lista, abre el menú de tres puntos de un flujo **Activo** o **Pausado** y
 ## Cómo leer el reporte de un flujo
 
 1. **Abre el reporte.** En la lista, haz clic en la fila del flujo o elige "Ver reporte" en su menú. Un flujo en **Borrador** no tiene reporte: se abre el constructor.
-   <!-- captura pendiente: como-leer-el-reporte-de-un-flujo-01 — reporte de un flujo con los indicadores Inscriptos, Activos, Completados y Tasa de meta, Salidas por motivo y Entrega por paso -->
+   ![Reporte de un flujo con los indicadores Inscriptos, Activos, Completados y Tasa de meta, Salidas por motivo y Entrega por paso](img/como-leer-el-reporte-de-un-flujo-01.webp)
 
 2. **Mira los indicadores.**
    - **Inscriptos:** todas las inscripciones desde que se activó.
@@ -232,7 +232,7 @@ En la lista, abre el menú de tres puntos de un flujo **Activo** o **Pausado** y
 ## Cómo sacar o reactivar a una persona en un flujo
 
 1. **Abre el reporte del flujo** y busca a la persona en **Inscripciones**.
-   <!-- captura pendiente: como-sacar-o-reactivar-a-una-persona-en-un-flujo-01 — tabla Inscripciones del reporte con el buscador, los filtros Estado y Motivo de salida y los iconos Quitar del flujo y Reactivar -->
+   ![Tabla Inscripciones del reporte con el buscador, los filtros Estado y Motivo de salida y los iconos Quitar del flujo y Reactivar](img/como-sacar-o-reactivar-a-una-persona-en-un-flujo-01.webp)
 
 2. **Sácala del flujo.** En una fila **Activo**, haz clic en el icono "Quitar del flujo". Verás *"{nombre} se quitó del flujo."* y la persona queda como **Excluido** con el motivo **Manual**.
 

@@ -54,7 +54,6 @@ O caminho completo tem quatro momentos:
 1. **Abra o Boleto Itaú.** Entre em **Follow up > Boleto Itaú** (ou **Trackers > Boletos Itaú**) e clique em "Crear Boleto Remessa" (Criar Boleto Remessa). Você vai para **Segmentos** (também pode ir direto a **Data > Segmentos > Básico**).
 
    ![Tela Processos de geração de boleto com o botão Criar Boleto Remessa](img/boleto-itau-01.webp)
-   <!-- captura desactualizada: muestra la lista anterior (Resultados generales y columnas ID de usuario, Total de leads); la pantalla ahora es un tablero con Totales históricos, En el período, indicadores, gráficos y la tabla Lotes. Retomar en la cuenta demo. -->
 
 2. **Escolha o segmento.** Selecione o segmento e abra **Acciones** (Ações) > **Archivo de remesa bancaria (CNAB)** (Arquivo de remessa bancária (CNAB)). Também é possível fazer isso em **Personas** (Pessoas): selecione as pessoas e use a mesma opção em **Acciones**. O passo a passo do arquivo está em [Como gerar o arquivo de remessa bancária (CNAB)](../data/segmentos-basico-guide.pt.md#como-gerar-o-arquivo-de-remessa-bancária-cnab).
 
@@ -77,7 +76,7 @@ Você verá *"El archivo de Remessa se está generando. En unos minutos podrás 
 
 6. **Baixe o arquivo.** Quando o lote tiver arquivo, abra o menu de três pontos da linha e escolha "Descargar" (Baixar). Esse é o arquivo que você envia ao banco. A opção só aparece se o lote tiver arquivo e você tiver a permissão bancária.
 
-   <!-- captura pendiente: boleto-itau-06 — tabla Lotes con el menú de tres puntos abierto (Ver detalle por lead, Descargar) -->
+   ![Menu de três pontos de um lote com Ver detalle por lead e Descargar](img/boleto-itau-06.webp)
 
 ## Como ler o painel
 
@@ -85,19 +84,19 @@ Ao abrir **Follow up > Boleto Itaú** você vê, de cima para baixo:
 
 1. **Totales históricos** (Totais históricos). Seis números de todos os seus lotes desde o início: **Boletos generados** (Boletos gerados), **En archivo remessa** (No arquivo remessa), **Tasa de pago** (Taxa de pagamento), **Recaudado** (Arrecadado), **Tasa de registro** (Taxa de registro) e **Sin respuesta a 30 días** (Sem resposta após 30 dias). Eles têm a etiqueta **No dependen del filtro de fechas** (Não dependem do filtro de datas).
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-01 — tablero completo: Totales históricos, En el período con el filtro Período y las alertas (Follow up > Boleto Itaú) -->
+   ![Painel do Boleto Itaú com Totales históricos, o filtro Período e os alertas](img/como-leer-el-tablero-de-boletos-itau-01.webp)
 
 2. **En el período** (No período). Tudo o que vem depois é calculado só com os lotes criados no período escolhido. Por padrão, **Últimos 90 días** (Últimos 90 dias).
 
 3. **Mude o período se precisar.** Em **Período** escolha **Últimos 30 días** (Últimos 30 dias), **Últimos 90 días** (Últimos 90 dias), **Este mes** (Este mês), **Mes anterior** (Mês anterior), **Este año** (Este ano), **Todo** (Tudo) ou **Personalizado** (preencha **Desde** (De) e **Hasta** (Até) e clique em "Aplicar"). O período fica salvo no endereço da página, então você pode compartilhar o link com a sua equipe.
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-03 — filtro Período abierto con sus opciones y Personalizado (Desde / Hasta / Aplicar) -->
+   ![Filtro Período com Personalizado aberto: Desde, Hasta e Aplicar](img/como-leer-el-tablero-de-boletos-itau-03.webp)
 
 4. **Confira os alertas.** Se houver boletos que precisam de atenção, você verá avisos como *"N boletos pagados sin donación en Afrus"* (N boletos pagos sem doação na Afrus) ou *"N boletos válidos sin archivo remessa"* (N boletos válidos sem arquivo remessa), cada um com o botão "Revisar" (veja as duas seções seguintes).
 
 5. **Leia os indicadores.** Oito cartões, cada um com a sua ajuda (veja a tabela **Indicadores** mais abaixo).
 
-   <!-- captura pendiente: como-leer-el-tablero-de-boletos-itau-05 — las ocho tarjetas de indicadores del período -->
+   ![Os oito cartões de indicadores do período](img/como-leer-el-tablero-de-boletos-itau-05.webp)
 
 6. **Acompanhe o funil.** **De la generación al pago** (Da geração ao pagamento) mostra quantos boletos passam de **Generados** (Gerados) a **En archivo remessa** (No arquivo remessa), **Con respuesta del banco** (Com resposta do banco), **Aceptados por el banco** (Aceitos pelo banco) e **Pagados en el banco** (Pagos no banco), com a porcentagem de cada etapa. **Qué pasó con los boletos en archivo** (O que aconteceu com os boletos no arquivo) distribui esses boletos por etapa.
 
@@ -115,13 +114,13 @@ Ao abrir **Follow up > Boleto Itaú** você vê, de cima para baixo:
 
 1. **Abra a lista.** No alerta de boletos pagos sem doação, clique em "Revisar". Abre o painel **Pagados sin donación** (Pagos sem doação). Você também chega aqui por uma linha de **Motivos principales** (Principais motivos).
 
-   <!-- captura pendiente: como-recuperar-boletos-pagados-sin-donacion-01 — alerta "boletos pagados sin donación en Afrus" con el botón Revisar -->
+   ![Alerta de boletos pagos sem doação na Afrus com o botão Revisar](img/como-recuperar-boletos-pagados-sin-donacion-01.webp)
 
 2. **Filtre se precisar.** Use **Etapas** e **Motivo** para ver só um grupo. Com "Exportar CSV" você baixa a lista.
 
 3. **Corrija os dados da pessoa.** Clique no ícone **Corregir datos del lead** (Corrigir dados do lead) na linha e complete o que faltar: **CEP**, **tipo de documento**, **documento**, **dirección** (endereço) ou **Complemento de la dirección** (Complemento do endereço). Clique em "Guardar" (Salvar). Só os campos alterados são salvos, e a alteração fica no histórico da pessoa.
 
-   <!-- captura pendiente: como-recuperar-boletos-pagados-sin-donacion-03 — diálogo Corregir datos del lead con CEP, tipo de documento, documento y dirección -->
+   ![Diálogo Corregir datos del lead com CEP, tipo de documento, documento e endereço](img/como-recuperar-boletos-pagados-sin-donacion-03.webp)
 
 4. **Registre a doação.** Clique em "Registrar donación" (Registrar doação) na linha, ou selecione várias linhas e clique em "Registrar N donaciones" (Registrar N doações).
 
@@ -139,7 +138,7 @@ Há boletos válidos que não chegaram a um arquivo remessa (porque o lote falho
 
 1. **Abra a lista.** No alerta *"N boletos válidos sin archivo remessa"* (N boletos válidos sem arquivo remessa), clique em "Revisar". Abre o painel **Boletos sin archivo remessa** (Boletos sem arquivo remessa).
 
-   <!-- captura pendiente: como-volver-a-generar-una-remesa-01 — panel Boletos sin archivo remessa con filtros Etapas y Motivo -->
+   ![Painel Boletos sin archivo remessa com os filtros Etapas e Motivo](img/como-volver-a-generar-una-remesa-01.webp)
 
    Também é possível fazer isso no detalhe de um lote, com o botão "Volver a generar remesa" (Gerar remessa de novo) (veja *Como revisar um lote*).
 
@@ -161,7 +160,7 @@ Você verá *"N boletos reenviados en los lotes …."* (N boletos reenviados nos
 
 1. **Abra o lote.** Na tabela **Lotes**, clique no número do lote, ou abra o menu de três pontos e escolha "Ver detalle por lead" (Ver detalhes por lead). Abre **Lote de boletos #N**, com o status, a quantidade de pessoas e a data de criação.
 
-   <!-- captura pendiente: como-revisar-un-lote-de-boletos-01 — detalle Lote de boletos con las tarjetas de Qué pasó con cada boleto y Eficacia del lote -->
+   ![Detalhe do lote com Qué pasó con cada boleto e Eficacia del lote](img/como-revisar-un-lote-de-boletos-01.webp)
 
 2. **Veja o que aconteceu com cada boleto.** Em **Qué pasó con cada boleto** (O que aconteceu com cada boleto) há um cartão por etapa, com quantidade e valor. Cada boleto está em uma única etapa (veja a tabela **Etapas de um boleto**).
 
@@ -171,7 +170,7 @@ Você verá *"N boletos reenviados en los lotes …."* (N boletos reenviados nos
 
 5. **Filtre por etapa.** Clique em um cartão ou use **Etapa:** (**Todas** ou uma etapa com a sua contagem). A tabela mostra **Nosso número**, **ID lead** (ID do lead, abre a pessoa), **Nombre** (Nome), **Monto** (Valor), **Etapa**, **Motivo**, **Monto del retorno** (Valor do retorno), **ID donación** (ID da doação, abre a transação) e **Fecha del retorno** (Data do retorno).
 
-   <!-- captura pendiente: como-revisar-un-lote-de-boletos-05 — tabla del lote filtrada por una etapa (Etapa: con pastillas por etapa) -->
+   ![Tabela do lote filtrada por uma etapa com Etapa:](img/como-revisar-un-lote-de-boletos-05.webp)
 
 6. **Exporte o CSV.** Clique em "Exportar CSV" para o lote inteiro, ou em "Exportar CSV (etapa)" se filtrou uma etapa. Exige a permissão bancária.
 

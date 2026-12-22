@@ -2,11 +2,14 @@
 
 Com este guia você vai poder enviar para a AFRUS, de uma vez só, suas pessoas, suas doações e suas doações mensais (assinaturas) a partir de um Excel ou de outro sistema, revisar o resultado antes de salvar qualquer coisa e desfazer uma importação se tiver se enganado.
 
-*Módulo: Data · Menu: **Data > Importaciones** (Importações) · Público: equipes de dados, captação e administração*
+*Módulo: Data · Menu: **Data > Importaciones > Avanzado** (Importações > Avançado) · Público: equipes de dados, captação e administração*
 
 > **Sobre os nomes de tela neste guia:** botões e campos estão escritos como aparecem na versão em espanhol do console, com o nome da versão em português do console entre parênteses.
 
-> **Importante:** existem duas versões de Importações. A **versão nova** (assistente de 5 passos, histórico e opção de desfazer) é ativada organização por organização. Se, ao entrar em **Data > Importaciones**, você vê a tela **Importaciones** (Importações) com o **Historial de importaciones** (Histórico de importações) e o botão "Nueva importación" (Nova importação), a sua organização já tem a versão nova e este guia é para você. Se você vê a tela anterior, com o botão "Importar", siga a parte **Versão anterior** no final deste guia. Se você quer a versão nova e não a vê, peça a ativação ao seu CSM.
+> **Importante:** existem duas versões de Importações, e a **versão nova** (assistente de 5 passos, histórico e opção de desfazer) é ativada organização por organização. Olhe o menu **Data > Importaciones** (Importações):
+>
+> - **Se ele se abre em duas entradas, Clásico (Clássico) e Avanzado (Avançado)**, a sua organização já tem a versão nova. **Avanzado** (Avançado), com o selo "Nuevo" (Novo), abre a versão nova, a que este guia explica. **Clásico** (Clássico) abre a versão anterior: siga a parte **Versão anterior** no final deste guia. Você pode usar as duas.
+> - **Se Importaciones (Importações) não se abre em entradas** e leva direto à tela anterior, com o botão "Importar", a sua organização só tem a versão anterior: siga a parte **Versão anterior**. Se você quer a versão nova, peça a ativação ao seu CSM.
 
 ---
 
@@ -53,11 +56,11 @@ O assistente tem 5 passos: **Tipo**, **Archivo** (Arquivo), **Mapeo** (Mapeament
 
 **Parte 1 — Escolha o que importar e envie o arquivo**
 
-1. **Abra Importações.** Acesse **Data > Importaciones** e clique em "Nueva importación" (Nova importação).
-   <!-- captura pendiente: como-importar-personas-o-transacciones-01 — pantalla Importaciones con el Historial de importaciones y el botón Nueva importación -->
+1. **Abra Importações.** Acesse **Data > Importaciones > Avanzado** (Importações > Avançado) e clique em "Nueva importación" (Nova importação).
+   ![Menu Data com Importaciones aberto em Clásico e Avanzado, e a tela Importaciones com o botão Nueva importación](img/como-importar-personas-o-transacciones-01.webp)
 
 2. **Escolha o tipo.** Em *"¿Qué quieres importar?"* (O que você quer importar?), escolha **Personas** ou **Transacciones únicas**. Se precisar, clique em "Descargar plantilla" nesse cartão e prepare o seu arquivo com ele. Depois clique em "Siguiente".
-   <!-- captura pendiente: como-importar-personas-o-transacciones-02 — paso Tipo con las cuatro tarjetas y Descargar plantilla -->
+   ![Etapa Tipo com os quatro cartões e Descargar plantilla](img/como-importar-personas-o-transacciones-02.webp)
 
    Se depois você mudar o tipo, o arquivo e o mapeamento já feitos são apagados.
 
@@ -96,7 +99,7 @@ O assistente tem 5 passos: **Tipo**, **Archivo** (Arquivo), **Mapeo** (Mapeament
 **Parte 3 — Valide e aplique**
 
 10. **Valide o arquivo.** Clique em "Validar archivo". A AFRUS envia o arquivo e o revisa linha por linha. Ao terminar você verá *"Todavía no se escribió nada. Revisa el resultado y aplica cuando estés listo."* (Nada foi gravado ainda. Revise o resultado e aplique quando estiver pronto.)
-   <!-- captura pendiente: como-importar-personas-o-transacciones-04 — paso Validación con Se crearán, Se actualizarán, Se omitirán, Con error, Motivos y Montos por moneda -->
+   ![Etapa Validación com Se crearán, Se actualizarán, Se omitirán, Con error, Motivos e Montos por moneda](img/como-importar-personas-o-transacciones-04.webp)
 
    - Confira as contagens **Se crearán** (Serão criados), **Se actualizarán** (Serão atualizados), **Se omitirán** (Serão ignorados) e **Con error** (Com erro).
    - Em **Motivos**, clique em um motivo para ver só as linhas dele (e em "Ver todas las filas", Ver todas as linhas, para voltar).
@@ -145,10 +148,10 @@ Serve para trazer para a AFRUS o histórico de doações mensais que você cobra
 
 ## Como ver o histórico e o detalhe de uma importação
 
-1. **Abra o histórico.** Em **Data > Importaciones** você verá o **Historial de importaciones** (Histórico de importações) com as colunas **ID**, **Tipo**, **Archivo** (Arquivo), **Usuario** (Usuário), **Fecha** (Data), **Duración** (Duração), **Resultado** e **Estado** (Status).
-   <!-- captura pendiente: como-ver-el-historial-de-importaciones-01 — Historial de importaciones con los filtros y las columnas -->
+1. **Abra o histórico.** Em **Data > Importaciones > Avanzado** (Importações > Avançado) você verá o **Historial de importaciones** (Histórico de importações) com as colunas **ID**, **Tipo**, **Archivo** (Arquivo), **Usuario** (Usuário), **Fecha** (Data), **Duración** (Duração), **Resultado** e **Estado** (Status).
+   ![Menu Data com a entrada Avanzado e o Historial de importaciones com os filtros em duas linhas e as colunas](img/como-ver-el-historial-de-importaciones-01.webp)
 
-2. **Filtre se precisar.** Use **Buscar por nombre de archivo** (Buscar por nome do arquivo), **Tipo**, **Estado**, **Usuario**, **Desde** (De) e **Hasta** (Até). "Limpiar filtros" (Limpar filtros) os apaga.
+2. **Filtre se precisar.** Os filtros ficam em duas linhas: em cima **Buscar por nombre de archivo** (Buscar pelo nome do arquivo), **Tipo** e **Estado** (Status); embaixo **Usuario** (Usuário), **Desde** (De) e **Hasta** (Até). Para apagar a busca, clique no **x** do campo. Enquanto houver algum filtro, ao lado do título **Historial de importaciones** (Histórico de importações) aparece "Limpiar filtros" (Limpar filtros), que apaga todos de uma vez.
 
 3. **Abra uma importação.** Clique na linha dela. Se ainda estiver em **Borrador**, **Validando**, **Validada** ou **Aplicando**, você volta ao assistente onde parou. Se não, abre o detalhe dela, **Importación #id** (Importação #id).
 
@@ -157,7 +160,7 @@ Serve para trazer para a AFRUS o histórico de doações mensais que você cobra
    - **Filas** (Linhas): cada linha com o seu **Resultado** e o seu **Motivo**, com filtros.
    - **Registros creados** (Registros criados): o que a importação criou.
    - **Actividad** (Atividade): quem a enviou e quando foi validada, aplicada, concluída ou desfeita.
-   <!-- captura pendiente: como-ver-el-historial-de-importaciones-02 — detalle Importación #id con las pestañas Resumen, Filas, Registros creados y Actividad -->
+   ![Detalhe de uma importação com as abas Resumen, Filas, Registros creados e Actividad](img/como-ver-el-historial-de-importaciones-02.webp)
 
 No detalhe você também pode usar "Descargar errores", "Descargar reporte" e "Deshacer importación" (Desfazer importação), e "Volver al historial" (Voltar ao histórico).
 
@@ -166,7 +169,7 @@ No detalhe você também pode usar "Descargar errores", "Descargar reporte" e "D
 1. **Abra o detalhe da importação.** No histórico, clique na linha dela.
 2. **Clique em "Deshacer importación" (Desfazer importação).** Só aparece se a importação terminou (com ou sem erros), não foi desfeita antes e terminou há no máximo 7 dias: *"Disponible hasta 7 días después de terminada la importación."* (Disponível até 7 dias depois de concluída a importação.)
 3. **Leia o aviso e confirme.** Ao terminar você verá *"Se deshicieron N registros."* (N registros foram desfeitos.) e a importação passa para **Deshecha** (Desfeita).
-   <!-- captura pendiente: como-deshacer-una-importacion-01 — ventana de confirmación de Deshacer importación con el texto de qué se elimina y qué no -->
+   ![Janela ¿Deshacer esta importación? com os botões Cancelar e Deshacer](img/como-deshacer-una-importacion-01.webp)
 
 > **O que é desfeito e o que não é?** São excluídos os registros que a importação **criou**. Os registros que ela **atualizou** ficam como estão. Não são excluídas as assinaturas nem as pessoas que tiveram atividade depois da importação: você as verá em **No se deshicieron** (Não desfeitos), com o motivo *"No se deshizo: el registro tiene actividad posterior a la importación."* (Não desfeito: o registro tem atividade posterior à importação.)
 
@@ -210,6 +213,9 @@ Cada linha mostra **Se creará** (Será criado), **Se actualizará** (Será atua
 
 ## Perguntas frequentes
 
+**Qual é a diferença entre Clásico (Clássico) e Avanzado (Avançado)?**
+**Avanzado** (Avançado) é a versão nova de Importações: o assistente de 5 passos, a validação antes de salvar, o histórico e a opção de desfazer. **Clásico** (Clássico) é a versão anterior. As duas ficam em **Data > Importaciones** (Importações) quando a sua organização tem a versão nova.
+
 **A AFRUS cobra as assinaturas que eu importo?**
 Não. As assinaturas importadas são só um registro manual; a AFRUS nunca as cobra.
 
@@ -242,7 +248,7 @@ Esta parte é para as organizações que ainda usam a versão anterior de Import
 
 ### Como importar um arquivo (versão anterior)
 
-1. **Abra as importações.** Acesse **Data > Importaciones** e clique em "Importar".
+1. **Abra as importações.** Acesse **Data > Importaciones > Clásico** (Importações > Clássico), ou **Data > Importaciones** se o seu menu não mostra Clásico e Avanzado, e clique em "Importar".
    ![Lista de importações com o botão Importar](img/como-importar-un-archivo-01.webp)
 
 2. **Escolha o que vai importar.** Em "¿Qué desea importar?" (O que deseja importar?) escolha **Leads** (contatos) ou **Transacciones** (doações) e clique em "Continuar".
@@ -314,7 +320,7 @@ Se faltar o e-mail, a tela deixa você continuar, mas todas as linhas falham. Co
 
 ### Resultados de uma importação (versão anterior)
 
-Na lista de **Data > Importaciones** você vê todas as suas importações com o **Status**, o **Archivo** (Arquivo), a **Fecha** (Data) e quem fez (**Importación por**, Importado por). Por padrão aparecem as do mês; você pode buscar e mudar as datas.
+Na lista de **Data > Importaciones > Clásico** (Importações > Clássico), ou **Data > Importaciones** se você não vê Clásico e Avanzado, você vê todas as suas importações com o **Status**, o **Archivo** (Arquivo), a **Fecha** (Data) e quem fez (**Importación por**, Importado por). Por padrão aparecem as do mês; você pode buscar e mudar as datas.
 ![Lista de importações com as colunas Status, Archivo, Fecha e Importación por](img/como-importar-un-archivo-01.webp)
 
 | Status | O que significa |

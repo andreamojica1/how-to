@@ -52,7 +52,6 @@ At the top right you'll see a label: **Por defecto** (Default) if you use AFRUS'
 
 1. **Open the screen.** Go to **Configuración > Pagos > Servicio de recurrencia**. You'll see the title **Configuración del Motor de Recurrencia**, the **Por defecto** or **Personalizada** label and the **Cuándo se cobra**, **Qué pasa si un cobro falla** and **Ejemplo con esta configuración** blocks.
    ![Configuración del Motor de Recurrencia screen with Modo mejorado, Días de cobro (Charities) and Modo de reintento](img/como-configurar-el-servicio-de-recurrencia-01.webp)
-   <!-- captura desactualizada: la pantalla ahora tiene tres bloques (incluye Ejemplo con esta configuración) y la etiqueta Por defecto / Personalizada -->
 
 2. **Choose when to charge.** In **Modo mejorado** (Enhanced mode), choose **Standard**, **Charities** or **Manual**. Below it you'll see an explanation of the chosen option.
    - **Standard:** each charge stays on the same day of the month as the previous one (or on the subscription's fixed payment day, if it has one). It doesn't use your organization's billing days.
@@ -70,7 +69,7 @@ At the top right you'll see a label: **Por defecto** (Default) if you use AFRUS'
    - **Standard retries:** retries on the following days or on the dates you choose, without waiting for the billing days.
    - **If you chose Standard in step 2,** **Modo de reintento** is locked to **Standard retries** and greyed out, with the message *"En modo Standard solo se puede usar Standard retries. Para elegir otro modo de reintento, cambia el modo mejorado a Charities."* (Standard mode only allows Standard retries. To choose another retry mode, switch the enhanced mode to Charities.)
    ![Modo de reintento list open with Charities retries and Standard retries](img/como-configurar-el-servicio-de-recurrencia-03.webp)
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-05 — Modo mejorado en Standard con Modo de reintento fijo en Standard retries (gris) y su aviso -->
+   ![Enhanced mode set to Standard with Retry mode locked on Standard retries and its notice](img/como-configurar-el-servicio-de-recurrencia-05.webp)
 
 5. **Set the retries.** In **Días de reintento** (Retry days), choose how they're spread:
    - **Días consecutivos** (Consecutive days): retried on the days after the failed charge, one per day. Also set **Reintentos por ciclo** (Retries per cycle): how many times it's retried, not counting the original charge (for example, 4 retries are up to 5 attempts in the cycle).
@@ -79,10 +78,10 @@ At the top right you'll see a label: **Por defecto** (Default) if you use AFRUS'
    ![Días de reintento list open with Días consecutivos and Fechas específicas](img/como-configurar-el-servicio-de-recurrencia-04.webp)
 
 6. **Set the failed cycles before churn.** In **Ciclos fallidos antes de churn** (Failed cycles before churn), type how many billing cycles in a row can fail before the subscription moves to **Churn** (a whole number from 1 to 36; 12 by default). A successful charge resets the count. This way you decide how long AFRUS keeps trying to charge a donor whose card isn't working.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-06 — bloque Qué pasa si un cobro falla con el campo Ciclos fallidos antes de churn y su texto de ayuda -->
+   ![Failed cycles before churn field with its help text](img/como-configurar-el-servicio-de-recurrencia-06.webp)
 
 7. **Check the example.** In **Ejemplo con esta configuración** (Example with these settings) you'll see a table with a donor whose card is declined on every attempt of the month: each row shows the **Día** (Day), the **Intento** (Attempt: **Cobro mensual** / Monthly charge, **Reintento 1** / Retry 1, **Reintento 2** / Retry 2…) and the **Motivo** (Why: for example *"Día de cobro"* / Payment day or *"Día siguiente al intento anterior"* / Day after the previous attempt). The last row shows the **Siguiente cobro mensual** (Next monthly charge) and why that month's retries end. The table changes as soon as you change an option, so you can check the result before saving.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-07 — tarjeta Ejemplo con esta configuración con las columnas Día, Intento y Motivo -->
+   ![Example with this configuration card with the Day, Attempt and Reason columns](img/como-configurar-el-servicio-de-recurrencia-07.webp)
 
 8. **Save the changes.** Click "Guardar" (Save). They'll apply to the next billing cycles. If a field is in red (for example a number out of range, with the message *"Ingresa un número entero entre…"* / Enter a whole number from…), the "Guardar" button stays grey until you fix it.
 
@@ -103,7 +102,7 @@ Use it if you changed the settings and want to go back to AFRUS's original ones.
 2. **Click "Restaurar valores por defecto"** (Restore defaults). It's at the bottom left, in red.
 
 3. **Confirm.** Read the message *"¿Estás seguro de que deseas restaurar la configuración por defecto? Se eliminará tu configuración personalizada."* (Are you sure you want to restore the default configuration? Your custom configuration will be deleted.) and click "Confirmar" (Confirm). If you change your mind, click "Cancelar" (Cancel).
-   <!-- captura pendiente: como-restaurar-los-valores-por-defecto-01 — diálogo de confirmación de Restaurar valores por defecto con los botones Cancelar y Confirmar -->
+   ![Restore defaults dialog with the Cancel and Confirm buttons](img/como-restaurar-los-valores-por-defecto-01.webp)
 
 When you're done, the label at the top changes to **Por defecto** (Default) and the screen shows the default values.
 

@@ -52,7 +52,6 @@ No canto superior direito você verá uma etiqueta: **Por defecto** (Padrão) se
 
 1. **Abra a tela.** Vá em **Configuración > Pagos > Servicio de recurrencia**. Você verá o título **Configuración del Motor de Recurrencia**, a etiqueta **Por defecto** ou **Personalizada** e os blocos **Cuándo se cobra**, **Qué pasa si un cobro falla** e **Ejemplo con esta configuración**.
    ![Tela Configuración del Motor de Recurrencia com Modo mejorado, Días de cobro (Charities) e Modo de reintento](img/como-configurar-el-servicio-de-recurrencia-01.webp)
-   <!-- captura desactualizada: la pantalla ahora tiene tres bloques (incluye Ejemplo con esta configuración) y la etiqueta Por defecto / Personalizada -->
 
 2. **Escolha quando cobrar.** Em **Modo mejorado** (Modo aprimorado), escolha **Standard**, **Charities** ou **Manual**. Abaixo, você verá uma explicação da opção escolhida.
    - **Standard:** cada cobrança fica no mesmo dia do mês da anterior (ou no dia de cobrança fixo da assinatura, se houver). Não usa os dias de cobrança da sua organização.
@@ -70,7 +69,7 @@ No canto superior direito você verá uma etiqueta: **Por defecto** (Padrão) se
    - **Standard retries:** tenta de novo nos dias seguintes ou nas datas que você escolher, sem esperar os dias de cobrança.
    - **Se você escolheu Standard no passo 2,** o **Modo de reintento** fica fixo em **Standard retries** e em cinza, com o aviso *"En modo Standard solo se puede usar Standard retries. Para elegir otro modo de reintento, cambia el modo mejorado a Charities."* (O modo Standard permite apenas Standard retries. Para escolher outro modo de nova tentativa, mude o modo aprimorado para Charities.)
    ![Lista Modo de reintento aberta com Charities retries e Standard retries](img/como-configurar-el-servicio-de-recurrencia-03.webp)
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-05 — Modo mejorado en Standard con Modo de reintento fijo en Standard retries (gris) y su aviso -->
+   ![Modo aprimorado em Standard com o Modo de nova tentativa fixo em Standard retries e seu aviso](img/como-configurar-el-servicio-de-recurrencia-05.webp)
 
 5. **Defina as novas tentativas.** Em **Días de reintento** (Dias de nova tentativa), escolha como elas se distribuem:
    - **Días consecutivos** (Dias consecutivos): tenta de novo nos dias seguintes à cobrança com falha, uma por dia. Indique também **Reintentos por ciclo** (Novas tentativas por ciclo): quantas vezes se tenta de novo, sem contar a cobrança original (por exemplo, 4 novas tentativas são até 5 tentativas no ciclo).
@@ -79,10 +78,10 @@ No canto superior direito você verá uma etiqueta: **Por defecto** (Padrão) se
    ![Lista Días de reintento aberta com Días consecutivos e Fechas específicas](img/como-configurar-el-servicio-de-recurrencia-04.webp)
 
 6. **Indique os ciclos com falha antes do churn.** Em **Ciclos fallidos antes de churn** (Ciclos com falha antes do churn), escreva quantos ciclos de cobrança seguidos podem falhar antes de a assinatura passar para **Churn** (um número inteiro entre 1 e 36; o padrão é 12). Uma cobrança aprovada reinicia a contagem. Assim você decide por quanto tempo a AFRUS continua tentando cobrar um doador cujo cartão não funciona.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-06 — bloque Qué pasa si un cobro falla con el campo Ciclos fallidos antes de churn y su texto de ayuda -->
+   ![Campo Ciclos com falha antes do churn com seu texto de ajuda](img/como-configurar-el-servicio-de-recurrencia-06.webp)
 
 7. **Confira o exemplo.** Em **Ejemplo con esta configuración** (Exemplo com esta configuração) você verá uma tabela com um doador cujo cartão é recusado em todas as tentativas do mês: cada linha indica o **Día** (Dia), a **Intento** (Tentativa: **Cobro mensual** / Cobrança mensal, **Reintento 1** / Nova tentativa 1, **Reintento 2** / Nova tentativa 2…) e o **Motivo** (por exemplo *"Día de cobro"* / Dia de cobrança ou *"Día siguiente al intento anterior"* / Dia seguinte à tentativa anterior). A última linha mostra a **Siguiente cobro mensual** (Próxima cobrança mensal) e por que as novas tentativas daquele mês terminam. A tabela muda assim que você altera uma opção, então você confere o resultado antes de salvar.
-   <!-- captura pendiente: como-configurar-el-servicio-de-recurrencia-07 — tarjeta Ejemplo con esta configuración con las columnas Día, Intento y Motivo -->
+   ![Cartão Exemplo com esta configuração com as colunas Dia, Tentativa e Motivo](img/como-configurar-el-servicio-de-recurrencia-07.webp)
 
 8. **Salve as mudanças.** Clique em "Guardar" (Salvar). Elas serão aplicadas aos próximos ciclos de cobrança. Se algum campo estiver em vermelho (por exemplo um número fora do intervalo, com o aviso *"Ingresa un número entero entre…"* / Informe um número inteiro entre…), o botão "Guardar" fica cinza até você corrigir.
 
@@ -103,7 +102,7 @@ Use se você mudou a configuração e quer voltar à original da AFRUS.
 2. **Clique em "Restaurar valores por defecto"** (Restaurar padrões). Fica no canto inferior esquerdo, em vermelho.
 
 3. **Confirme.** Leia o aviso *"¿Estás seguro de que deseas restaurar la configuración por defecto? Se eliminará tu configuración personalizada."* (Tem certeza de que deseja restaurar a configuração padrão? Sua configuração personalizada será excluída.) e clique em "Confirmar". Se mudar de ideia, clique em "Cancelar".
-   <!-- captura pendiente: como-restaurar-los-valores-por-defecto-01 — diálogo de confirmación de Restaurar valores por defecto con los botones Cancelar y Confirmar -->
+   ![Diálogo Restaurar valores padrão com os botões Cancelar e Confirmar](img/como-restaurar-los-valores-por-defecto-01.webp)
 
 Ao terminar, a etiqueta do topo passa para **Por defecto** (Padrão) e a tela mostra os valores padrão.
 

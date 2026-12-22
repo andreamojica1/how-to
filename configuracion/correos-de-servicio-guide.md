@@ -36,7 +36,7 @@ Cada correo se diseña por separado en cada idioma: **Portugués**, **Español**
 ## Cómo diseñar los correos de servicio
 
 1. **Abre la pantalla.** Ve a **Configuración > Organización > Correos de servicio**. En el menú aparece con la descripción *"Diseña los correos que reciben los donantes sobre su donación recurrente"*.
-   <!-- captura pendiente: como-disenar-los-correos-de-servicio-01 — pantalla Correos de servicio con los selectores Correo e Idioma, el estado del correo y el panel Variables -->
+   ![Pantalla Correos de servicio con los selectores Correo e Idioma, el estado del correo y el panel Variables](img/como-disenar-los-correos-de-servicio-01.webp)
 
 2. **Elige el correo y el idioma.** En **Correo**, elige **Enlace para actualizar la tarjeta** o **Confirmación de tarjeta actualizada**. En **Idioma**, elige el idioma que vas a diseñar. Debajo verás si los donantes reciben *"el texto de Afrus"* o *"tu diseño"* para ese correo.
 

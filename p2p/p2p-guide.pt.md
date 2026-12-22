@@ -102,7 +102,6 @@ Existem dois formulários diferentes: o de cadastro, preenchido por quem quer se
 
 1. **Abra o painel.** Acesse **Fundraising > Recaudadores peer to peer** (Fundraising > Arrecadadores peer to peer).
    ![Painel Peer to Peer com os cartões de resumo e a tabela Arrecadações](img/como-gestionar-recaudadores-p2p-01.webp)
-   <!-- captura desactualizada: os cartões e a tabela agora se chamam Total de arrecadadores, Arrecadações e Arrecadador, e a Meta usa a moeda da organização -->
 2. **Leia os cartões.** **Solicitudes pendientes** (Solicitações pendentes) conta as páginas aguardando aprovação; **Total Campañas** (Total de Campanhas), todas as páginas da lista em qualquer status; **Total de recaudadores** (Total de arrecadadores), quantas pessoas diferentes têm páginas.
 3. **Confira a tabela Recaudaciones (Arrecadações).** Ela vem ordenada da mais nova para a mais antiga. Você pode ordenar por **ID**, **Campaña** (Campanha) e **Meta**.
 
@@ -153,7 +152,7 @@ Cada página de captador tem as próprias opções: o que você muda em uma não
 
 1. **Abra os detalhes do captador.** Em **Fundraising > Recaudadores peer to peer** (Fundraising > Arrecadadores peer to peer), abra o menu de três pontos da linha e escolha "Ver detalle" (Ver detalhe) (ou clique no **ID**).
 2. **Encontre o cartão Opciones de la página (Opções da página).** Ele fica abaixo do bloco **Total recaudado** (Total arrecadado) e antes de **Origen de contacto** (Origem do contato). Aparece em qualquer status da página.
-   <!-- captura pendiente: como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02 — cartão Opções da página com as duas chaves, nos detalhes de um captador -->
+   ![Cartão Opções da página com as duas chaves nos detalhes de um captador](img/como-configurar-las-opciones-de-la-pagina-de-un-recaudador-02.webp)
 3. **Decida se a meta aparece.** A chave **Mostrar la meta y la barra de meta** (Mostrar a meta e a barra de meta) vem ligada. Se você desligar, a página do captador mostra só o valor arrecadado: útil quando a meta é baixa ou o captador prefere não mostrá-la.
 4. **Decida se a página aceita mensagens.** A chave **Aceptar mensajes de los simpatizantes** (Aceitar mensagens dos apoiadores) vem desligada. Se você ligar, os apoiadores podem deixar uma mensagem curta para o captador na página dele. Veja a próxima seção para lê-las.
 

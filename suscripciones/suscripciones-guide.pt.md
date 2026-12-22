@@ -42,8 +42,7 @@ A partir daqui você pode buscar e filtrar assinaturas, exportá-las, marcá-las
 ## Como filtrar um grupo de assinaturas
 
 1. **Abra o módulo.** Acesse **Suscripciones**.
-   ![Lista de assinaturas com a barra de datas e a linha de filtros](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
-   <!-- captura desactualizada: la lista ahora muestra los botones Informe de suscripciones, Recuperación y KPIs de donantes mensuales, los bloques de indicadores y la columna Riesgo -->
+   ![Lista de assinaturas com os botões Informe de suscripciones, Recuperación e KPIs de donantes mensuales, os blocos de indicadores, a barra de datas e a linha de filtros](img/como-filtrar-un-grupo-de-suscripciones-01.webp)
 
 2. **Escolha o período.** Use a barra de datas: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** ou **PERSONALIZADO** (Personalizado, com **DESDE** (De) e **HASTA** (Até)). Por padrão você vê o mês atual (**MTD**).
 
@@ -118,7 +117,7 @@ Ao terminar, você terá um arquivo Excel (.xlsx) com uma linha por assinatura. 
    - Em **Fecha**, escolha a nova data de cobrança (a partir de amanhã) e, se quiser, mude o **Monto** (maior que 0).
    - Se a assinatura é cobrada pelo motor da AFRUS, abaixo de **Fecha** você verá: *"El donante será cobrado este día todos los meses. Si el mes no tiene ese día, se cobra el último día del mes."* (O doador será cobrado neste dia todos os meses. Se o mês não tiver esse dia, a cobrança é feita no último dia do mês.) O dia escolhido passa a ser o dia de cobrança de todos os meses, não só da próxima cobrança.
    - Se você só mudar o valor, a data de cobrança não muda.
-   <!-- captura pendiente: como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02 — ventana Modificar Suscripción de una suscripción del motor con el texto "El donante será cobrado este día todos los meses…" bajo Fecha -->
+   ![Janela Modificar Suscripción com o texto El donante será cobrado este día todos los meses em Fecha](img/como-cambiar-la-fecha-de-cobro-de-una-suscripcion-02.webp)
 
 3. **Salve e confirme.** Clique em "Guardar" (Salvar) e depois confirme ("Confirmar", "Confirmar modificación" ou "Actualizar Suscripción", conforme a janela).
 
@@ -143,7 +142,7 @@ Use quando um doador pede para pagar um valor diferente só em um mês (por exem
 1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha.
 
 2. **Clique em "Monto del próximo cobro" (Valor da próxima cobrança).** Abre a janela **Monto especial para un cobro** (Valor especial para uma cobrança). Ela explica que muda o valor de uma única cobrança; depois dessa cobrança e das suas novas tentativas, volta o valor habitual, e se esse ciclo terminar sem pagamento, o valor especial é descartado.
-   <!-- captura pendiente: como-fijar-un-monto-especial-para-un-cobro-01 — ventana Monto especial para un cobro con Monto y ¿Qué cobro? -->
+   ![Janela Monto especial para un cobro com o campo Monto e as opções de ¿Qué cobro?](img/como-fijar-un-monto-especial-para-un-cobro-01.webp)
 
 3. **Digite o valor e escolha a cobrança.** Em **Monto** (Valor), digite o valor especial. Em **¿Qué cobro?** (Qual cobrança?), escolha:
    - **El cobro de este mes** (A cobrança deste mês): só se a cobrança deste mês ainda não começou.
@@ -166,7 +165,7 @@ Use para definir o valor de uma cobrança em muitas assinaturas de uma vez, por 
 - Prepare um arquivo CSV ou Excel (.xlsx) de até 5.000 linhas e 5 MB, com uma coluna com o ID da assinatura e outra com o valor. As demais colunas não importam.
 
 1. **Abra a carga.** Em **Suscripciones**, clique em "Montos especiales" (Valores especiais), ao lado de "Acciones" e "Ver Procesos". Abre a tela **Montos especiales para el próximo cobro** (Valores especiais para a próxima cobrança).
-   <!-- captura pendiente: como-cargar-montos-especiales-desde-un-archivo-01 — pantalla Montos especiales para el próximo cobro con el campo del archivo y la elección de columnas -->
+   ![Tela Montos especiales para el próximo cobro com o campo Archivo CSV o Excel (.xlsx) e o botão Leer archivo](img/como-cargar-montos-especiales-desde-un-archivo-01.webp)
 
 2. **Envie o arquivo.** Em **Archivo CSV o Excel (.xlsx)** (Arquivo CSV ou Excel (.xlsx)), escolha o arquivo e clique em "Leer archivo" (Ler arquivo). Você verá as primeiras linhas do arquivo.
 
@@ -215,10 +214,10 @@ Use quando o cartão do doador foi recusado, venceu ou o doador quer usar outro.
 1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha.
 
 2. **Clique em "Enviar enlace de tarjeta" (Enviar link do cartão).** Fica entre os botões do detalhe.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-01 — detalle de una suscripción activa con tarjeta y el botón Enviar enlace de tarjeta -->
+   ![Detalhe de uma assinatura ativa com cartão e o botão Enviar enlace de tarjeta](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-01.webp)
 
 3. **Escolha o remetente.** Na janela **¿Enviar enlace de tarjeta?** (Enviar link do cartão?), em **Enviar desde** (Enviar de), escolha o e-mail de onde será enviado. São os mesmos remetentes autorizados da sua organização que você usa nos blasts.
-   <!-- captura pendiente: como-enviar-el-enlace-para-actualizar-la-tarjeta-02 — ventana ¿Enviar enlace de tarjeta? con el mensaje y el campo Enviar desde -->
+   ![Janela ¿Enviar enlace de tarjeta? com a mensagem, o campo Enviar desde e o botão Confirmar](img/como-enviar-el-enlace-para-actualizar-la-tarjeta-02.webp)
 
 4. **Leia a mensagem e confirme.** A janela lembra que o link serve para uma atualização de cartão, vence em 72 horas, permite ao doador tentar de novo até 5 vezes se o cartão for recusado e anula qualquer link anterior. Clique em "Confirmar".
 
@@ -245,7 +244,7 @@ Use quando prefere mandar o link por outro canal, como o WhatsApp, em vez de a A
 2. **Clique em "Copiar enlace de tarjeta" (Copiar link do cartão).**
 
 3. **Leia o aviso e confirme.** Na janela **¿Crear un enlace de tarjeta para copiar?** (Criar um link de cartão para copiar?), a AFRUS explica que vai criar o link e não vai enviá-lo: você copia e compartilha. Ele vence em 72 horas. Clique em "Confirmar".
-   <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-01 — ventana ¿Crear un enlace de tarjeta para copiar? con el aviso y Confirmar -->
+   ![Janela ¿Crear un enlace de tarjeta para copiar? com o aviso e o botão Confirmar](img/como-copiar-el-enlace-de-tarjeta-01.webp)
 
 4. **Copie ou abra o WhatsApp.** Na janela **Enlace de tarjeta listo** (Link do cartão pronto), clique em "Copiar enlace" (Copiar link) ou "Abrir en WhatsApp" (Abrir no WhatsApp). "Abrir en WhatsApp" abre o WhatsApp com uma mensagem pronta para o doador; você escolhe a conversa.
    <!-- captura pendiente: como-copiar-el-enlace-de-tarjeta-02 — ventana Enlace de tarjeta listo con Copiar enlace y Abrir en WhatsApp -->
@@ -364,7 +363,7 @@ No modo **Manual**, o motor da AFRUS não cria nem tenta de novo cobranças: alg
 1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha.
 
 2. **Vá para "Modo de recurrencia" (Modo de recorrência).** No menu lateral do detalhe, escolha **Modo de recurrencia**. Você verá o **Modo en uso** (Modo em uso), com a origem (*Definido en esta suscripción* — Definido nesta assinatura, *Definido por la pasarela de pago* — Definido pelo gateway de pagamento, *De la organización* — Da organização, ou *Modo por defecto* — Modo padrão), e o **Modo de la organización** (Modo da organização).
-   <!-- captura pendiente: como-cobrar-el-mes-en-modo-manual-01 — sección Modo de recurrencia con Modo en uso, Modo de la organización y Modo de esta suscripción -->
+   ![Seção Modo de recurrencia com Modo en uso, Modo de la organización e Modo de esta suscripción](img/como-cobrar-el-mes-en-modo-manual-01.webp)
 
 3. **Mude o modo (opcional).** Em **Modo de esta suscripción** (Modo desta assinatura), escolha **Manual**, **Standard** ou **Charities** para que esta assinatura use um modo diferente do da organização, ou **Modo de la organización** para devolvê-la ao modo geral. Clique em "Guardar modo" (Salvar modo). Você verá *"Modo de recurrencia guardado."* (Modo de recorrência salvo.)
 
@@ -453,7 +452,7 @@ O **Historial** (Histórico) reúne tudo o que aconteceu com uma assinatura: cob
 1. **Abra a assinatura.** Em **Suscripciones**, clique no **ID** da linha.
 
 2. **Vá para "Historial".** No menu lateral do detalhe, escolha **Historial**.
-   <!-- captura pendiente: como-ver-el-historial-de-una-suscripcion-01 — sección Historial con las columnas Fecha, Evento, Gateway, Código, Decisión y Por -->
+   ![Seção Historial com as colunas Fecha, Evento, Gateway, Código, Decisión e Por](img/como-ver-el-historial-de-una-suscripcion-01.webp)
 
 3. **Leia os eventos.** Cada linha mostra a **Fecha** (Data), o **Evento**, o **Gateway**, o **Código** e a **Decisión** (Decisão) do gateway quando houver, e **Por** quem foi feito: *Usuario de la organización* (Usuário da organização), *Equipo Afrus* (Equipe Afrus), *API* ou *Sistema*.
 
@@ -498,7 +497,7 @@ Acima da lista de **Suscripciones** há dois blocos:
 | **Otros** (Outros) | Suspensas (em pausa), reembolsadas, marcadas como fraude e outros status pouco frequentes |
 
 Passe o mouse por cima de cada cartão para ver a explicação.
-<!-- captura pendiente: indicadores-de-suscripciones-01 — bloques Indicadores globales e Indicadores con Total de suscripciones y las seis tarjetas -->
+![Blocos Indicadores globales e Indicadores com Total de suscripciones e os seis cartões](img/indicadores-de-suscripciones-01.webp)
 
 > **Atenção:** o **Total de suscripciones** é o mesmo número de **Creadas** (Criadas) no **Informe de suscripciones** para o mesmo período.
 
@@ -519,7 +518,7 @@ O relatório mostra as assinaturas criadas, perdidas e recusadas no período, e 
 4. **Abra a lista de um cartão.** Clique num cartão para ver as assinaturas (e-mail, nome, valor, status, gateway e data de criação).
 
 5. **Veja a evolução.** Em **Evolución mensual — últimos 12 meses** (Evolução mensal — últimos 12 meses), clique num ponto para ver esse mês nos cartões.
-   <!-- captura pendiente: como-usar-el-informe-de-suscripciones-01 — Informe de suscripciones con las tarjetas En el período y Hoy y el gráfico Evolución mensual — últimos 12 meses -->
+   ![Informe de suscripciones com os cartões En el período e Hoy e o gráfico Evolución mensual — últimos 12 meses](img/como-usar-el-informe-de-suscripciones-01.webp)
 
 > **Atenção:**
 > - **Lapsed**, **En churn** e **Suspendidas** só estão disponíveis na data de hoje: o gráfico não tem histórico mensal desses status.
@@ -536,12 +535,12 @@ A tela **Recuperación de cobros fallidos** (Recuperação de cobranças com fal
 2. **Escolha o período.** Em **Primer fallo en** (Primeira falha em), escolha **Últimos 3 meses**, **Últimos 6 meses** ou **Últimos 12 meses**.
 
 3. **Leia os indicadores.** Você verá **Ciclos con fallo** (Ciclos com falha), **Tasa de recuperación** (Taxa de recuperação), **Monto recuperado** (Valor recuperado) e **En curso** (Em andamento). Passe o mouse por cima para ver como cada um é calculado. Se for a primeira vez, abra **¿Qué es esta vista?** (O que é esta visão?) para ler a explicação e onde agir.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-01 — vista Recuperación de cobros fallidos con Primer fallo en, los cuatro indicadores y el gráfico Resultado por mes del primer fallo -->
+   ![Tela Recuperación de cobros fallidos com Primer fallo en, os quatro indicadores e o gráfico Resultado por mes del primer fallo](img/como-ver-la-recuperacion-de-cobros-fallidos-01.webp)
 
 4. **Confira o detalhe.** O gráfico **Resultado por mes del primer fallo** (Resultado por mês da primeira falha) — você pode clicar em "Ver como tabla" (Ver como tabela) ou "Ver como gráfico" — e as tabelas **Por pasarela de pago** (Por gateway de pagamento) e **Por motivo de rechazo** (Por motivo de recusa) mostram cada ciclo pelo resultado: *Recuperado por reintento* (Recuperado por nova tentativa), *Recuperado por cambio de medio de pago* (Recuperado por troca de forma de pagamento), *Recuperado por otro medio* (Recuperado por outro meio), *Cancelado*, *Perdido* ou *En curso* (Em andamento).
 
 5. **Aja sobre as assinaturas.** Clique numa linha, num número ou numa barra. Abre a janela **Ciclos con fallo** (Ciclos com falha) com a assinatura, o doador, a primeira recusa, o motivo, o gateway, o resultado e o valor com falha. Clique numa assinatura para abri-la numa nova aba e gerenciá-la: tentar de novo a cobrança, enviar o link do cartão, alterar a forma de pagamento ou cancelá-la.
-   <!-- captura pendiente: como-ver-la-recuperacion-de-cobros-fallidos-02 — ventana Ciclos con fallo con las columnas Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado y Monto fallido -->
+   ![Janela Ciclos con fallo com as colunas Suscripción, Donante, Primer rechazo, Motivo de rechazo, Pasarela, Resultado e Monto fallido](img/como-ver-la-recuperacion-de-cobros-fallidos-02.webp)
 
 > **Atenção:** os meses recentes ainda podem mudar: um ciclo é reclassificado se depois for cobrado ou cancelado.
 
@@ -554,7 +553,7 @@ Toda semana a AFRUS calcula um nível de risco de cancelamento para as suas assi
 2. **Filtre as assinaturas em risco.** Use os filtros **Nivel de riesgo** (Nível de risco) e **Motivo de riesgo** (Motivo de risco) — por exemplo, **Cobros fallidos** (Cobranças com falha), **Monto rebajado** (Valor reduzido), **Suspendida o reanudada** (Suspensa ou retomada), **Captación cara a cara reciente** (Captação presencial recente), **No abre emails** (Não abre e-mails) ou **Tarjeta por vencer** (Cartão a vencer).
 
 3. **Confira o motivo no detalhe.** Abra a assinatura: o cartão **Riesgo de abandono** (Risco de cancelamento) mostra os pontos da semana, os sinais detectados (por exemplo, quando o cartão vence) e as **Semanas anteriores**.
-   <!-- captura pendiente: como-usar-el-riesgo-de-churn-01 — tarjeta Riesgo de abandono en el detalle de una suscripción con puntos, señales y Semanas anteriores -->
+   ![Cartão Riesgo de abandono no detalhe de uma assinatura com o nível, os pontos e o sinal detectado](img/como-usar-el-riesgo-de-churn-01.webp)
 
 4. **Aja.** Conforme o motivo, por exemplo: envie o link do cartão se o cartão está para vencer, ou entre em contato com o doador se ele parou de abrir seus e-mails.
 
@@ -571,7 +570,7 @@ A tela **KPIs de donantes mensuales** (KPIs de doadores mensais) mostra o churn,
 - **Valor de vida de los donantes perdidos** (Valor do ciclo de vida dos doadores perdidos), **Retención por canal (fuente UTM)** (Retenção por canal, fonte UTM) e **Retención por medio de pago** (Retenção por meio de pagamento).
 
 Abra **¿Qué es esta vista?** (O que é esta visão?) para ler como cada número é calculado e onde agir. Cada tabela e gráfico tem uma explicação ao passar o mouse.
-<!-- captura pendiente: kpis-de-donantes-mensuales-01 — pantalla KPIs de donantes mensuales con Período, los cuatro indicadores y la curva de retención con la referencia -->
+![Tela KPIs de donantes mensuales com Período, os quatro indicadores e a curva de retenção com a referência](img/kpis-de-donantes-mensuales-01.webp)
 
 > **Atenção:**
 > - A única referência externa é a curva de retenção da M+R, de programas dos EUA. Não há referência publicada para a América Latina; os demais números são comparados com o seu próprio histórico.

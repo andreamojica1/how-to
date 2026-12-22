@@ -116,9 +116,8 @@ And two ways to set the goal, in **Tipo de meta** (Goal type):
 
 **How to set it up:**
 
-1. **Open the configurator.** In **Fundraising > Campañas**, open the row's three-dot menu and choose **Componente donantes**.
+1. **Open the configurator.** In **Fundraising > Campañas**, open the row's three-dot menu and choose **Componente donantes**. The **Componente Fundraisers** screen opens.
    ![Donors component configurator with the title, font, color and preview](img/que-es-el-componente-donantes-01.webp)
-   <!-- captura desactualizada: la pantalla ahora está traducida (tema Claro/Oscuro en español, Light/Dark en inglés) -->
 2. **Customize it.** In **Configuración** (Settings), set **Título** (Title), **Tipografía** (Typography), **Color primario** (Primary color), the **Claro** or **Oscuro** (Light or Dark) theme and the **Activo** / **Inactivo** (Active / Inactive) switch. The preview uses sample names, not your real donors.
 3. **Save.** Click "Guardar" (Save), or "Actualizar" (Update) if it already existed. You will see *"Configuración guardada exitosamente"* (Settings saved successfully) or *"Configuración actualizada exitosamente"* (Settings updated successfully). If you see *"Error al guardar la configuración. Intenta nuevamente."* (Error saving the settings. Try again.), click the button again.
 4. **Copy the code.** Click "Copiar código de inserción" (Copy embed code) and paste it into your website.
@@ -167,9 +166,9 @@ When you finish, the cost appears in **Lista de costos** (Cost list — columns 
 **Part 1 — Review your costs**
 
 1. **Open the section.** Go to **Fundraising > Costos**. You will see the **Costos** (Costs) title, two total cards and the **Lista de costos** (Cost list) table.
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01 — pantalla Costos con las tarjetas Total y Gasto promedio por campaña, la barra de fechas y la tabla Lista de costos -->
+   ![Costos screen with the Total and Gasto promedio por campaña cards, the date bar and the list of costs](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-01.webp)
 2. **Choose the period.** Use the date bar: **1W**, **4W**, **1Y**, **MTD**, **QTD**, **YTD**, **ALL** or **PERSONALIZADO** (Custom). By default it is set to **ALL**, which shows every cost with no date limit.
-3. **Filter the list.** Use the **Campaña** (Campaign), **Widget** and **Tipo** (Type) filters (the first two have a search box). Click "Reset" to clear the filters. This way you quickly find how much you spent on a campaign, a widget or a type of cost.
+3. **Filter the list.** Use the **Campaña** (Campaign), **Widget** and **Tipo** (Type) filters (the first two have a search box). Click "Restablecer" (Reset) to clear the filters. This way you quickly find how much you spent on a campaign, a widget or a type of cost.
 4. **Read the totals.** The cards recalculate with the period and filters you chose, always in your organization's currency:
    - **Total:** the sum of the costs in the period and filters.
    - **Gasto promedio por campaña** (Average spend per campaign): the total divided by the number of campaigns that have costs in those filters.
@@ -180,7 +179,7 @@ When you finish, the cost appears in **Lista de costos** (Cost list — columns 
 **Part 2 — Add, edit or delete a cost**
 
 6. **Click "Agregar costo" (Add cost).**
-   <!-- captura pendiente: como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06 — formulario de nuevo costo con el campo Campaña al inicio -->
+   ![Agregar costo form with the Campaña field first](img/como-registrar-y-revisar-los-costos-de-todas-tus-campanas-06.webp)
 7. **Choose the campaign.** In **Campaña** (required), select the cost's campaign. Once chosen, the **Widget** field lists only that campaign's widgets; if you change the campaign and the chosen widget doesn't belong to it, it is cleared.
 8. **Fill in the details.** They are the same as in the campaign's **Costos** tab: **Costo** (Cost, greater than 0), **Tipo** (**Publicidad (working media)** or **Costos de apoyo y producción**), **Fecha de gasto** (Expense date), **Widget** (optional) and **Nota** (optional).
 9. **Click "Agregar" (Add)** (or "Guardar" if you are editing). If it can't be saved, the form stays open with what you typed and you will see *"No se pudo guardar el costo"* (The cost could not be saved) or the reason.
